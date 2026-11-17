@@ -42,7 +42,7 @@ Fields:
 - City (helps us plan for outstation patients)
 - I am a parent or guardian booking for a patient under 18 (checkbox)
 - Consent checkbox (required): "I agree that Niramay Clinics may contact me about this appointment by phone, SMS or WhatsApp. I have read the Privacy Policy."
-- Button: **Request appointment**
+- Button: **Send on WhatsApp** — opens WhatsApp with the request written for the visitor; they press Send there. The site does not email or store the request.
 
 Line under the form: Please do not include detailed medical information or upload reports here. Bring them to your visit.
 

@@ -1,12 +1,13 @@
 "use server";
 
+import { redirect } from "next/navigation";
 import {
   appointmentSchema,
   workshopSchema,
-  type AppointmentInput,
   type WorkshopInput,
 } from "@/lib/forms/schemas";
 import { sendClinicEmail, sendWorkshopAck } from "@/lib/email";
+import { bookingWhatsappUrl } from "@/lib/whatsapp";
 import { site } from "@/lib/site-config";
 
 export interface FormState {
@@ -54,12 +55,6 @@ function issuesToErrors(issues: { path: PropertyKey[]; message: string }[]): Rec
   return errors;
 }
 
-const DOCTOR_LABELS: Record<string, string> = {
-  "dr-ajay": "Dr. Ajay Kaduskar",
-  "dr-prajakta": "Dr. Prajakta Kaduskar",
-  "not-sure": "Not sure",
-};
-
 export async function submitAppointment(_prev: FormState, formData: FormData): Promise<FormState> {
   if (trapTriggered(formData)) return { ok: true, errors: {} };
 
@@ -78,47 +73,16 @@ export async function submitAppointment(_prev: FormState, formData: FormData): P
     consent: formData.get("consent") === "on" || formData.get("consent") === "true",
     company: formData.get("company") || "",
     startedAt: formData.get("startedAt") || undefined,
-    turnstileToken: formData.get("cf-turnstile-response") || formData.get("turnstileToken") || undefined,
     sourcePage: formData.get("sourcePage") || undefined,
   };
 
   const parsed = appointmentSchema.safeParse(raw);
   if (!parsed.success) return { ok: false, errors: issuesToErrors(parsed.error.issues) };
 
-  const v: AppointmentInput = parsed.data;
-
-  if (!(await verifyTurnstile(v.turnstileToken, null))) {
-    return { ok: false, errors: {}, fatal: "send" };
-  }
-
-  // Test mode (previews/dev only — never honoured in production)
-  if (process.env.FORM_TEST_MODE === "1" && process.env.VERCEL_ENV !== "production") {
-    return { ok: true, errors: {} };
-  }
-
-  const age = `${v.ageValue} ${v.ageUnit === "months" ? "months" : "years"}`;
-  const when = [v.date, v.timeOfDay].filter(Boolean).join(" · ") || "Any";
-  const consentText = v.guardian ? site.guardianConsentLine : site.consentLine;
-
-  const result = await sendClinicEmail({
-    subject: `Appointment request · ${DOCTOR_LABELS[v.doctor]} · ${v.name}`,
-    phone: v.phone,
-    sourcePage: v.sourcePage || "/contact/",
-    consentText,
-    rows: [
-      { label: "Patient", value: v.name },
-      { label: "Mobile", value: v.phone },
-      { label: "Age", value: age },
-      { label: "Doctor", value: DOCTOR_LABELS[v.doctor] },
-      { label: "Reason", value: v.reason },
-      { label: "Preferred", value: when },
-      { label: "City", value: v.city || "Not given" },
-      ...(v.guardian ? [{ label: "Parent/guardian", value: v.guardianName || "Not given" }] : []),
-    ],
-  });
-
-  if (!result.ok) return { ok: false, errors: {}, fatal: "send" };
-  return { ok: true, errors: {} };
+  // No-JS path: the request travels to the clinic's WhatsApp, so the site
+  // itself sends and stores nothing. With JS the client builds this same
+  // URL and never reaches the action.
+  redirect(bookingWhatsappUrl(parsed.data));
 }
 
 export async function submitWorkshop(_prev: FormState, formData: FormData): Promise<FormState> {

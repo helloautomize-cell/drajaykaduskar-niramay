@@ -79,6 +79,8 @@ Some of our service providers may store data on servers outside India. Where thi
 #### 6. WhatsApp, SMS and email
 We use WhatsApp, SMS and email for appointment reminders and, if you agree, to share reports. These services are run by third parties with their own privacy terms. Please avoid sending detailed medical information over WhatsApp or email unless we have agreed this with you.
 
+Appointment requests made through the online form are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the clinic's WhatsApp number. The website itself does not store or email them.
+
 #### 7. How long we keep it
 - **Medical records**: we keep medical records for at least 3 years from your last visit, as required by medical regulations.
 - **Website enquiries**: if you contact us but do not visit, we delete your enquiry within 12 months.

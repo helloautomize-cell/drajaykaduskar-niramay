@@ -1,4 +1,6 @@
 import { site } from "@/lib/site-config";
+import { SITE_URL } from "@/lib/seo";
+import type { AppointmentOutput } from "@/lib/forms/schemas";
 
 /**
  * WhatsApp deep links. The pre-filled message is built from the current page
@@ -58,4 +60,77 @@ export function waMessageFor(pathname: string): string {
 
 export function waLinkFor(pathname: string): string {
   return `${site.whatsapp.url}?text=${encodeURIComponent(waMessageFor(pathname))}`;
+}
+
+/* ------------------------------------------------------------------ */
+/* Appointment-request message (booking form -> WhatsApp)              */
+/* ------------------------------------------------------------------ */
+
+const BOOKING_DOMAIN = new URL(SITE_URL).hostname;
+
+const DOCTOR_NAMES: Record<AppointmentOutput["doctor"], string> = {
+  "dr-ajay": "Dr. Ajay Kaduskar",
+  "dr-prajakta": "Dr. Prajakta Kaduskar",
+  "not-sure": "Not sure",
+};
+
+/**
+ * Tidy a value for the WhatsApp message: collapse whitespace and line
+ * breaks, drop the characters WhatsApp reads as formatting (* _ ~ `) so
+ * nobody can break the layout, and cap free-text at 200 characters.
+ */
+function cleanValue(value: string): string {
+  return value.replace(/[*_~`]/g, "").replace(/\s+/g, " ").trim().slice(0, 200);
+}
+
+/** YYYY-MM-DD -> "Thursday, 20 November 2026" (UTC so the weekday is exact). */
+function bookingDate(iso: string): string {
+  const d = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return "";
+  return d.toLocaleDateString("en-GB", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+/**
+ * The pre-filled appointment message: one bold-labelled line per field in
+ * form order, empty fields left out, agreement line for the consent box.
+ */
+export function bookingMessage(v: AppointmentOutput): string {
+  const rows: [label: string, value: string | undefined][] = [
+    ["Patient's full name", v.name],
+    ["Mobile number", v.phone],
+    ["Patient's age", `${v.ageValue} ${v.ageUnit}`],
+    ["Which doctor?", DOCTOR_NAMES[v.doctor]],
+    ["Reason for visit", v.reason],
+    ["Preferred date", v.date ? bookingDate(v.date) : "Flexible"],
+    ["Time of day", v.timeOfDay || undefined],
+    ["City", v.city],
+    [
+      "I am a parent or guardian booking for a patient under 18",
+      v.guardian ? "Yes" : undefined,
+    ],
+    ["Parent or guardian's name", v.guardianName],
+  ];
+  const lines = rows
+    .filter((row): row is [string, string] => !!row[1] && !!row[1].trim())
+    .map(([label, value]) => `*${label}:* ${cleanValue(value)}`)
+    .join("\n");
+  const message = [
+    `Hello ${site.name}, I would like to request an appointment.`,
+    "",
+    lines,
+    "",
+    "I agree to be contacted about this appointment.",
+    `Sent from ${BOOKING_DOMAIN}`,
+  ].join("\n");
+  return message.slice(0, 1500);
+}
+
+export function bookingWhatsappUrl(v: AppointmentOutput): string {
+  return `${site.whatsapp.url}?text=${encodeURIComponent(bookingMessage(v))}`;
 }

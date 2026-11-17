@@ -1,7 +1,7 @@
 "use client";
 
-import { Suspense, useActionState, useEffect, useMemo, useRef, startTransition } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useActionState, useEffect, useMemo, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import Link from "next/link";
@@ -9,6 +9,8 @@ import { cn } from "@/lib/utils";
 import { site } from "@/lib/site-config";
 import { track } from "@/lib/track";
 import { submitAppointment, type FormState } from "@/app/actions/forms";
+import { bookingWhatsappUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/icons";
 import {
   appointmentSchema,
   REASONS,
@@ -17,7 +19,6 @@ import {
   type AppointmentInput,
   type AppointmentOutput,
 } from "@/lib/forms/schemas";
-import { TurnstileWidget } from "@/components/forms/TurnstileWidget";
 
 const input =
   "w-full rounded-[12px] border border-line bg-white px-4 py-3 text-[17px] text-ink placeholder:text-ink-600/50 focus:border-plum focus:outline-2 focus:outline-plum/40 aria-[invalid=true]:border-red-600";
@@ -65,14 +66,17 @@ function Field({
 }
 
 function FormInner() {
-  const router = useRouter();
   const params = useSearchParams();
-  const [state, formAction, pending] = useActionState<FormState, FormData>(submitAppointment, {
+  const [state, formAction] = useActionState<FormState, FormData>(submitAppointment, {
     ok: false,
     errors: {},
   });
   const startedAtRef = useRef(0);
   const summaryRef = useRef<HTMLDivElement>(null);
+  const [waUrl, setWaUrl] = useState<string | null>(null);
+  const sentHeadingRef = useRef<HTMLHeadingElement>(null);
+  const submitRef = useRef<HTMLButtonElement>(null);
+  const hadPanelRef = useRef(false);
 
   const defaults = useMemo(() => {
     const doctor = params.get("doctor");
@@ -90,13 +94,16 @@ function FormInner() {
 
   const {
     register,
-    trigger,
+    handleSubmit,
     control,
     setFocus,
     formState: { errors },
   } = useForm<AppointmentInput, unknown, AppointmentOutput>({
     resolver: zodResolver(appointmentSchema),
     defaultValues: defaults,
+    // RHF's own focus-on-error would run after onInvalid and steal focus
+    // from the error summary — focus is managed there instead.
+    shouldFocusError: false,
   });
 
   // start the fill-time trap once mounted
@@ -108,7 +115,6 @@ function FormInner() {
   const ageValue = useWatch({ control, name: "ageValue" });
   const ageUnit = useWatch({ control, name: "ageUnit" });
   const date = useWatch({ control, name: "date" });
-  const timeOfDay = useWatch({ control, name: "timeOfDay" });
 
   const ageNum = Number(ageValue);
   const under18 =
@@ -119,13 +125,16 @@ function FormInner() {
     return new Date(`${date}T00:00:00`).getDay() === 0;
   }, [date]);
 
+  // Focus the confirmation heading when the WhatsApp panel appears; hand
+  // focus back to the submit button if the visitor edits the details again.
   useEffect(() => {
-    if (state.ok) {
-      track("appointment_submit", { form_name: "appointment_form" });
-      track("generate_lead", { form_type: "appointment" });
-      router.push("/thank-you/?type=appointment");
+    if (waUrl) {
+      hadPanelRef.current = true;
+      sentHeadingRef.current?.focus();
+    } else if (hadPanelRef.current) {
+      submitRef.current?.focus();
     }
-  }, [state.ok, router]);
+  }, [waUrl]);
 
   // merge client (RHF) and server errors for the summary
   const fieldErrors: Record<string, string> = {};
@@ -151,22 +160,43 @@ function FormInner() {
     if (errorEntries.length > 0 && summaryRef.current) summaryRef.current.focus();
   }, [state, errorEntries.length]);
 
-  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  // Valid submission -> open WhatsApp with the written message, then swap
+  // the button for the "ready" panel. The form keeps its values.
+  const openWhatsApp = (v: AppointmentOutput) => {
+    const url = bookingWhatsappUrl(v);
+    track("whatsapp_click", { placement: "booking_form" });
+    track("generate_lead", { form_type: "booking_whatsapp" });
+    // Inside the submit gesture so popup blockers stay quiet: phones swap
+    // to the app; desktops get a new tab (or fall back to this one).
+    // NB: "noopener" in the features string makes window.open return null,
+    // which would fake a blocked popup — clear opener by hand instead.
+    if (window.matchMedia("(pointer: coarse)").matches) {
+      window.location.href = url;
+    } else {
+      const opened = window.open(url, "_blank");
+      if (opened) opened.opener = null;
+      else window.location.href = url;
+    }
+    setWaUrl(url);
+  };
+
+  const onInvalid = () => {
+    const first = errorEntries[0]?.[0];
+    if (first && fieldIds[first]) setFocus(first as keyof AppointmentInput);
+    summaryRef.current?.focus();
+  };
+
+  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     // Always take over submission: a native POST triggers a full RSC refresh
     // that remounts this Suspense-wrapped form and clears entered values.
     // Without JS the same action= attribute still posts and validates.
     e.preventDefault();
     const form = e.currentTarget;
+    // Honeypot filled -> stay silent, as if nothing happened.
+    if (form.querySelector<HTMLInputElement>("[name=company]")?.value) return;
     const stamp = form.querySelector<HTMLInputElement>("[name=startedAt]");
     if (stamp && !stamp.value) stamp.value = String(startedAtRef.current || Date.now());
-    const valid = await trigger();
-    if (!valid) {
-      const first = errorEntries[0]?.[0];
-      if (first && fieldIds[first]) setFocus(first as keyof AppointmentInput);
-      summaryRef.current?.focus();
-      return;
-    }
-    startTransition(() => formAction(new FormData(form)));
+    void handleSubmit(openWhatsApp, onInvalid)(e);
   };
 
   return (
@@ -195,38 +225,6 @@ function FormInner() {
               </li>
             ))}
           </ul>
-        </div>
-      )}
-
-      {state.fatal === "send" && (
-        <div
-          role="alert"
-          className="mb-6 rounded-[12px] border border-amber-300 bg-amber-50 p-4 text-[14.5px] text-amber-900"
-        >
-          <p className="font-semibold">
-            We could not send your request just now. Please call {site.phone.display} or message us
-            on WhatsApp.
-          </p>
-          <div className="mt-3 flex flex-wrap gap-3">
-            <a
-              href={site.phone.tel}
-              className="inline-flex min-h-[48px] items-center rounded-[12px] bg-plum px-5 text-[15px] font-semibold text-white"
-            >
-              Call {site.phone.display}
-            </a>
-            <a
-              href={`${site.whatsapp.url}?text=${encodeURIComponent(
-                `Hello, I would like to book an appointment at Niramay Clinics. My preferred date/time: ${
-                  [date, timeOfDay].filter(Boolean).join(" · ") || "any"
-                }.`
-              )}`}
-              target="_blank"
-              rel="noopener"
-              className="inline-flex min-h-[48px] items-center rounded-[12px] border border-line bg-white px-5 text-[15px] font-semibold text-ink"
-            >
-              Message on WhatsApp
-            </a>
-          </div>
         </div>
       )}
 
@@ -431,21 +429,67 @@ function FormInner() {
       <input type="hidden" name="startedAt" defaultValue="" />
           <input type="hidden" name="sourcePage" defaultValue="/contact/" />
 
-      <TurnstileWidget />
-
-      <button
-        type="submit"
-        disabled={pending}
-        className={cn(
-          "mt-6 inline-flex h-[52px] w-full items-center justify-center rounded-[14px] px-8 text-[15.5px] font-semibold text-white sm:w-auto",
-          "bg-[linear-gradient(90deg,var(--plum),var(--indigo))] bg-[length:160%_100%] bg-[position:0%_0]",
-          "transition-all duration-300 hover:bg-[position:100%_0] hover:-translate-y-px",
-          "focus-visible:outline-3 focus-visible:outline-plum-500 focus-visible:outline-offset-3",
-          "disabled:opacity-60"
-        )}
-      >
-        {pending ? "Sending…" : "Request appointment"}
-      </button>
+      {waUrl ? (
+        <div
+          role="status"
+          aria-live="polite"
+          className="mt-6 rounded-[14px] border border-line bg-plum-50/60 p-5"
+        >
+          <h3
+            ref={sentHeadingRef}
+            tabIndex={-1}
+            className="text-[16px] font-semibold text-ink focus:outline-none"
+          >
+            Your message is ready in WhatsApp
+          </h3>
+          <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-600">
+            Press Send in WhatsApp to request your appointment. {site.name}&rsquo;s team will
+            confirm your time by WhatsApp or phone.
+          </p>
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[48px] items-center rounded-[12px] bg-plum px-5 text-[15px] font-semibold text-white"
+            >
+              Open WhatsApp again
+            </a>
+            <button
+              type="button"
+              onClick={() => setWaUrl(null)}
+              className="min-h-[48px] rounded-[12px] px-4 text-[15px] font-semibold text-ink-600 underline underline-offset-2"
+            >
+              Edit details
+            </button>
+          </div>
+          <p className="mt-3 text-[14px] leading-relaxed text-ink-600">
+            No WhatsApp? Call{" "}
+            <a href={site.phone.tel} className="font-medium text-plum underline underline-offset-2">
+              {site.phone.display}
+            </a>
+          </p>
+        </div>
+      ) : (
+        <>
+          <button
+            type="submit"
+            ref={submitRef}
+            className={cn(
+              "mt-6 inline-flex h-[52px] w-full items-center justify-center rounded-[14px] px-8 text-[15.5px] font-semibold text-white sm:w-auto",
+              "bg-[linear-gradient(90deg,var(--plum),var(--indigo))] bg-[length:160%_100%] bg-[position:0%_0]",
+              "transition-all duration-300 hover:bg-[position:100%_0] hover:-translate-y-px",
+              "focus-visible:outline-3 focus-visible:outline-plum-500 focus-visible:outline-offset-3",
+              "disabled:opacity-60"
+            )}
+          >
+            <WhatsAppIcon size={20} aria-hidden className="mr-2" /> Send on WhatsApp
+          </button>
+          <p className="mt-4 text-[14px] leading-relaxed text-ink-600">
+            WhatsApp opens with your details written for you. Press Send in WhatsApp to finish.
+          </p>
+        </>
+      )}
       <p className="mt-4 text-[14px] leading-relaxed text-ink-600">
         Please do not include detailed medical information or upload reports here. Bring them to
         your visit.

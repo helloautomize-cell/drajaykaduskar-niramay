@@ -1,4 +1,6 @@
 import { z } from "zod";
+import { site } from "@/lib/site-config";
+import { closedWeekdays } from "@/lib/booking";
 
 /** Shared Zod schemas — used by the client forms AND the server actions. */
 
@@ -102,6 +104,16 @@ export const appointmentSchema = appointmentBase.superRefine((v, ctx) => {
       const max = new Date(today); max.setDate(max.getDate() + 60);
       if (d < today) ctx.addIssue({ code: "custom", path: ["date"], message: "Please choose a date from today onwards" });
       else if (d > max) ctx.addIssue({ code: "custom", path: ["date"], message: "Please choose a date within the next 60 days" });
+      else {
+        const closed = closedWeekdays().find((w) => w.index === d.getDay());
+        if (closed) {
+          ctx.addIssue({
+            code: "custom",
+            path: ["date"],
+            message: `${site.name} does not consult on ${closed.name}s. Please choose another day.`,
+          });
+        }
+      }
     }
   }
 });

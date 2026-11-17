@@ -9,8 +9,16 @@ const results = [];
 const ok = (name, cond, extra = "") => results.push(`${cond ? "PASS" : "FAIL"} ${name}${extra ? " — " + extra : ""}`);
 
 const browser = await chromium.launch();
-const page = await (await browser.newContext(ctx)).newPage();
+const context = await browser.newContext(ctx);
+const page = await context.newPage();
 page.on("pageerror", (e) => results.push(`PAGEERROR ${e.message}`));
+
+// window.open("https://wa.me/…") surfaces as a context "page" event.
+const popupFor = (action, timeout = 8000) =>
+  Promise.all([
+    context.waitForEvent("page", { timeout }).catch(() => null),
+    action(),
+  ]).then(([p]) => p);
 
 // --- appointment form: empty submit ---
 await page.goto(`${base}/contact/#book`, { waitUntil: "networkidle" });
@@ -44,18 +52,35 @@ await page.click("button[type=submit]");
 await page.waitForTimeout(1200);
 ok("guardian name required", await page.locator("#f-guardianName").isVisible().catch(() => false));
 await page.fill("#f-guardianName", "Test Parent");
-await page.waitForSelector('button[type=submit]:not([disabled])');
-await page.click("button[type=submit]");
-await page.waitForURL(/thank-you/, { timeout: 25000 }).catch(() => {});
-if (!/thank-you/.test(page.url())) {
-  const alerts = await page.$$eval("[role=alert]", (els) => els.map((e) => e.textContent.slice(0, 100)));
-  const btnDisabled = await page.locator("button[type=submit]").isDisabled();
-  results.push("DEBUG alerts=" + JSON.stringify(alerts) + " disabled=" + btnDisabled);
-}
-ok("guardian flow -> thank-you", /thank-you/.test(page.url()), page.url());
-ok("appointment thank-you copy", await page.locator("text=30 to 90 minutes").isVisible().catch(() => false));
+const popup = await popupFor(() => page.click("button[type=submit]"));
+await page.waitForTimeout(800);
+// wa.me 302s to api.whatsapp.com/send — accept either host for the popup.
+const waUrl = popup ? popup.url() : "";
+ok("valid submit opens WhatsApp", /wa\.me\/918459141584|api\.whatsapp\.com\/send.*phone=918459141584/.test(waUrl), waUrl.slice(0, 90));
+if (popup) await popup.close().catch(() => {});
+ok("sent panel shown", await page.locator("text=Your message is ready in WhatsApp").isVisible().catch(() => false));
+ok("stayed on /contact/", page.url().includes("/contact/"), page.url().slice(0, 80));
+const againHref = await page.locator("text=Open WhatsApp again").getAttribute("href").catch(() => "");
+ok("wa link is wa.me/918459141584", (againHref || "").startsWith("https://wa.me/918459141584?text="), (againHref || "").slice(0, 60));
+const msg = decodeURIComponent((againHref || "").split("text=")[1] || "");
+for (const line of [
+  "*Patient's full name:* Test Patient",
+  "*Mobile number:* +918459141584",
+  "*Patient's age:* 12 years",
+  "*Reason for visit:* Diabetes",
+  "*Preferred date:* Flexible",
+  "*I am a parent or guardian booking for a patient under 18:* Yes",
+  "*Parent or guardian's name:* Test Parent",
+  "I agree to be contacted about this appointment.",
+  "Sent from www.niramayclinics.com",
+]) ok(`message line: ${line.slice(0, 45)}`, msg.includes(line), msg.split("\n").find((l) => l.startsWith("*" + line.slice(1, 20))) || "");
+// "Edit details" restores the form with values intact
+await page.click("text=Edit details");
+await page.waitForTimeout(500);
+ok("edit brings form back filled", (await page.inputValue("#f-name")) === "Test Patient");
+ok("submit button back", await page.locator("button[type=submit]").isVisible().catch(() => false));
 
-// --- Sunday note ---
+// --- Sunday note + refusal ---
 await page.goto(`${base}/contact/#book`, { waitUntil: "networkidle" });
 const nextSunday = new Date();
 nextSunday.setDate(nextSunday.getDate() + ((7 - nextSunday.getDay()) % 7 || 7));
@@ -64,6 +89,18 @@ await page.fill("#f-date", sunIso);
 await page.waitForTimeout(500);
 const dateVal = await page.inputValue("#f-date");
 ok("Sunday note shown", await page.locator("text=closed on Sundays").count() > 0, sunIso + " set:" + dateVal);
+await page.fill("#f-name", "Test Patient");
+await page.fill("#f-phone", "8459141584");
+await page.fill("#f-ageValue", "30");
+await page.selectOption("#f-reason", "Diabetes");
+await page.check("#f-consent");
+const sunPopup = await popupFor(() => page.click("button[type=submit]"), 3000);
+await page.waitForTimeout(800);
+ok(
+  "Sunday refused by validation",
+  (await page.locator("text=does not consult on Sundays").count()) > 0 && !sunPopup
+);
+if (sunPopup) await sunPopup.close().catch(() => {});
 
 // --- prefill ---
 await page.goto(`${base}/diabetes/type-2-diabetes/`, { waitUntil: "networkidle" });
@@ -76,7 +113,7 @@ if (href) {
   ok("form prefilled", doc === "dr-ajay" && reason === "Diabetes", `${doc}/${reason}`);
 }
 
-// --- honeypot: fill hidden field -> silently "succeeds" (stays, no send) ---
+// --- honeypot: fill hidden field -> silently ignored (no popup, no panel) ---
 await page.goto(`${base}/contact/#book`, { waitUntil: "networkidle" });
 await page.evaluate(() => { document.querySelector("[name=company]").value = "spammy"; });
 await page.fill("#f-name", "Bot Spam");
@@ -84,9 +121,11 @@ await page.fill("#f-phone", "8459141584");
 await page.fill("#f-ageValue", "30");
 await page.selectOption("#f-reason", "Diabetes");
 await page.check("#f-consent");
-await page.click("button[type=submit]");
-await page.waitForURL(/thank-you/, { timeout: 25000 }).catch(() => {});
-ok("honeypot -> silent success", /thank-you/.test(page.url()), page.url());
+const hpPopup = await popupFor(() => page.click("button[type=submit]"), 3000);
+await page.waitForTimeout(800);
+const hpPanel = await page.locator("text=Your message is ready in WhatsApp").isVisible().catch(() => false);
+ok("honeypot -> silently ignored", !hpPopup && !hpPanel && page.url().includes("/contact/"), page.url());
+if (hpPopup) await hpPopup.close().catch(() => {});
 
 // --- workshop form ---
 await page.goto(`${base}/blooming-buds/workshops/`, { waitUntil: "networkidle" });
@@ -107,8 +146,8 @@ await page.waitForURL(/thank-you.*workshop/, { timeout: 15000 }).catch(() => {})
 ok("workshop -> thank-you?type=workshop", /type=workshop/.test(page.url()), page.url());
 ok("workshop thank-you copy", await page.locator("text=2 working days").isVisible().catch(() => false));
 
-// --- forced failure path needs RESEND off; check fatal branch exists ---
-results.push("NOTE failure-state test needs RESEND_API_KEY unset AND FORM_TEST_MODE unset — manual");
+// --- workshop failure path needs RESEND off; appointment has no send path ---
+results.push("NOTE workshop failure-state test needs RESEND_API_KEY unset AND FORM_TEST_MODE unset — manual");
 
 console.log(results.join("\n"));
 await browser.close();
