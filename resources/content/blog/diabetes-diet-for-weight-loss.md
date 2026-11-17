@@ -125,7 +125,7 @@ Yes, in controlled portions, preferably whole fruit.
 
 - Full guide: [diabetes diet](/health-library/diabetes-diet-for-indians/)
 - [Can People With Diabetes Eat Rice? Practical Tips](/health-library/can-people-with-diabetes-eat-rice/)
-- [Best Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
+- [Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
 - [Fruits for Diabetes: Which, How Much and When](/health-library/fruits-for-diabetes-which-how-much-when/)
 - [Diabetes and Sweets: Handling Mithai Without Spikes](/health-library/diabetes-and-sweets-handling-mithai/)
 

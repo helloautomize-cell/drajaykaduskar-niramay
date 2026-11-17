@@ -10,6 +10,7 @@ updated: "2026-10-06"
 category: "Diabetes Diet for Indians"
 reading_time: "4 min read"
 excerpt: "Can you eat mithai with diabetes? Learn how to enjoy festival sweets in small portions, time them well and keep blood sugar steady without feeling left out."
+meta_description: "Can you eat mithai with diabetes? How much, when and which festival sweets to choose so blood sugar stays steady, from a diabetologist in Nagpur."
 image: "blog/diabetes-and-sweets-handling-mithai.webp"
 image_alt: "Middle-aged Indian couple enjoying a small piece of mithai from a festive plate with fruits"
 sources:
@@ -153,7 +154,7 @@ Check about two hours after the first bite. This shows your post-meal peak. If i
 
 - Full guide: [diabetes diet](/health-library/diabetes-diet-for-indians/)
 - [Can People With Diabetes Eat Rice? Practical Tips](/health-library/can-people-with-diabetes-eat-rice/)
-- [Best Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
+- [Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
 - [Fruits for Diabetes: Which, How Much and When](/health-library/fruits-for-diabetes-which-how-much-when/)
 - [Diabetes Diet for Weight Loss: An Indian Plate Guide](/health-library/diabetes-diet-for-weight-loss/)
 

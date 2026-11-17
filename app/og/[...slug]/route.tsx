@@ -1,5 +1,6 @@
 import { ogImage } from "@/lib/og-image";
 import { pageByUrl, postBySlug } from "@/lib/content/pages";
+import { allAnswers, answerBySlug } from "@/lib/content/answers";
 
 /**
  * Per-page Open Graph image generator: /og/<page path> renders the branded
@@ -16,7 +17,8 @@ export function generateStaticParams() {
     .map((u) => u.split("/").filter(Boolean))
     .filter((s) => s.length > 0);
   const posts = [...postBySlug().keys()].map((s) => ["health-library", s]);
-  return [...pages, ...posts].map((slug) => ({ slug }));
+  const answers = [["answers"], ...allAnswers().map((a) => ["answers", a.slug])];
+  return [...pages, ...posts, ...answers].map((slug) => ({ slug }));
 }
 
 export async function GET(
@@ -29,6 +31,13 @@ export async function GET(
     const post = postBySlug().get(slug[1]);
     if (!post) return new Response("not found", { status: 404 });
     return ogImage(post.meta.title, "Health Library");
+  }
+
+  if (slug[0] === "answers") {
+    if (slug.length === 1) return ogImage("Patient Answers", "Questions patients ask");
+    const a = answerBySlug(slug[1]);
+    if (!a) return new Response("not found", { status: 404 });
+    return ogImage(a.meta.title, "Patient Answers");
   }
 
   const url = "/" + slug.join("/") + "/";

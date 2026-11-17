@@ -126,7 +126,7 @@ It helps, but combining with diet works better.
 - Full guide: [diabetes and obesity](/health-library/diabetes-and-obesity-diabesity-guide/)
 - [Prediabetes and Weight Loss: How Much Helps?](/health-library/prediabetes-weight-loss-how-much-helps/)
 - [Belly Fat, Diabetes and Metabolic Health: Why Waist Matters](/health-library/belly-fat-diabetes-metabolic-health-waist-size/)
-- [Can Type 2 Diabetes Be Reversed or Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
+- [Can Type 2 Diabetes Be Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
 - [What Is Insulin Resistance? Symptoms and Causes](/health-library/what-is-insulin-resistance-symptoms-causes-weight/)
 - [Why Is Weight Loss So Hard With Type 2 Diabetes?](/health-library/why-hard-to-lose-weight-with-type-2-diabetes/)
 - [What Is Diabesity? Understanding Diabetes and Obesity Together](/health-library/what-is-diabesity/)

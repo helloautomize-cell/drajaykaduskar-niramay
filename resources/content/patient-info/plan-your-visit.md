@@ -4,6 +4,7 @@ title: "Plan your visit"
 url: "/plan-your-visit/"
 seo_title: "Plan Your Visit | Niramay Clinics, Nagpur"
 meta_description: "How to reach Niramay Clinics, Dhantoli, Nagpur: timings, what to bring, fasting tests, parking, accessibility and fees."
+seo_description: "Niramay Clinics address and timings: opp. Dinanath High School, Dhantoli, Nagpur. OPD Mon to Sat, 8:30 am to 6 pm. What to bring, parking, fasting tests."
 schema: "WebPage"
 images:
   - "Niramay clinic outside.jpg"

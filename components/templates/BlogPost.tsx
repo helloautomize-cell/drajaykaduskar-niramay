@@ -1,3 +1,5 @@
+import { PatientAnswers } from "@/components/sections/PatientAnswers";
+import type { AnswerPage } from "@/lib/content/answers";
 import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -26,6 +28,7 @@ export function BlogPostTemplate({
   relatedPages,
   relatedPosts,
   cluster,
+  answers = [],
 }: {
   post: BlogPost;
   doc: RenderedDoc;
@@ -34,6 +37,7 @@ export function BlogPostTemplate({
   relatedPages: RelatedService[];
   relatedPosts: BlogPost[];
   cluster?: BlogCluster;
+  answers?: AnswerPage[];
 }) {
   const meta = post.meta;
   const reviewedOn = meta.reviewed || meta.updated || meta.published;
@@ -130,6 +134,8 @@ export function BlogPostTemplate({
             </div>
           </section>
         )}
+
+        <PatientAnswers answers={answers} />
 
         {relatedPosts.length > 0 && (
           <section aria-label="Related articles" className="mt-12">

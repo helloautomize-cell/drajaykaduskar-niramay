@@ -4,6 +4,7 @@ title: "Dr. Ajay V. Kaduskar"
 url: "/doctors/dr-ajay-kaduskar/"
 seo_title: "Dr. Ajay Kaduskar, Diabetologist in Dhantoli, Nagpur"
 meta_description: "Dr. Ajay V. Kaduskar, MD (Medicine), PGDHSc (Diabetology), FEACD. Diabetes, obesity, thyroid and metabolic care in Dhantoli, Nagpur."
+seo_description: "Dr. Ajay V. Kaduskar, diabetologist in Dhantoli, Nagpur: MD (Medicine), PGDHSc (Diabetology), 20+ years. OPD Mon to Sat, 8:30 am to 6 pm. Call 84591 41584."
 schema: "Physician (name, qualifications, medicalSpecialty: Endocrine/Cardiovascular/PrimaryCare, worksFor, address, sameAs: Google profile), ProfilePage"
 images:
   - "Dr ajay.jpg"

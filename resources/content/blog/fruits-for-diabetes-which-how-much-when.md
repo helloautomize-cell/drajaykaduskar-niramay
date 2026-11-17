@@ -145,7 +145,7 @@ Dried fruits like dates and raisins are high in concentrated sugar. Very small p
 
 - Full guide: [diabetes diet](/health-library/diabetes-diet-for-indians/)
 - [Can People With Diabetes Eat Rice? Practical Tips](/health-library/can-people-with-diabetes-eat-rice/)
-- [Best Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
+- [Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
 - [Diabetes and Sweets: Handling Mithai Without Spikes](/health-library/diabetes-and-sweets-handling-mithai/)
 - [Prediabetes Diet: What to Eat in an Indian Diet](/health-library/prediabetes-diet-indian-what-to-eat/)
 - [Diabetes Diet for Weight Loss: An Indian Plate Guide](/health-library/diabetes-diet-for-weight-loss/)

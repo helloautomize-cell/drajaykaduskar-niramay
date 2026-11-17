@@ -78,7 +78,7 @@ export const site = {
   // kept as supplied (they do not expand to a maps URL server-side).
   googleProfiles: {
     clinic: { name: "Niramay Clinics", mapsUrl: "https://share.google/XGh17hkp504YbN9hw", reviewUrl: "" },
-    drAjay: { name: "Dr. Ajay V. Kaduskar", mapsUrl: "https://share.google/ip7orgXgB7S7Go6vh", reviewUrl: "" },
+    drAjay: { name: "Dr. Ajay V. Kaduskar", mapsUrl: "https://share.google/TFqqw0YU2MJcRVRft", reviewUrl: "" },
   },
   social: {
     // No social media (client-answers §6-10). Icons stay hidden.

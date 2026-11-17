@@ -10,6 +10,7 @@ updated: "2026-10-10"
 category: "Technology and Evolution of GLP-1"
 reading_time: "4 min read"
 excerpt: "GLP-1 pens are designed to make injections simple, accurate and comfortable to use. Learn how the pen works, what the parts do and why modern needles are so fine."
+meta_description: "How a GLP-1 injection pen works: the cartridge, plunger, dose dial and fine needle explained simply, with tips for an accurate and comfortable injection."
 image: "blog/how-glp-1-injection-pens-work-technology.webp"
 image_alt: "Injection pen device laid on a clean table next to a small needle cap"
 sources:

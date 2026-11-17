@@ -119,6 +119,7 @@ export const patientInfoLinks: NavLink[] = [
   { label: "Plan your visit", href: "/plan-your-visit/" },
   { label: "FAQs", href: "/faqs/" },
   { label: "Health Library", href: "/health-library/" },
+  { label: "Patient Answers", href: "/answers/" },
   { label: "Contact us", href: "/contact/" },
   // "Patient Rights" lives only in the Legal footer column — not duplicated here
 ];

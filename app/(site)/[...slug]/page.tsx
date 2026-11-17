@@ -30,6 +30,7 @@ import {
   SITE_URL,
 } from "@/lib/seo";
 import { clusterFor } from "@/lib/blog-clusters";
+import { answersForUrl, answersForUrls } from "@/lib/content/answers";
 import {
   diabetesHeartGroups,
   childTeenGroups,
@@ -83,12 +84,13 @@ export function generateMetadata({ params }: { params: Promise<{ slug?: string[]
           ? { absolute: post.meta.seo_title }
           : post.meta.title,
         description:
+          post.meta.meta_description ||
           post.meta.excerpt ||
           `An article by ${post.meta.author} on the Niramay Clinics Health Library.`,
         alternates: { canonical: post.meta.url },
         openGraph: {
           title: post.meta.seo_title || post.meta.title,
-          description: post.meta.excerpt || undefined,
+          description: post.meta.meta_description || post.meta.excerpt || undefined,
           url: post.meta.url,
           siteName: site.name,
           locale: "en_IN",
@@ -149,6 +151,15 @@ const SERVICE_CLUSTERS: Record<string, number[]> = {
   "/nutrition-lifestyle-counselling/": [3],
   "/preventive-health-check-ups/": [2, 10],
 };
+
+/** Fallback service URLs per Health Library cluster (posts without `related`). */
+const SERVICE_FOR_CLUSTER: Record<number, string[]> = Object.entries(SERVICE_CLUSTERS).reduce(
+  (acc, [u, cs]) => {
+    for (const c of cs) (acc[c] ??= []).push(u);
+    return acc;
+  },
+  {} as Record<number, string[]>
+);
 
 /** Articles for the "From our Health Library" block on a service page:
  *  posts that name this URL in `related` first, then same-cluster posts. */
@@ -327,6 +338,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug?: st
           relatedPages={relatedPages}
           relatedPosts={relatedPosts}
           cluster={cluster}
+          answers={answersForUrls(post.meta.related.length ? post.meta.related : SERVICE_FOR_CLUSTER[Number(post.meta.cluster)] ?? [])}
         />
       </>
     );
@@ -402,6 +414,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug?: st
             reviewer={reviewer}
             subServices={hubSubServices(url)}
             articles={relatedArticlesFor(url)}
+            answers={answersForUrl(url)}
           />
         </>
       );
@@ -418,6 +431,7 @@ export default async function CatchAll({ params }: { params: Promise<{ slug?: st
             reviewer={reviewer}
             related={relatedFor(url)}
             articles={relatedArticlesFor(url)}
+            answers={answersForUrl(url)}
             parent={crumbs.length > 1 ? crumbs[crumbs.length - 2] : undefined}
           />
         </>

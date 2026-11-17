@@ -4,6 +4,7 @@ title: "Niramay Laboratory"
 url: "/lab/"
 seo_title: "Pathology Lab in Dhantoli, Nagpur | Niramay Laboratory"
 meta_description: "Niramay Laboratory, Dhantoli: blood and urine tests with automated analysers, open 7 am to 7 pm, with home sample collection."
+seo_description: "Niramay Laboratory, the diagnostic centre at Niramay Clinics, Dhantoli, Nagpur: blood and urine tests, Mon to Sat 7 am to 7 pm, with home sample collection."
 schema: "MedicalWebPage, DiagnosticLab"
 images:
   - "NirmayClinics_Inhouse_pathology.jpg"

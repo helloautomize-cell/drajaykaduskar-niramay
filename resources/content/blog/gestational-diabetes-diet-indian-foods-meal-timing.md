@@ -10,6 +10,7 @@ updated: "2026-10-19"
 category: "Gestational Diabetes"
 reading_time: "5 min read"
 excerpt: "Food is the most powerful tool for controlling gestational diabetes. You do not need to give up Indian food. Guidance from Dr. Ajay V...."
+meta_description: "Gestational diabetes diet with Indian foods: what to eat at each meal, meal timing and snacks that keep sugar in range in pregnancy."
 image: "blog/gestational-diabetes-diet-indian-foods-meal-timing.webp"
 image_alt: "Balanced Indian thali with dal, vegetables, a small portion of rice, roti and curd"
 sources:

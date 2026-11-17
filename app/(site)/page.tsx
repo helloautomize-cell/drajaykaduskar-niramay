@@ -74,11 +74,11 @@ const home = pageByUrl().get("/")!;
 export function generateMetadata(): Metadata {
   return {
     title: { absolute: home.meta.seo_title || home.meta.title },
-    description: home.meta.meta_description,
+    description: home.meta.seo_description || home.meta.meta_description,
     alternates: { canonical: "/" },
     openGraph: {
       title: home.meta.seo_title || home.meta.title,
-      description: home.meta.meta_description,
+      description: home.meta.seo_description || home.meta.meta_description,
       url: "/",
       siteName: site.name,
       locale: "en_IN",

@@ -1,3 +1,5 @@
+import type { AnswerPage } from "@/lib/content/answers";
+import { AnswerGroupIcon } from "@/components/sections/PatientAnswers";
 import Image from "next/image";
 import Link from "next/link";
 import type { RootContent, List } from "mdast";
@@ -91,12 +93,15 @@ export function DoctorProfileTemplate({
   heroImage,
   keyFactsImage,
   articles,
+  answers = [],
 }: {
   page: ContentPage;
   doctor: Doctor;
   heroImage: string;
   keyFactsImage?: string;
   articles: { title: string; href: string }[];
+  /** patient answer pages this doctor reviewed */
+  answers?: AnswerPage[];
 }) {
   const { intro, sections } = splitBody(page.body);
 
@@ -232,6 +237,26 @@ export function DoctorProfileTemplate({
               </section>
             ))}
 
+            {answers.length > 0 && (
+              <section aria-labelledby="answers-reviewed" className="mt-9 scroll-mt-28" id="answers-reviewed">
+                <h2 id="answers-reviewed" className="t-h4 text-ink">
+                  Patient answers reviewed by {doctor.shortName}
+                </h2>
+                <ul className="mt-3 space-y-2">
+                  {answers.map((a) => (
+                    <li key={a.slug} className="flex items-start gap-2">
+                      <AnswerGroupIcon group={a.meta.group} size={18} className="mt-1 shrink-0 text-plum" />
+                      <Link
+                        href={a.meta.url}
+                        className="font-medium text-plum underline decoration-plum/30 underline-offset-2 hover:decoration-plum"
+                      >
+                        {a.meta.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             {articles.length > 0 && (
               <section
                 aria-labelledby="articles-by-doctor"

@@ -128,7 +128,7 @@ Yes. Eating vegetables and protein before rice can slow sugar absorption and red
 #### Related reading
 
 - Full guide: [diabetes diet](/health-library/diabetes-diet-for-indians/)
-- [Best Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
+- [Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
 - [Fruits for Diabetes: Which, How Much and When](/health-library/fruits-for-diabetes-which-how-much-when/)
 - [Prediabetes Diet: What to Eat in an Indian Diet](/health-library/prediabetes-diet-indian-what-to-eat/)
 - [Diabetes and Sweets: Handling Mithai Without Spikes](/health-library/diabetes-and-sweets-handling-mithai/)

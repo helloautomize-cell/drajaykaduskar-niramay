@@ -43,7 +43,7 @@ function walk(dir: string): string[] {
   return out;
 }
 
-function splitFrontmatter(raw: string, file: string): { data: unknown; body: string } {
+export function splitFrontmatter(raw: string, file: string): { data: unknown; body: string } {
   const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
   if (!m) throw new Error(`[content] ${file}: missing YAML frontmatter block`);
   let data: unknown;
@@ -84,7 +84,7 @@ function stripHeader(body: string): { body: string; h1: string } {
 }
 
 /** Last content-change date for a file: git commit date, else file mtime. */
-function contentModified(file: string): string {
+export function contentModified(file: string): string {
   try {
     const iso = execFileSync("git", ["log", "-1", "--format=%cI", "--", file], {
       cwd: process.cwd(),
@@ -109,7 +109,9 @@ let postBySlugCache: Map<string, BlogPost> | null = null;
 
 export function allPages(): ContentPage[] {
   if (pagesCache) return pagesCache;
-  const files = walk(CONTENT_ROOT).filter((f) => !f.includes(`${path.sep}blog${path.sep}`));
+  const files = walk(CONTENT_ROOT).filter(
+    (f) => !f.includes(`${path.sep}blog${path.sep}`) && !f.includes(`${path.sep}answers${path.sep}`)
+  );
   const pages: ContentPage[] = [];
   for (const file of files) {
     const rel = path.relative(CONTENT_ROOT, file);

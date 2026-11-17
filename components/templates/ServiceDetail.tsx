@@ -1,3 +1,5 @@
+import { PatientAnswers } from "@/components/sections/PatientAnswers";
+import type { AnswerPage } from "@/lib/content/answers";
 import Image from "next/image";
 import Link from "next/link";
 import { altFor } from "@/lib/alt-text";
@@ -29,6 +31,7 @@ export function ServiceDetailTemplate({
   reviewer,
   related,
   articles = [],
+  answers = [],
   parent,
 }: {
   page: ContentPage;
@@ -39,6 +42,7 @@ export function ServiceDetailTemplate({
   reviewer: Doctor | null;
   related: RelatedService[];
   articles?: { title: string; href: string }[];
+  answers?: AnswerPage[];
   /** parent hub — rendered as a "Part of" back-link under the byline */
   parent?: { label: string; href: string };
 }) {
@@ -125,6 +129,7 @@ export function ServiceDetailTemplate({
                 </ul>
               </section>
             )}
+            <PatientAnswers answers={answers} />
             {reviewer && (
               <ReviewerBox
                 doctor={reviewer}

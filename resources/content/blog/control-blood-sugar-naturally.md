@@ -126,9 +126,9 @@ No. Skipping meals can cause swings in sugar.
 #### Related reading
 
 - Full guide: [type 2 diabetes](/health-library/type-2-diabetes-symptoms-diagnosis-management/)
-- [Can Type 2 Diabetes Be Reversed or Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
+- [Can Type 2 Diabetes Be Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
 - [Can People With Diabetes Eat Rice? Practical Tips](/health-library/can-people-with-diabetes-eat-rice/)
-- [Best Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
+- [Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
 - [First Signs of Type 2 Diabetes You Should Not Ignore](/health-library/first-signs-of-type-2-diabetes/)
 - [How Often Should You Check Blood Sugar and HbA1c?](/health-library/how-often-check-blood-sugar-hba1c/)
 - [When Should You See a Diabetologist?](/health-library/when-to-see-a-diabetologist/)

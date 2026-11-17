@@ -4,6 +4,7 @@ title: "Niramay Pharmacy"
 url: "/pharmacy/"
 seo_title: "Niramay Pharmacy, Dhantoli | Licensed Pharmacy, Nagpur"
 meta_description: "Niramay Pharmacy at Niramay Clinics, Dhantoli: prescribed medicines dispensed by a registered pharmacist, with home delivery in Nagpur."
+seo_description: "Niramay Pharmacy, Dhantoli, Nagpur: prescribed medicines dispensed by a registered pharmacist, Mon to Sat 8:30 am to 8 pm, with home delivery in Nagpur."
 schema: "Pharmacy"
 images:
   - "NirmayClinics_Pharmacy.jpg"

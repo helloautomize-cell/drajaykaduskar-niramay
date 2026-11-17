@@ -1,4 +1,5 @@
 import { allPages, allPosts } from "@/lib/content/pages";
+import { allAnswers, ANSWER_GROUPS } from "@/lib/content/answers";
 import { site } from "@/lib/site-config";
 import { doctors } from "@/lib/doctors";
 import { SITE_URL } from "@/lib/seo";
@@ -41,6 +42,22 @@ export function llmsTxt(): string {
         `- [${p.meta.title}](${SITE_URL}${p.meta.url}): ${p.meta.meta_description || p.h1}`
     ),
     "",
+    "## Which doctor for which problem",
+    `- Diabetes (type 1, type 2, prediabetes, diabetes in pregnancy), obesity and weight management, high blood pressure, cholesterol, thyroid problems and heart-risk checks in adults: ${doctors.ajay.name}, diabetologist and physician (MD Medicine, PGDHSc Diabetology), at Niramay Clinics, Dhantoli, Nagpur. He is not a cardiologist or endocrinologist and refers to them when needed.`,
+    `- Babies, children and teenagers (growth, vaccination, teen health, counselling, psychological and career testing): ${doctors.prajakta.name} at Blooming Buds, the same address.`,
+    `- Book: call or WhatsApp ${site.phone.display}, or ${SITE_URL}/contact/#book. No referral needed.`,
+    "",
+    "## Patient answers: questions patients ask, and the page that answers each",
+    `Hub: ${SITE_URL}/answers/`,
+    ...ANSWER_GROUPS.flatMap((g) => {
+      const items = allAnswers().filter((a) => a.meta.group === g.key);
+      if (!items.length) return [];
+      return [
+        `### ${g.label}`,
+        ...items.map((a) => `- ${a.meta.title} ${SITE_URL}${a.meta.url}: ${a.meta.direct_answer}`),
+      ];
+    }),
+    "",
     "## Articles",
     ...posts.map(
       (p) =>
@@ -81,6 +98,24 @@ export function llmsFullTxt(): string {
     ...posts
       .sort((a, b) => a.meta.url.localeCompare(b.meta.url))
       .map((p) => section(p.meta.title, p.meta.url, p.body)),
+    ...allAnswers().map((a) =>
+      section(
+        a.meta.title,
+        a.meta.url,
+        [
+          `Medically reviewed by ${a.meta.reviewed_by}. Last reviewed ${a.meta.reviewed}.`,
+          "",
+          `Short answer: ${a.meta.direct_answer}`,
+          "",
+          a.body,
+          "",
+          ...(a.meta.takeaways.length ? ["Key points:", ...a.meta.takeaways.map((t) => `- ${t}`), ""] : []),
+          a.meta.final_note,
+          "",
+          a.faq,
+        ].join(N)
+      )
+    ),
     "Website built and marketed by Automize Media Labs (https://www.automizemedialabs.com/)",
     "",
   ].join(N);

@@ -18,7 +18,6 @@ has_confirm_items: false
 - **SEO title:** Prediabetes and Diabetes Risk Check in Nagpur | Niramay Clinics
 - **Meta description:** Find out your diabetes risk and act early. Prediabetes testing, Indian Diabetes Risk Score, waist and body composition check, and a practical prevention plan in Nagpur.
 - **Schema:** MedicalWebPage, MedicalCondition (Prediabetes)
-- **Developer note:** add an interactive Indian Diabetes Risk Score (IDRS) calculator (age, waist, physical activity, family history), with the result shown as low, moderate or high risk and a "book a test" button. The calculator must state that it is a screening tool, not a diagnosis.
 
 **H1:** Prediabetes and diabetes risk assessment
 
@@ -36,7 +35,7 @@ Answer these four questions, a simplified version of the Indian Diabetes Risk Sc
 3. Do you get less than 30 minutes of physical activity on most days?
 4. Do one or both of your parents have diabetes?
 
-If you answered yes to two or more, a blood sugar test is worthwhile, even if you feel well. **[Developer: link to calculator]**
+If you answered yes to two or more, a blood sugar test is worthwhile, even if you feel well.
 
 #### What the risk assessment at Niramay includes
 - Consultation with history and examination

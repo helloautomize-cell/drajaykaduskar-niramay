@@ -4,6 +4,7 @@ title: "About Niramay Clinics"
 url: "/about/"
 seo_title: "About Niramay Clinics | Specialist Practice in Nagpur"
 meta_description: "Niramay Clinics is a family-run specialist practice in Nagpur for diabetes, heart and metabolic care, and child and adolescent health."
+seo_description: "Niramay Clinics, Dhantoli, Nagpur, since 2006: Dr. Ajay Kaduskar for diabetes, heart and thyroid care, and Dr. Prajakta Kaduskar for children and teens."
 schema: "AboutPage, MedicalClinic"
 images:
   - "NiramayClinics_slide_img6.jpg"

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { allPages, allPosts } from "@/lib/content/pages";
+import { allAnswers } from "@/lib/content/answers";
 import { SITE_URL } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -17,5 +18,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: p.meta.updated || p.meta.published || undefined,
     changeFrequency: "yearly" as const,
   }));
-  return [...pages, ...posts];
+  const answers = allAnswers();
+  const answerEntries = [
+    {
+      url: `${SITE_URL}/answers/`,
+      lastModified: answers.map((a) => a.meta.published).sort().pop() || undefined,
+      changeFrequency: "monthly" as const,
+    },
+    ...answers.map((a) => ({
+      url: `${SITE_URL}${a.meta.url}`,
+      lastModified: a.meta.published > a.meta.reviewed ? a.meta.published : a.meta.reviewed,
+      changeFrequency: "yearly" as const,
+    })),
+  ];
+  return [...pages, ...posts, ...answerEntries];
 }

@@ -517,7 +517,7 @@ Yes. Nutrition, physical activity, weight management where appropriate, sleep an
 
 - [First Signs of Type 2 Diabetes You Should Not Ignore](/health-library/first-signs-of-type-2-diabetes/)
 - [How to Control Blood Sugar Naturally: What Works and What Does Not](/health-library/control-blood-sugar-naturally/)
-- [Can Type 2 Diabetes Be Reversed or Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
+- [Can Type 2 Diabetes Be Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
 - [How Often Should You Check Blood Sugar and HbA1c?](/health-library/how-often-check-blood-sugar-hba1c/)
 - [When Should You See a Diabetologist?](/health-library/when-to-see-a-diabetologist/)
 

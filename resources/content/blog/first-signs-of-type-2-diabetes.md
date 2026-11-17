@@ -138,7 +138,7 @@ Dark, velvety patches in the neck or armpits, called acanthosis nigricans, often
 #### Related reading
 
 - Full guide: [type 2 diabetes](/health-library/type-2-diabetes-symptoms-diagnosis-management/)
-- [Can Type 2 Diabetes Be Reversed or Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
+- [Can Type 2 Diabetes Be Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
 - [Prediabetes HbA1c: What the Number Means](/health-library/prediabetes-hba1c-what-the-number-means/)
 - [How to Control Blood Sugar Naturally: What Works and What Does Not](/health-library/control-blood-sugar-naturally/)
 - [How Often Should You Check Blood Sugar and HbA1c?](/health-library/how-often-check-blood-sugar-hba1c/)

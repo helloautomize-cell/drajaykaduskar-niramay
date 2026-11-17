@@ -128,6 +128,6 @@ Often every three to six months, or as advised.
 - [Diabetes and Kidney Disease: Which Tests You Need](/health-library/diabetes-and-kidney-disease-tests-you-should-have/)
 - [First Signs of Type 2 Diabetes You Should Not Ignore](/health-library/first-signs-of-type-2-diabetes/)
 - [How to Control Blood Sugar Naturally: What Works and What Does Not](/health-library/control-blood-sugar-naturally/)
-- [Can Type 2 Diabetes Be Reversed or Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
+- [Can Type 2 Diabetes Be Put Into Remission?](/health-library/can-type-2-diabetes-be-reversed-remission/)
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

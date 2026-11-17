@@ -8,6 +8,8 @@ export const pageFrontmatter = z.object({
   url: z.string().default(""),
   seo_title: z.string().default(""),
   meta_description: z.string().default(""),
+  /** search snippet override; meta_description stays as the on-page intro */
+  seo_description: z.string().default(""),
   schema: z.string().default(""),
   images: z.array(z.string()).default([]),
   reviewed_by: z.string().default(""),
@@ -43,6 +45,8 @@ export const postFrontmatter = z.object({
   /** YouTube video id for the click-to-load facade */
   video: z.string().default(""),
   excerpt: z.string().default(""),
+  /** search snippet override (falls back to excerpt) */
+  meta_description: z.string().default(""),
   /** related service/page URLs shown as glass cards at the end of the post */
   related: z.array(z.string()).default([]),
   /** alt text for the featured image */

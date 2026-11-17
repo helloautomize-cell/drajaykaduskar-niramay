@@ -28,7 +28,7 @@ export function pageMetadata(meta: PageFrontmatter, opts?: { noindex?: boolean; 
   // seo_title already contains the "| Niramay Clinics, Nagpur" suffix — use
   // absolute so the root title template does not append it a second time.
   const title = meta.seo_title || meta.title;
-  const description = meta.meta_description || undefined;
+  const description = meta.seo_description || meta.meta_description || undefined;
   // Doctor pages get their OG card from the doctors/[slug]/opengraph-image
   // file convention; everything else uses the generated /og/ route.
   const ogImages = meta.url.startsWith("/doctors/")
@@ -536,9 +536,7 @@ export function blogPostingNode(post: {
     isPartOf: { "@id": WEBSITE_ID },
     datePublished: post.published || undefined,
     dateModified: post.updated || post.published || undefined,
-    // Visible byline: written by the clinic team, reviewed by the doctor
-    // (reviewedBy sits on the MedicalWebPage node).
-    author: { "@id": CLINIC_ID },
+    author: { "@id": PHYSICIAN_ID[post.author.id] },
     // reviewedBy lives on the MedicalWebPage node (a WebPage property).
     // Articles need an image: posts without a featured image get the same
     // generated OG card the openGraph metadata points at.
@@ -696,4 +694,52 @@ export function JsonLd({ nodes }: { nodes: (object | null)[] }) {
       }}
     />
   );
+}
+
+/**
+ * MedicalWebPage for a patient answer page (/answers/<slug>/): question-led
+ * page written by the clinic team and reviewed by the doctor. `speakable`
+ * points at the direct answer; `about` reuses the primary service page's
+ * condition, service or test entity by @id (never a new duplicate node).
+ */
+export function answerWebPageNode(a: {
+  title: string;
+  headline?: string;
+  url: string;
+  description: string;
+  abstract: string;
+  aboutId?: string;
+  published: string;
+  reviewed: string;
+  reviewedBy: Doctor;
+  sources: string[];
+  wordCount?: number;
+}) {
+  return {
+    "@type": "MedicalWebPage",
+    "@id": `${SITE_URL}${a.url}#webpage`,
+    name: a.title,
+    headline: a.title,
+    ...(a.headline ? { alternativeHeadline: a.headline } : {}),
+    url: `${SITE_URL}${a.url}`,
+    inLanguage: "en-IN",
+    isPartOf: { "@id": `${SITE_URL}/answers/#webpage` },
+    description: a.description,
+    abstract: a.abstract,
+    speakable: { "@type": "SpeakableSpecification", cssSelector: [".direct-answer"] },
+    about: { "@id": a.aboutId ?? CLINIC_ID },
+    audience: { "@type": "Patient" },
+    author: { "@id": CLINIC_ID },
+    publisher: { "@id": CLINIC_ID },
+    reviewedBy: { "@id": PHYSICIAN_ID[a.reviewedBy.id] },
+    datePublished: a.published,
+    dateModified: a.published > a.reviewed ? a.published : a.reviewed,
+    lastReviewed: a.reviewed,
+    breadcrumb: { "@id": `${SITE_URL}${a.url}#breadcrumb` },
+    image: `${SITE_URL}/og${a.url}`,
+    ...(a.wordCount ? { wordCount: a.wordCount } : {}),
+    ...(a.sources.length
+      ? { citation: a.sources.map((s) => ({ "@type": "CreativeWork", name: s })) }
+      : {}),
+  };
 }

@@ -1,3 +1,5 @@
+import { PatientAnswers } from "@/components/sections/PatientAnswers";
+import type { AnswerPage } from "@/lib/content/answers";
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
@@ -35,6 +37,7 @@ export function ServiceHubTemplate({
   reviewer,
   subServices,
   articles = [],
+  answers = [],
 }: {
   page: ContentPage;
   doc: RenderedDoc;
@@ -45,6 +48,7 @@ export function ServiceHubTemplate({
   reviewer: Doctor | null;
   subServices: ServiceSlide[];
   articles?: { title: string; href: string }[];
+  answers?: AnswerPage[];
 }) {
   const h1 = page.h1 || page.meta.title;
   const words = h1.split(" ");
@@ -143,6 +147,7 @@ export function ServiceHubTemplate({
             </ul>
           </section>
         )}
+        <PatientAnswers answers={answers} />
         {reviewer && (
           <ReviewerBox
             doctor={reviewer}

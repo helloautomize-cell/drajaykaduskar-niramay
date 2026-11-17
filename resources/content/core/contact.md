@@ -4,6 +4,7 @@ title: "Contact us and book an appointment"
 url: "/contact/"
 seo_title: "Contact and Book Appointment | Niramay Clinics"
 meta_description: "Book an appointment at Niramay Clinics, Dhantoli, Nagpur. Call 84591 41584, message on WhatsApp, or send a request online."
+seo_description: "Contact Niramay Clinics, Dhantoli, Nagpur: call or WhatsApp 84591 41584 (8 am to 9 pm daily) or book online. OPD Mon to Sat, 8:30 am to 6 pm."
 schema: "ContactPage, MedicalClinic"
 images:
   - "Niramay clinic outside.jpg"

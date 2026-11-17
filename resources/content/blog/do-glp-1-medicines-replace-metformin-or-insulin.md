@@ -10,6 +10,7 @@ updated: "2026-10-14"
 category: "GLP-1 Medicines"
 reading_time: "4 min read"
 excerpt: "GLP-1 medicines have changed diabetes care, but they do not simply swap out every older treatment. Never stop metformin or insulin on your own."
+meta_description: "GLP-1 vs metformin: is metformin a GLP-1 medicine? Do GLP-1 injections replace metformin or insulin? How doctors combine them, and why not to stop either."
 image: "blog/do-glp-1-medicines-replace-metformin-or-insulin.webp"
 image_alt: "Injection pen, tablets and a glucometer neatly arranged on a clinic table"
 sources:

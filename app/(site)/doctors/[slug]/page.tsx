@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { pageByUrl, allPosts } from "@/lib/content/pages";
 import { doctors } from "@/lib/doctors";
+import { allAnswers } from "@/lib/content/answers";
 import {
   pageMetadata,
   JsonLd,
@@ -76,6 +77,7 @@ export default async function DoctorPage({ params }: { params: Promise<{ slug: s
         heroImage={cfg.hero}
         keyFactsImage={cfg.keyFacts}
         articles={articles}
+        answers={allAnswers().filter((a) => a.meta.reviewed_by.includes(doctor.shortName.split(" ")[1]))}
       />
     </>
   );

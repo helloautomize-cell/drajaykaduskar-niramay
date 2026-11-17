@@ -150,7 +150,7 @@ No special foods are needed. A balanced Indian diet with portion control, more v
 - Full guide: [prediabetes](/health-library/prediabetes-hba1c-blood-sugar-symptoms-prevention/)
 - [Can Prediabetes Go Away? How to Lower Your Risk](/health-library/can-prediabetes-go-away/)
 - [Can People With Diabetes Eat Rice? Practical Tips](/health-library/can-people-with-diabetes-eat-rice/)
-- [Best Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
+- [Indian Breakfast for Diabetes: Options and Mistakes](/health-library/best-indian-breakfast-for-diabetes/)
 - [Diabetes Diet for Indians: What to Eat, What to Limit & How to Build a Practical Meal Plan](/health-library/diabetes-diet-for-indians/)
 - [Prediabetes HbA1c: What the Number Means](/health-library/prediabetes-hba1c-what-the-number-means/)
 - [Prediabetes and Weight Loss: How Much Helps?](/health-library/prediabetes-weight-loss-how-much-helps/)
