@@ -9,7 +9,7 @@ author: "Dr. Prajakta A. Kaduskar"
 author_credentials: "MBBS, DCH, PGDAP, MA (Clinical Psychology)"
 reviewed_by: "Dr. Prajakta A. Kaduskar"
 published: "2026-07-08"
-updated: "2026-10-02"
+updated: "2026-11-17"
 category: "Parenting"
 reading_time: "7 min"
 excerpt: "Teenagers need warmth, gentle supervision and room to think for themselves. Here is how parents can balance all three."
@@ -82,3 +82,17 @@ The book *Smart Love* by Martha Heineman Pieper and William J. Pieper offers a c
 Parents who focus on guiding their teenager, rather than controlling them, tend to have more success and far less conflict. Give your teenager love, time, clear boundaries and the freedom to think for themselves, and you may find you enjoy watching them grow into an independent young adult.
 
 *Reference: Pieper, M. H. and Pieper, W. J. Smart Love: The Compassionate Alternative to Discipline That Will Make You a Better Parent and Your Child a Better Person.*
+
+#### Frequently asked questions
+
+**What matters most in the parent and teen relationship?**
+Three things: connection (a warm, steady and loving relationship), monitoring (knowing where your teenager is, who their friends are and what they are doing) and psychological autonomy (encouraging them to think independently and express their own ideas).
+
+**How should parents set rules for a teenager?**
+Set family rules and their consequences together, in advance. When a rule is broken, enforce the agreed consequence calmly, without treating it as a personal attack. This avoids power struggles.
+
+**What are the signs that stress is too much for my teenager?**
+Watch for changes in sleep, appetite, mood, behaviour or studies. Overload can show up as anxiety, withdrawal, anger, physical complaints, or unhealthy coping such as substance use. Listen without rushing to advise or judge, and seek help from an adolescent health professional early.
+
+**What should I do if my teenager talks about self-harm?**
+Take it seriously and get help the same day. Call 112 in an emergency, or Tele-MANAS, the Government of India's free 24-hour mental health helpline, on 14416 or 1-800-891-4416.

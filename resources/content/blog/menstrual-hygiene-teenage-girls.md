@@ -9,7 +9,7 @@ author: "Dr. Prajakta A. Kaduskar"
 author_credentials: "MBBS, DCH, PGDAP, MA (Clinical Psychology)"
 reviewed_by: "Dr. Prajakta A. Kaduskar"
 published: "2026-07-08"
-updated: "2026-10-02"
+updated: "2026-11-17"
 category: "Adolescent health"
 reading_time: "6 min"
 excerpt: "Periods are a sign of good health. A practical guide to products, changing, washing, disposal and when to see a doctor."
@@ -87,3 +87,17 @@ See your doctor if:
 **Fever, vomiting, a sunburn-like rash, dizziness or fainting while using a tampon: remove it and seek emergency care.** Call 112 in an emergency.
 
 Periods are a normal and healthy part of growing up. If you have questions or worries, Blooming Buds offers a private, respectful space to talk.
+
+#### Frequently asked questions
+
+**How often should a pad, tampon or menstrual cup be changed?**
+Change a pad about every 4 to 6 hours, and more often on heavy days. Change a tampon every 4 to 8 hours and never leave it in for more than 8 hours. Empty and rinse a menstrual cup at least every 12 hours, and more often on heavy days.
+
+**Is it safe to bathe or wash hair during periods?**
+Yes. A daily bath or shower during periods keeps you clean, eases cramps and backache, lifts your mood and reduces bloating. The old advice against bathing comes from a time when bathing meant using a river or an open space.
+
+**Should I wash inside the vagina during my period?**
+No. Wash only the outer genital area with plain warm water, from front to back. The vagina cleans itself, and soap, douches or scented products can disturb the healthy bacteria that protect against infection.
+
+**When should a girl see a doctor about her periods?**
+See a doctor if periods have not started by 15, or there are no signs of puberty by 13. Also see a doctor for very heavy bleeding, periods lasting more than 7 days, pain that stops her going to school, very irregular cycles, signs of anaemia, or itching, unusual discharge or burning when passing urine.

@@ -31,7 +31,7 @@ For elderly patients, people with limited mobility, busy families, or anyone who
 5. Reports are shared with you and, if you wish, with your doctor.
 
 #### Service area and charges
-We collect samples at home anywhere in Nagpur city (within about 15 km of Dhantoli), from 7 am, Monday to Saturday, at no extra charge. Samples are tested in our own lab.
+Call or WhatsApp us and we arrange collection at your home, depending on your location and the availability of our staff. Collections are from 7 am, Monday to Saturday, at no extra charge. Samples are tested in our own lab.
 
 #### Tips
 - For fasting tests, the collection will be early in the morning. Do not eat until the sample is taken.
@@ -44,7 +44,7 @@ We collect samples at home anywhere in Nagpur city (within about 15 km of Dhanto
 Call or WhatsApp the clinic with your test list or prescription. We schedule a trained phlebotomist, confirm the time the previous day, and collect at your doorstep.
 
 **Which areas do you cover?**
-We cover Dhantoli and most of Nagpur city. For areas further out, call and we will confirm whether a visit is possible at your location.
+Call or WhatsApp us with your address. We arrange a home visit depending on your location and the availability of our staff.
 
 **How will I receive my reports?**
 Reports are delivered as soon as they are ready, usually the same day for routine tests, and are also available to your doctor if you consult at Niramay.

@@ -103,7 +103,7 @@ Many older parents dislike repeated trips. A few things make it easier at Nirama
 - **One visit for most things:** consultation, blood tests, ECG, retinal photograph and foot check can usually be done the same day, and most routine reports are ready the same day.
 - **Early start:** the laboratory opens at 7 am for fasting tests, before the day's heat.
 - **Easy access:** lift, wheelchair-friendly entry and two-wheeler parking.
-- **Home sample collection** in Nagpur city from 7 am, Monday to Saturday, at no extra charge, booked a day ahead.
+- **Home sample collection** from 7 am, Monday to Saturday, at no extra charge, booked a day ahead and arranged depending on location and staff availability.
 - **A family member at the visit,** so medicine changes are understood at home.
 
 If your parent also has high blood pressure, read [diabetes and high BP](/answers/diabetes-and-high-blood-pressure-together/); for heart worries, see the [heart check-up for a diabetic parent](/answers/heart-check-up-for-people-with-diabetes/).
@@ -142,7 +142,7 @@ Usually, yes. At Niramay Clinics, Dhantoli, the consultation, laboratory tests, 
 
 **My mother rarely goes for check-ups. How can we help?**
 
-Book one combined visit early in the morning, go with her, and ask for all tests to be planned together. Home sample collection in Nagpur city can avoid a separate trip for blood tests. Keep the plan simple and explain why each check matters, especially for her eyes, feet and kidneys.
+Book one combined visit early in the morning, go with her, and ask for all tests to be planned together. Home sample collection, arranged on request, can avoid a separate trip for blood tests. Keep the plan simple and explain why each check matters, especially for her eyes, feet and kidneys.
 
 **Should an elderly parent with diabetes take vaccines?**
 

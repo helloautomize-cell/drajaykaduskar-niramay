@@ -99,7 +99,7 @@ HbA1c, thyroid tests and blood counts do not need fasting, so they can be taken 
 
 #### Home sample collection near Dhantoli
 
-If an elderly parent finds an early trip hard, the laboratory offers home sample collection in Nagpur city from 7 am, Monday to Saturday, at no extra charge. Book at least one day ahead by phone or WhatsApp. Samples are tested in the clinic's own laboratory, and reports can be sent on WhatsApp.
+If an elderly parent finds an early trip hard, the laboratory offers home sample collection from 7 am, Monday to Saturday, at no extra charge, depending on your location and staff availability. Book at least one day ahead by phone or WhatsApp. Samples are tested in the clinic's own laboratory, and reports can be sent on WhatsApp.
 
 #### What should you bring to your first visit?
 
@@ -145,4 +145,4 @@ No. The OPD, laboratory and pharmacy are closed on Sunday. The OPD runs Monday t
 
 **Can blood samples be collected from home near Dhantoli?**
 
-Yes. Niramay Laboratory offers home sample collection in Nagpur city from 7 am, Monday to Saturday, at no extra charge. Book at least one day ahead by phone or WhatsApp. Trained staff use sealed, single-use material, and samples are tested in the clinic's own laboratory. Outer areas should check by phone.
+Yes. Niramay Laboratory offers home sample collection from 7 am, Monday to Saturday, at no extra charge, depending on your location and staff availability. Book at least one day ahead by phone or WhatsApp. Trained staff use sealed, single-use material, and samples are tested in the clinic's own laboratory. Outer areas should check by phone.

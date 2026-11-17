@@ -9,7 +9,7 @@ author: "Dr. Prajakta A. Kaduskar"
 author_credentials: "MBBS, DCH, PGDAP, MA (Clinical Psychology)"
 reviewed_by: "Dr. Prajakta A. Kaduskar"
 published: "2026-07-08"
-updated: "2026-10-02"
+updated: "2026-11-17"
 category: "Adolescent health"
 reading_time: "6 min"
 excerpt: "Teenagers with disabilities want what every teenager wants. Here is how families and professionals can help them build a strong, healthy sense of self."
@@ -96,3 +96,17 @@ Discipline works best when it is fair, firm and friendly. When your teenager fac
 Teenagers with disabilities are teenagers first. Like everyone, they want to be happy. They may not reach every goal, but it matters that they try and that they understand the obstacles they face. Families, schools and health professionals can help them build the confidence to live full lives.
 
 If you are concerned about your teenager's confidence, mood or social life, Blooming Buds can help with assessment, [counselling](/blooming-buds/teen-mental-health/) and guidance for the family.
+
+#### Frequently asked questions
+
+**What are the signs of low self-esteem in a teenager?**
+A teenager with low self-esteem may avoid trying new things, feel unloved or unwanted, blame others for their difficulties, pretend not to care, get upset easily when things go wrong, put down their own talents or be easily influenced by others.
+
+**What holds teenagers with disabilities back the most?**
+Often it is not the disability itself, but prejudice, missing chances to learn skills, and practical or financial barriers. Teenagers with disabilities want what all teenagers want: happiness, meaningful work, close relationships and independence.
+
+**How can parents help build their teenager's confidence?**
+Accept the disability as a different way of being able rather than a lack of ability. Let your teenager lead decisions about the support they receive, and treat them with respect at every step. When a problem comes up, describe it together, think through options, let them choose, then review the result together.
+
+**When should a family seek professional help?**
+Seek help whenever it is needed, especially if you are concerned about your teenager's confidence, mood or social life. Blooming Buds offers assessment, counselling and guidance for the whole family.

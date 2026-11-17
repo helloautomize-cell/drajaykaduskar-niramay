@@ -9,7 +9,7 @@ author: "Dr. Prajakta A. Kaduskar"
 author_credentials: "MBBS, DCH, PGDAP, MA (Clinical Psychology)"
 reviewed_by: "Dr. Prajakta A. Kaduskar"
 published: "2026-07-08"
-updated: "2026-10-02"
+updated: "2026-11-17"
 category: "Parenting"
 reading_time: "6 min"
 excerpt: "Behaviour is learned, so it can be shaped. How parents can prepare themselves and their children for the teenage years, starting in childhood."
@@ -68,3 +68,17 @@ A young child's mind is more flexible than a teenager's, so childhood is the tim
 The years when children need us most pass quickly. Most children come through them well, despite bumps along the way. Parents who persevere, with courage, patience and practice, give their children the best start to adolescence.
 
 If you are worried about your child's behaviour or want guidance before the teenage years, Blooming Buds offers consultations and parent sessions.
+
+#### Frequently asked questions
+
+**When is the best time to prepare a child for adolescence?**
+Childhood. A young child's mind is more flexible than a teenager's, so habits and behaviour built in childhood carry through the teenage years.
+
+**Can a child's behaviour really be changed?**
+Yes. A child's nature is their own, but behaviour is learned, so it can also be changed. It takes courage to try new approaches, patience over weeks rather than days, and regular practice.
+
+**Does physical punishment help?**
+No. It is less effective and it is harmful. Rewarding the behaviour you want, calmly ignoring minor misbehaviour and being consistent work better. Stories and examples that show good behaviour being valued teach lessons that last.
+
+**When should parents seek help with a child's behaviour?**
+If you are worried about your child's behaviour, or want guidance before the teenage years begin, book a consultation or a parent session at Blooming Buds. Keeping a simple behaviour diary before the visit helps show what has changed over time.
