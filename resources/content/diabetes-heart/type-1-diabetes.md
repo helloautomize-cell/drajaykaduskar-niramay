@@ -54,5 +54,5 @@ If an insulin pump or a continuous glucose monitor (CGM) may suit you, Dr. Ajay 
 Yes. People with well-managed type 1 diabetes study, work in almost every profession, marry and have healthy children. Women with type 1 diabetes should plan [pregnan](/diabetes/diabetes-in-pregnancy/)cy with their doctor in advance.
 
 #### Sources and further reading
-- [Type 1 diabetes — WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)
-- [Standards of Care in Diabetes — American Diabetes Association](https://professional.diabetes.org/standards-of-care)
+- [Type 1 diabetes, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)
+- [Standards of Care in Diabetes, American Diabetes Association](https://professional.diabetes.org/standards-of-care)

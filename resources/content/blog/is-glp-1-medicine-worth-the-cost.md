@@ -1,6 +1,6 @@
 ---
 title: "Is a GLP-1 Medicine Worth the Cost? A Decision Guide"
-seo_title: "Is a GLP-1 Medicine Worth the Cost? A Decision | Niramay"
+seo_title: "Is a GLP-1 Medicine Worth the Cost? | Niramay"
 url: "/health-library/is-glp-1-medicine-worth-the-cost/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

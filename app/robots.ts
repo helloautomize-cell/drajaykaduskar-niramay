@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 
-const UTILITY = ["/styleguide", "/404-demo", "/thank-you/"];
+const UTILITY = ["/styleguide", "/404-demo", "/thank-you/", "/api/"];
 
 // Search engines and AI crawlers explicitly allowed at launch; only the
 // utility routes are disallowed.

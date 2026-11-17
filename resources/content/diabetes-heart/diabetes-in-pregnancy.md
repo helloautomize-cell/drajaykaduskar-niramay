@@ -54,5 +54,5 @@ Yes, and it is encouraged. Breastfeeding helps lower blood sugar after delivery.
 The chance of GDM in a later pregnancy is higher. Get your sugar checked before planning the next pregnancy and early in it.
 
 #### Sources and further reading
-- [Diabetes — WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)
+- [Diabetes, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)
 - [ICMR–INDIAB study](https://doi.org/10.1016/S2213-8587(23)00119-5) (The Lancet Diabetes & Endocrinology, 2023)

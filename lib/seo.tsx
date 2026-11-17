@@ -536,7 +536,9 @@ export function blogPostingNode(post: {
     isPartOf: { "@id": WEBSITE_ID },
     datePublished: post.published || undefined,
     dateModified: post.updated || post.published || undefined,
-    author: { "@id": PHYSICIAN_ID[post.author.id] },
+    // Visible byline: written by the clinic team, reviewed by the doctor
+    // (reviewedBy sits on the MedicalWebPage node).
+    author: { "@id": CLINIC_ID },
     // reviewedBy lives on the MedicalWebPage node (a WebPage property).
     // Articles need an image: posts without a featured image get the same
     // generated OG card the openGraph metadata points at.

@@ -1,6 +1,6 @@
 ---
 title: "Gestational Diabetes Test: When and What Results Mean"
-seo_title: "Gestational Diabetes Test | Niramay"
+seo_title: "Gestational Diabetes Test: Timing and Results | Niramay"
 url: "/health-library/gestational-diabetes-test-when-done-results-meaning/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

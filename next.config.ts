@@ -91,6 +91,10 @@ const nextConfig: NextConfig = {
       { source: "/offer/:slug", destination: "/services/", permanent: true },
       // old stub thank-you path -> /thank-you/?type=
       { source: "/contact/thank-you", destination: "/thank-you/", permanent: true },
+      // stray breadcrumb-label URLs Google picked up from an early build
+      { source: "/Home", destination: "/", permanent: true },
+      { source: "/about/About", destination: "/about/", permanent: true },
+      { source: "/heart-care/ecg/ECG", destination: "/heart-care/ecg/", permanent: true },
       // retired standalone videos page -> home
       { source: "/videos", destination: "/", permanent: true },
     ];

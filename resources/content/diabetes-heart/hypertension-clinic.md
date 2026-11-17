@@ -57,4 +57,4 @@ They help many people reduce sodium, but they contain potassium, which can be un
 It is above the ideal range. With diabetes, kidney disease or high heart risk, your doctor may aim for lower targets.
 
 #### Sources and further reading
-- [Hypertension — WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/hypertension)
+- [Hypertension, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/hypertension)

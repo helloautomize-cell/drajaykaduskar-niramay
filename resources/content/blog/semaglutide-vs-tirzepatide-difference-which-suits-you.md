@@ -1,6 +1,6 @@
 ---
 title: "Semaglutide vs Tirzepatide: Which One Might Suit You?"
-seo_title: "Semaglutide vs Tirzepatide | Niramay"
+seo_title: "Semaglutide vs Tirzepatide: Key Differences | Niramay"
 url: "/health-library/semaglutide-vs-tirzepatide-difference-which-suits-you/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

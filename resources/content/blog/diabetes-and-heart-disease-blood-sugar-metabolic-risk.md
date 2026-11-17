@@ -1,6 +1,6 @@
 ---
 title: "Diabetes and Heart Disease: The Metabolic Risk Link"
-seo_title: "Diabetes and Heart Disease | Niramay"
+seo_title: "Diabetes and Heart Disease: How Sugar Raises Risk | Niramay"
 url: "/health-library/diabetes-and-heart-disease-blood-sugar-metabolic-risk/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

@@ -1,6 +1,6 @@
 ---
 title: "After Gestational Diabetes: When to Test for Type 2"
-seo_title: "After Gestational Diabetes | Niramay"
+seo_title: "After Gestational Diabetes: When to Test Again | Niramay"
 url: "/health-library/after-gestational-diabetes-when-to-test-for-type-2-diabetes/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

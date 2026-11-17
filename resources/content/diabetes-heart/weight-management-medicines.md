@@ -65,4 +65,4 @@ It depends on the person, the medicine and the goal. Your doctor will explain th
 No. These are prescription medicines that need a medical assessment, monitoring and adjustment of other medicines.
 
 #### Sources and further reading
-- [Obesity and overweight — WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight)
+- [Obesity and overweight, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight)

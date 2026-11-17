@@ -58,4 +58,4 @@ Growing bodies need enough energy and nutrients. Crash diets and unregulated sup
 No. Vapes contain nicotine, which is addictive and affects the developing brain, and other harmful chemicals. Sale of e-cigarettes is banned in India. We support teenagers who want to stop.
 
 #### Sources and further reading
-- [Adolescent health — WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions)
+- [Adolescent health, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions)

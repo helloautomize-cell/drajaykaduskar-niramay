@@ -1,6 +1,6 @@
 ---
 title: "Gestational Diabetes Diet: Indian Foods and Meal Timing"
-seo_title: "Gestational Diabetes Diet | Niramay"
+seo_title: "Gestational Diabetes Diet: Indian Foods and Timing | Niramay"
 url: "/health-library/gestational-diabetes-diet-indian-foods-meal-timing/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

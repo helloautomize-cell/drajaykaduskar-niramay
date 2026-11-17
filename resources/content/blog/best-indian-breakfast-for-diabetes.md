@@ -1,6 +1,6 @@
 ---
 title: "Best Indian Breakfast for Diabetes: Options and Mistakes"
-seo_title: "Best Indian Breakfast for Diabetes | Niramay"
+seo_title: "Indian Breakfast Ideas for Diabetes | Niramay"
 url: "/health-library/best-indian-breakfast-for-diabetes/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

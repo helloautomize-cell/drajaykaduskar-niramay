@@ -1,6 +1,6 @@
 ---
 title: "Diabetes Diet for Indians: What to Eat, What to Limit & How to Build a Practical Meal Plan"
-seo_title: "Diabetes Diet for Indians | Niramay"
+seo_title: "Diabetes Diet for Indians: What to Eat and Limit | Niramay"
 url: "/health-library/diabetes-diet-for-indians/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

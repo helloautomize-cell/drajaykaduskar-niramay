@@ -1,6 +1,6 @@
 ---
 title: "Gestational Diabetes (GDM): Testing, Blood Sugar Targets, Diet, Insulin & After-Pregnancy Care"
-seo_title: "Gestational Diabetes (GDM) | Niramay"
+seo_title: "Gestational Diabetes: Tests, Targets and Diet | Niramay"
 url: "/health-library/gestational-diabetes-gdm-testing-blood-sugar-targets-diet-insulin-postpartum-care/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

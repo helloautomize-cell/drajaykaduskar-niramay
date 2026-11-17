@@ -65,4 +65,4 @@ Yes. Teenagers are seen at Blooming Buds by Dr. Prajakta Kaduskar, together with
 Excess weight and insulin resistance are the most common causes of fatty liver in India. Losing weight, especially abdominal fat, improves it.
 
 #### Sources and further reading
-- [Obesity and overweight — WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight)
+- [Obesity and overweight, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight)

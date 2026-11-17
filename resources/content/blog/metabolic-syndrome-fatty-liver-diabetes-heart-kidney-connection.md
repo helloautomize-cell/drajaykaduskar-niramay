@@ -1,6 +1,6 @@
 ---
 title: "Metabolic Syndrome, Fatty Liver & Cardiometabolic Health: The Diabetes-Heart-Kidney Connection"
-seo_title: "Metabolic Syndrome, Fatty Liver & | Niramay"
+seo_title: "Metabolic Syndrome, Fatty Liver and Diabetes | Niramay"
 url: "/health-library/metabolic-syndrome-fatty-liver-diabetes-heart-kidney-connection/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

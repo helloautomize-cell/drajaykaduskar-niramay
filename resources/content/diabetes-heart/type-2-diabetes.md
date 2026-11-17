@@ -64,5 +64,5 @@ Usually every 3 months until your targets are reached, then every 3 to 6 months.
 Fatty liver is common in people with type 2 diabetes and obesity and often has no symptoms. We check liver tests and assess liver fat risk, and weight management helps both conditions.
 
 #### Sources and further reading
-- [Standards of Care in Diabetes — American Diabetes Association](https://professional.diabetes.org/standards-of-care)
-- [Diabetes — WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)
+- [Standards of Care in Diabetes, American Diabetes Association](https://professional.diabetes.org/standards-of-care)
+- [Diabetes, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)

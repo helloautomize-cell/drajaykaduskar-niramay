@@ -50,4 +50,4 @@ Thyroid hormone tablets are best taken on an empty stomach with water, usually 3
 An underactive thyroid can add a few kilograms, mostly from fluid, and can make weight loss harder. Treating it helps, but it is rarely the only cause of significant weight gain.
 
 #### Sources and further reading
-- [Thyroid diseases — MedlinePlus (US National Library of Medicine)](https://medlineplus.gov/thyroiddiseases.html)
+- [Thyroid diseases, MedlinePlus (US National Library of Medicine)](https://medlineplus.gov/thyroiddiseases.html)

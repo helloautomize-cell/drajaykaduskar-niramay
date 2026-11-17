@@ -2,7 +2,7 @@
 page_number: 1
 title: "Specialist care for diabetes, heart health and growing children, in Dhantoli, Nagpur"
 url: "/"
-seo_title: "Niramay Clinics, Nagpur | Diabetes, Heart and Child Care"
+seo_title: "Niramay Clinics, Dr. Kaduskar, Nagpur | Diabetes, Child Care"
 meta_description: "Diabetes, obesity, thyroid and heart care with Dr. Ajay Kaduskar, and child and adolescent care with Dr. Prajakta Kaduskar. Lab and pharmacy on site."
 schema: "MedicalClinic (two departments), WebSite"
 images:

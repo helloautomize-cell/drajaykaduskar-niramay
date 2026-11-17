@@ -1,6 +1,6 @@
 ---
 title: "Dual and Triple Agonists: What Comes After Semaglutide?"
-seo_title: "Dual and Triple Agonists | Niramay"
+seo_title: "Dual and Triple Agonists After Semaglutide | Niramay"
 url: "/health-library/dual-triple-agonists-after-semaglutide-tirzepatide/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"

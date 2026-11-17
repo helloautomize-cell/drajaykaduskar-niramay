@@ -65,5 +65,5 @@ HPV infects both sexes. The national programme currently covers 14-year-old girl
 Diabetes makes some infections, such as flu and pneumonia, more serious. Vaccination lowers that risk.
 
 #### Sources and further reading
-- [Essential Programme on Immunization — WHO](https://www.who.int/teams/immunization-vaccines-and-biologicals/essential-programme-on-immunization)
-- [Indian Academy of Pediatrics](https://iapindia.org/) — the IAP schedule our doctors follow
+- [Essential Programme on Immunization, WHO](https://www.who.int/teams/immunization-vaccines-and-biologicals/essential-programme-on-immunization)
+- [Indian Academy of Pediatrics](https://iapindia.org/): the IAP schedule our doctors follow

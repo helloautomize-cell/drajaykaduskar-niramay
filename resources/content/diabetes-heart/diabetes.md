@@ -83,4 +83,4 @@ Dr. Ajay treats diabetes at any age. Children and teenagers are often seen toget
 
 #### Sources and further reading
 - [ICMR–INDIAB study: metabolic non-communicable disease health report of India](https://doi.org/10.1016/S2213-8587(23)00119-5) (The Lancet Diabetes & Endocrinology, 2023)
-- [Diabetes — WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)
+- [Diabetes, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)

@@ -1,6 +1,6 @@
 ---
 title: "How Is GLP-1 Treatment Started? Dose and First Weeks"
-seo_title: "How Is GLP-1 Treatment Started? Dose and First | Niramay"
+seo_title: "Starting GLP-1 Treatment: Dose and First Weeks | Niramay"
 url: "/health-library/how-glp-1-treatment-is-started-dose-titration-first-weeks/"
 author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
