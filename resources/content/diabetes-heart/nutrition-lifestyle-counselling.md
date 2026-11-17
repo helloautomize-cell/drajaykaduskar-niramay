@@ -27,7 +27,7 @@ Food is the first and most neglected part of treatment for diabetes, weight, [bl
 Our trained nutrition team works with Dr. Ajay Kaduskar's patients to build eating plans around their own food, culture and routine.
 
 #### Who it helps
-- Type 1, type 2 and [pregnan](/diabetes/diabetes-in-pregnancy/)cy diabetes
+- Type 1, type 2 and [pregnancy](/diabetes/diabetes-in-pregnancy/) diabetes
 - Prediabetes
 - [Weight](/obesity/) management, including people on weight-loss medicines, to protect muscle and nutrition
 - High blood pressure and cholesterol

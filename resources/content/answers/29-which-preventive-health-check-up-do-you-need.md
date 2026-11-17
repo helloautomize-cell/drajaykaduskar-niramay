@@ -45,6 +45,13 @@ sources:
 - US Preventive Services Task Force. Recommendations for primary care practice (screening for prediabetes and type 2 diabetes, 2021; hypertension, 2021; statin use, 2022).
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: comprehensive medical evaluation and assessment of comorbidities. Diabetes Care. 2026;49(Suppl 1).'
 - 'niramayclinics.com: Preventive health check-ups, Lab, Plan your visit and Coming from outside Nagpur pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: धंतोली, नागपुर में हेल्थ चेकअप'
+  text: 'निरामय क्लिनिक्स, धंतोली में कोई फिक्स्ड पैकेज नहीं है; डॉक्टर आपकी उम्र और जोखिम के हिसाब से जांच तय करते हैं, और अंत में डॉक्टर रिपोर्ट समझाते हैं। फास्टिंग जांच के लिए 10 से 12 घंटे खाली पेट आएं; लैब सुबह 7 बजे खुलती है। संपर्क: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: आरोग्य तपासणी, धंतोली, नागपूर'
+  text: 'निरामय क्लिनिक्स, धंतोली येथे ठराविक पॅकेज नाही; डॉक्टर तुमच्या वयानुसार आणि जोखमीनुसार तपासण्या ठरवतात आणि शेवटी अहवाल समजावून सांगतात. संपर्क: 84591 41584।'
 ---
 
 A health check-up is useful only if someone looks at the results with you and tells you what to do next. At Niramay Clinics, Dhantoli, check-ups are planned by a doctor and end with a doctor's consultation.

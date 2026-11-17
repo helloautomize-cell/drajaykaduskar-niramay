@@ -45,6 +45,13 @@ sources:
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: cardiovascular disease and risk management. Diabetes Care. 2026;49(Suppl 1).'
 - Marx N, Federici M, Schütt K, et al. 2023 ESC Guidelines for the management of cardiovascular disease in patients with diabetes. European Heart Journal. 2023;44(39):4043 to 4140.
 - 'niramayclinics.com: Heart care, 2D Echo, ECG, TMT and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: डायबिटीज वालों के लिए दिल की जांच'
+  text: 'डायबिटीज में दिल की बीमारी का खतरा लगभग दोगुना होता है, और कई बार हार्ट अटैक बिना सीने के दर्द के भी हो सकता है। बीपी, कोलेस्ट्रॉल, ECG और ज़रूरत पड़ने पर 2D Echo या TMT से जांच होती है। निरामय क्लिनिक्स, धंतोली: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: मधुमेह असलेल्यांसाठी हृदय तपासणी'
+  text: मधुमेहात हृदयविकाराचा धोका वाढतो आणि कधी कधी छातीत न दुखताही हृदयविकाराचा झटका येऊ शकतो. निरामय क्लिनिक्स, धंतोली येथे ECG, 2D Echo आणि TMT एकाच ठिकाणी होतात.
 ---
 
 People with diabetes have a higher risk of heart disease, and a heart attack can sometimes happen without typical chest pain. A heart check-up for someone with diabetes means assessing that risk, treating what raises it, and doing the right tests at the right time, not every test for everyone.

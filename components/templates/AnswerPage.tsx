@@ -55,6 +55,7 @@ export function AnswerPageTemplate({
     { id: "direct-answer", text: "The short answer", depth: 4 },
     ...doc.toc.filter((t) => t.depth === 4),
     ...(faqDoc.faq.length ? [{ id: "frequently-asked-questions", text: "Frequently asked questions", depth: 4 }] : []),
+    ...(m.local_blocks.length ? [{ id: "in-hindi-and-marathi", text: "In Hindi and Marathi", depth: 4 }] : []),
     ...(m.sources.length ? [{ id: "sources", text: "Sources", depth: 4 }] : []),
   ];
 
@@ -136,6 +137,29 @@ export function AnswerPageTemplate({
             )}
 
             {faqDoc.faq.length > 0 && <div className="mt-4">{faqDoc.content}</div>}
+
+            {m.local_blocks.length > 0 && (
+              <section id="in-hindi-and-marathi" aria-labelledby="local-heading" className="mt-12 scroll-mt-28">
+                <h2 id="local-heading" className="t-h4 text-ink">
+                  In Hindi and Marathi
+                </h2>
+                <div className="mt-4 grid gap-4 md:grid-cols-2">
+                  {m.local_blocks.map((b) => (
+                    <div
+                      key={b.lang}
+                      lang={b.lang}
+                      className="local-block deva rounded-[16px] border border-line bg-white p-5 shadow-[var(--shadow-card)]"
+                    >
+                      <p className="text-[12.5px] font-semibold uppercase tracking-wide text-plum">
+                        {b.lang === "hi" ? "हिंदी" : "मराठी"}
+                      </p>
+                      <h3 className="mt-2 text-[17px] font-bold leading-snug text-ink">{b.heading}</h3>
+                      <p className="mt-2 text-[16.5px] leading-relaxed text-ink-600">{b.text}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {questionLinks.length > 0 && (
               <section aria-labelledby="questions-covered" className="mt-12">

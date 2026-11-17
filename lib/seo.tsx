@@ -208,6 +208,8 @@ export function websiteNode() {
 // Dr. Ajay's enriched credential graph (client-answers "Schema (Dr. Ajay)").
 const physicianExtras: Record<string, Record<string, unknown>> = {
   ajay: {
+    alternateName: ["Dr. Ajay Kaduskar", "Dr. Ajay Vijay Kaduskar"],
+    jobTitle: "Diabetologist and physician; Director, Niramay Diabetes and Heart Care Centre",
     medicalSpecialty: ["Endocrine", "Cardiovascular", "PrimaryCare"],
     knowsAbout: [
       "Type 2 diabetes", "Type 1 diabetes", "Gestational diabetes", "Prediabetes",
@@ -240,6 +242,8 @@ const physicianExtras: Record<string, Record<string, unknown>> = {
     affiliation: { "@type": "NGO", name: "Dr. V. S. Kaduskar Memorial Foundation" },
   },
   prajakta: {
+    alternateName: ["Dr. Prajakta Kaduskar"],
+    jobTitle: "Consultant in child and adolescent health, Blooming Buds Child and Adolescent Care Centre",
     medicalSpecialty: ["Pediatric"],
     knowsAbout: [
       "Well baby care", "Childhood and adolescent vaccination", "Puberty and adolescent health",
@@ -303,60 +307,61 @@ export function profilePageNode(d: Doctor) {
  */
 const CONDITIONS: Record<
   string,
-  { name: string; alternateName?: string; treatments: string[]; specialty: string; sameAs?: string[] }
+  { name: string; alternateName?: string | string[]; treatments: string[]; specialty: string; sameAs?: string[] }
 > = {
   "/diabetes/": {
     sameAs: ["https://en.wikipedia.org/wiki/Diabetes", "https://meshb.nlm.nih.gov/record/ui?ui=D003920"],
     name: "Diabetes mellitus",
-    alternateName: "Madhumeh",
+    alternateName: ["Diabetes", "Sugar (diabetes)", "Madhumeh (diabetes)", "मधुमेह (diabetes)", "डायबिटीज (diabetes)", "साखर (diabetes)"],
     treatments: ["Nutrition and lifestyle changes", "Oral medicines", "Insulin therapy"],
     specialty: "Endocrine",
   },
   "/diabetes/type-1-diabetes/": {
     sameAs: ["https://en.wikipedia.org/wiki/Type_1_diabetes", "https://meshb.nlm.nih.gov/record/ui?ui=D003922"],
     name: "Type 1 diabetes mellitus",
-    alternateName: "Type 1 diabetes",
+    alternateName: ["Type 1 diabetes", "Juvenile diabetes", "Insulin-dependent diabetes"],
     treatments: ["Insulin therapy", "Blood glucose monitoring", "Diabetes education"],
     specialty: "Endocrine",
   },
   "/diabetes/type-2-diabetes/": {
     sameAs: ["https://en.wikipedia.org/wiki/Type_2_diabetes", "https://meshb.nlm.nih.gov/record/ui?ui=D003924"],
     name: "Type 2 diabetes mellitus",
-    alternateName: "Madhumeh",
+    alternateName: ["Type 2 diabetes", "Sugar (type 2 diabetes)", "Madhumeh (diabetes)", "मधुमेह (diabetes)"],
     treatments: ["Nutrition and lifestyle changes", "Oral medicines", "Insulin therapy when needed"],
     specialty: "Endocrine",
   },
   "/diabetes/diabetes-in-pregnancy/": {
     sameAs: ["https://en.wikipedia.org/wiki/Gestational_diabetes", "https://meshb.nlm.nih.gov/record/ui?ui=D016640"],
     name: "Gestational diabetes mellitus",
-    alternateName: "Diabetes in pregnancy",
+    alternateName: ["Gestational diabetes", "GDM", "Diabetes in pregnancy", "Pregnancy sugar (gestational diabetes)"],
     treatments: ["Nutrition and lifestyle changes", "Blood glucose monitoring", "Insulin therapy when needed"],
     specialty: "Endocrine",
   },
   "/diabetes/prediabetes-risk-assessment/": {
     sameAs: ["https://en.wikipedia.org/wiki/Prediabetes", "https://meshb.nlm.nih.gov/record/ui?ui=D011236"],
     name: "Prediabetes",
+    alternateName: ["Borderline sugar (prediabetes)", "Borderline diabetes", "प्रीडायबिटीज (prediabetes)"],
     treatments: ["Nutrition and lifestyle changes", "Weight management", "Regular blood sugar checks"],
     specialty: "Endocrine",
   },
   "/obesity/": {
     sameAs: ["https://en.wikipedia.org/wiki/Obesity", "https://meshb.nlm.nih.gov/record/ui?ui=D009765"],
     name: "Obesity",
-    alternateName: "Motapa",
+    alternateName: ["Overweight and obesity", "Motapa (obesity)", "मोटापा (obesity)", "लठ्ठपणा (obesity)"],
     treatments: ["Nutrition and lifestyle changes", "Medical weight management", "Behavioural support"],
     specialty: "Endocrine",
   },
   "/hypertension-clinic/": {
     sameAs: ["https://en.wikipedia.org/wiki/Hypertension", "https://meshb.nlm.nih.gov/record/ui?ui=D006973"],
     name: "Hypertension",
-    alternateName: "High blood pressure",
+    alternateName: ["High blood pressure", "High BP", "हाई बीपी (high blood pressure)", "उच्च रक्तदाब (high blood pressure)"],
     treatments: ["Lifestyle changes", "Antihypertensive medicines", "Regular blood pressure monitoring"],
     specialty: "Cardiovascular",
   },
   "/thyroid-clinic/": {
     sameAs: ["https://en.wikipedia.org/wiki/Thyroid_disease", "https://meshb.nlm.nih.gov/record/ui?ui=D013959"],
     name: "Thyroid disorder",
-    alternateName: "Thyroid",
+    alternateName: ["Thyroid problem", "Hypothyroidism and hyperthyroidism", "थायरॉइड (thyroid)"],
     treatments: ["Thyroid hormone medicines", "Regular thyroid function tests"],
     specialty: "Endocrine",
   },
@@ -714,7 +719,32 @@ export function answerWebPageNode(a: {
   reviewedBy: Doctor;
   sources: string[];
   wordCount?: number;
+  primaryUrl?: string;
+  relatedUrls?: string[];
+  keyPoints?: string[];
+  questions?: string[];
+  localBlocks?: { lang: string; heading: string; text: string }[];
 }) {
+  const parts: object[] = [
+    {
+      "@type": "WebPageElement",
+      "@id": `${SITE_URL}${a.url}#direct-answer`,
+      name: "The short answer",
+      text: a.abstract,
+      cssSelector: ".direct-answer",
+    },
+    ...(a.keyPoints?.length
+      ? [{ "@type": "ItemList", "@id": `${SITE_URL}${a.url}#key-points`, name: "Key points", itemListElement: a.keyPoints.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t })) }]
+      : []),
+    ...(a.localBlocks ?? []).map((b) => ({
+      "@type": "WebPageElement",
+      "@id": `${SITE_URL}${a.url}#local-${b.lang}`,
+      inLanguage: b.lang === "hi" ? "hi-IN" : "mr-IN",
+      name: b.heading,
+      text: b.text,
+      cssSelector: `.local-block[lang="${b.lang}"]`,
+    })),
+  ];
   return {
     "@type": "MedicalWebPage",
     "@id": `${SITE_URL}${a.url}#webpage`,
@@ -737,6 +767,11 @@ export function answerWebPageNode(a: {
     lastReviewed: a.reviewed,
     breadcrumb: { "@id": `${SITE_URL}${a.url}#breadcrumb` },
     image: `${SITE_URL}/og${a.url}`,
+    isAccessibleForFree: true,
+    hasPart: parts,
+    ...(a.questions?.length ? { keywords: a.questions.join("; ") } : {}),
+    ...(a.primaryUrl ? { significantLink: `${SITE_URL}${a.primaryUrl}` } : {}),
+    ...(a.relatedUrls?.length ? { relatedLink: a.relatedUrls.map((u) => `${SITE_URL}${u}`) } : {}),
     ...(a.wordCount ? { wordCount: a.wordCount } : {}),
     ...(a.sources.length
       ? { citation: a.sources.map((s) => ({ "@type": "CreativeWork", name: s })) }

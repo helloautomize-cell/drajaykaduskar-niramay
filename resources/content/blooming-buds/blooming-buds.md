@@ -16,7 +16,7 @@ has_confirm_items: false
 
 - **URL:** `/blooming-buds/`
 - **SEO title:** Child and Adolescent Health Clinic in Nagpur | Blooming Buds
-- **Meta description:** Blooming Buds at Niramay Clinics, Nagpur: baby check-ups, [vaccin](/vaccination/)ation, teen health, counselling, psychological testing and career guidance with Dr. Prajakta Kaduskar.
+- **Meta description:** Blooming Buds at Niramay Clinics, Nagpur: baby check-ups, [vaccination](/vaccination/), teen health, counselling, psychological testing and career guidance with Dr. Prajakta Kaduskar.
 - **Schema:** MedicalClinic (department), MedicalWebPage
 
 **H1:** Blooming Buds Child and Adolescent Care Centre
@@ -29,10 +29,10 @@ Adolescence, roughly 10 to 19 years, is a period of rapid physical, emotional an
 - **[Well baby](/blooming-buds/well-baby-clinic/) clinic:** growth, development, feeding and sleep from birth
 - **Vaccinations** for babies, children, teenagers and adults
 - **Adolescent physical health:** growth and puberty, periods, PCOS, anaemia, weight, skin, sleep
-- **Teen mental health and [counsell](/blooming-buds/teen-mental-health/)ing:** stress, anxiety, low mood, anger, screens, bullying, self-esteem
+- **Teen mental health and [counselling](/blooming-buds/teen-mental-health/):** stress, anxiety, low mood, anger, screens, bullying, self-esteem
 - **Psychological testing:** IQ, emotional quotient (EQ) and personality assessment
 - **Career counselling and aptitude testing**
-- **[Workshop](/blooming-buds/workshops/)s** for schools, parents and teachers
+- **[Workshops](/blooming-buds/workshops/)** for schools, parents and teachers
 
 #### How we work with families
 - The first visit includes time with the parent and child together. With teenagers, part of the consultation is with the young person alone, so they can speak freely.

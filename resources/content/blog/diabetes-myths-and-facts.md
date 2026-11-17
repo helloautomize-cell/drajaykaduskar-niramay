@@ -27,7 +27,7 @@ has_confirm_items: false
 - Normal sugar readings on treatment mean the treatment is working, not that it can be stopped.
 - Insulin and modern diabetes medicines are tools, not signs of failure or harm.
 
-Diabetes is one of the fastest-growing long-term conditions in India. In our clinic we regularly meet people whose diagnosis or treatment was delayed by something they had heard from a friend, a relative or a forwarded message. Knowing the facts helps you act early and avoid [complication](/diabetes/complications-screening/)s.
+Diabetes is one of the fastest-growing long-term conditions in India. In our clinic we regularly meet people whose diagnosis or treatment was delayed by something they had heard from a friend, a relative or a forwarded message. Knowing the facts helps you act early and avoid [complications](/diabetes/complications-screening/).
 
 *[Video: "Diabetes and obesity: myth vs fact" with Dr. Ajay Kaduskar]*
 

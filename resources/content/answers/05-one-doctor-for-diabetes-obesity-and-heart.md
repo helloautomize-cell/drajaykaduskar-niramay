@@ -48,6 +48,13 @@ sources:
 - Alberti KG, Eckel RH, Grundy SM, et al. Harmonizing the metabolic syndrome. Circulation. 2009;120(16):1640 to 1645.
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: cardiovascular disease and risk management; pharmacologic approaches to glycaemic treatment. Diabetes Care. 2026;49(Suppl 1).'
 - 'niramayclinics.com: Dr. Ajay V. Kaduskar profile, Heart care, 2D Echo, TMT and Obesity pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: डायबिटीज, मोटापा और दिल की देखभाल एक ही डॉक्टर से'
+  text: डायबिटीज, पेट की चर्बी, बीपी और दिल की बीमारी आपस में जुड़ी हैं, इसलिए एक डॉक्टर का सबको साथ देखना आसान और सुरक्षित है। निरामय क्लिनिक्स, धंतोली में डॉ. अजय वी. कडुस्कर यह जांच ECG और 2D Echo के साथ करते हैं; दिल की गंभीर समस्या पर कार्डियोलॉजिस्ट के पास भेजते हैं।
+- lang: mr
+  heading: 'मराठीत: मधुमेह, वजन आणि हृदयासाठी एकच डॉक्टर'
+  text: मधुमेह, पोटावरील चरबी, रक्तदाब आणि हृदयविकार एकमेकांशी जोडलेले आहेत. निरामय क्लिनिक्स, धंतोली येथे डॉ. अजय वी. कडुस्कर हे सर्व एकत्र तपासतात आणि गरज असल्यास हृदयरोगतज्ज्ञांकडे पाठवतात.
 ---
 
 Diabetes, excess body fat, high blood pressure, abnormal cholesterol and heart disease share the same roots, so it makes sense for one doctor to track them together. A diabetologist or physician can usually lead this care, with a cardiologist involved when tests show heart disease.

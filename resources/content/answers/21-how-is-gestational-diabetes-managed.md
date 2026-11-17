@@ -46,6 +46,13 @@ sources:
 - 'Ministry of Health and Family Welfare, Government of India. National Guidelines for Diagnosis and Management of Gestational Diabetes Mellitus. New Delhi: MoHFW; 2018.'
 - American College of Obstetricians and Gynecologists. Physical activity and exercise during pregnancy and the postpartum period. Committee Opinion No. 804. 2020.
 - 'niramayclinics.com: Diabetes in pregnancy, Nutrition and Diabetes care pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: जेस्टेशनल डायबिटीज में डाइट, दवा और डिलीवरी के बाद'
+  text: 'ज़्यादातर महिलाओं की शुगर सही डाइट और टहलने से कंट्रोल हो जाती है; ज़रूरत हो तो इंसुलिन सुरक्षित है। डिलीवरी के 6 से 12 हफ्ते बाद शुगर टेस्ट और फिर हर 1 से 3 साल जांच ज़रूरी है। निरामय क्लिनिक्स, धंतोली: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: गरोदरपणातील मधुमेह: आहार, औषधे आणि प्रसूतीनंतर'
+  text: बहुतेक महिलांची साखर योग्य आहार आणि चालण्याने नियंत्रणात राहते. प्रसूतीनंतर 6 ते 12 आठवड्यांनी साखर तपासणी आणि नंतर दर 1 ते 3 वर्षांनी तपासणी करावी.
 ---
 
 Gestational diabetes can usually be managed well. Most women control their sugar with a planned diet and regular activity, and some need insulin or other medicines chosen by the doctor. After delivery, sugar usually returns to normal, but the later risk of type 2 diabetes stays higher, so follow-up tests matter.

@@ -14,7 +14,7 @@ has_confirm_items: false
 
 ### Page 10. Diabetes in Pregnancy
 
-- **URL:** `/diabetes/diabetes-in-[pregnan](/diabetes/diabetes-in-pregnancy/)cy/`
+- **URL:** `/diabetes/diabetes-in-[pregnancy](/diabetes/diabetes-in-pregnancy/)/`
 - **SEO title:** Gestational [Diabetes](/diabetes/) and Diabetes in Pregnancy | Nagpur
 - **Meta description:** Care for gestational diabetes and pre-existing diabetes in pregnancy in Nagpur, in coordination with your obstetrician: testing, [diet](/nutrition-lifestyle-counselling/), insulin, monitoring and follow-up after delivery.
 - **Schema:** MedicalWebPage, MedicalCondition (Gestational diabetes)

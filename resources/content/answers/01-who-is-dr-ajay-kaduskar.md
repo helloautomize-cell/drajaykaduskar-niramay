@@ -45,6 +45,13 @@ sources:
 - National Medical Commission. Guidelines on ethical advertising and promotion by registered medical practitioners, 6 October 2026.
 - American Diabetes Association. Standards of Care in Diabetes 2026. Diabetes Care. 2026;49(Suppl 1).
 - 'niramayclinics.com: Dr. Ajay V. Kaduskar profile, About and Plan your visit pages, for all doctor and clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: डॉ. अजय वी. कडुस्कर, मधुमेह विशेषज्ञ, नागपुर'
+  text: डॉ. अजय वी. कडुस्कर MD (मेडिसिन) और डायबेटोलॉजी में पीजी डिप्लोमा वाले मधुमेह विशेषज्ञ हैं, जिन्हें 20 साल से अधिक का अनुभव है। वे धंतोली, नागपुर के निरामय क्लिनिक्स में शुगर, मोटापा, बीपी, थायरॉइड और दिल की जांच देखते हैं। महाराष्ट्र मेडिकल काउंसिल रजि. नं. 2000/01/0483।
+- lang: mr
+  heading: 'मराठीत: डॉ. अजय वी. कडुस्कर, मधुमेह तज्ज्ञ, नागपूर'
+  text: डॉ. अजय वी. कडुस्कर हे MD (मेडिसिन) व मधुमेहशास्त्रातील पदव्युत्तर पदविका असलेले मधुमेह तज्ज्ञ आहेत. धंतोली, नागपूर येथील निरामय क्लिनिक्समध्ये ते साखर, वजन, रक्तदाब, थायरॉईड आणि हृदय तपासणी पाहतात. ओपीडी सोमवार ते शनिवार, सकाळी 8:30 ते सायं. 6।
 ---
 
 Dr. Ajay V. Kaduskar is a diabetologist and metabolic diseases consultant in Nagpur and the director of the Niramay Diabetes and Heart Care Centre at Niramay Clinics, Dhantoli. He holds an MD in Medicine and a postgraduate diploma in diabetology, and he has more than 20 years of experience.

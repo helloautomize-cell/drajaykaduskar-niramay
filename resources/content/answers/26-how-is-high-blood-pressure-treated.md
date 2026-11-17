@@ -46,6 +46,13 @@ sources:
 - 'World Health Organization. Guideline: sodium intake for adults and children. Geneva: WHO; 2012.'
 - Whelton PK, Carey RM, Aronow WS, et al. 2017 ACC/AHA guideline for the prevention, detection, evaluation and management of high blood pressure in adults. Hypertension. 2018;71(6):e13 to e115.
 - 'niramayclinics.com: Hypertension clinic, Heart care and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: नागपुर में हाई बीपी का इलाज'
+  text: 'क्लिनिक में 140/90 या घर पर 135/85 से ज़्यादा बीपी हाई माना जाता है। अचार, पापड़, नमकीन और सावजी में छिपा नमक कम करें और दवाएं डॉक्टर की सलाह के बिना बंद न करें। निरामय क्लिनिक्स, धंतोली में डॉ. अजय कडुस्कर बीपी के साथ शुगर, किडनी और दिल की जांच करते हैं। संपर्क: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: उच्च रक्तदाब उपचार, नागपूर'
+  text: 'क्लिनिकमध्ये 140/90 किंवा घरी 135/85 पेक्षा जास्त बीपी असल्यास उच्च रक्तदाब मानला जातो. लोणचे, पापड, चिवडा आणि सावजीतील मीठ कमी करा. डॉक्टरांच्या सल्ल्याशिवाय औषधे बंद करू नका. संपर्क: 84591 41584।'
 ---
 
 High blood pressure rarely causes symptoms, but over years it strains the heart, kidneys, eyes and brain. Treatment starts with confirming the reading, then looking for causes and risks, and combining lifestyle change with medicines suited to you.

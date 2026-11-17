@@ -44,7 +44,7 @@ The test usually lasts 10 to 15 minutes, including recovery. A doctor and traine
 A TMT is not done if you have had a recent heart attack, have unstable chest pain, certain severe valve problems, uncontrolled high blood pressure, or cannot walk on a treadmill. Your doctor will check this before the test.
 
 #### Results
-A "positive" TMT suggests reduced blood flow to the heart muscle during exertion and usually leads to referral to a cardiologist for further tests. A "negative" test is reassuring but does not rule out every heart problem. Your doctor will explain your result in context.
+A "positive" TMT suggests reduced blood flow to the heart muscle during exertion and usually leads to referral to a cardiologist for further tests. A "negative" test is reassuring but does not rule out every heart problem. Dr. Ajay reviews your TMT result and explains it in context.
 
 #### When to see a doctor
 Chest discomfort that comes on with walking or climbing stairs and eases with rest should be assessed soon. Chest pain at rest, severe breathlessness or fainting is urgent - call 108 or 112. A treadmill test is scheduled to find out, not to be done while symptoms are unstable.

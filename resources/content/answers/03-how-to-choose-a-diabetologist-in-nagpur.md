@@ -46,6 +46,13 @@ sources:
 - 'Anjana RM, Unnikrishnan R, Deepa M, et al. Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17). Lancet Diabetes and Endocrinology. 2023;11(7):474 to 489.'
 - Research Society for the Study of Diabetes in India (RSSDI). Clinical Practice Recommendations for the Management of Type 2 Diabetes Mellitus, latest edition.
 - 'niramayclinics.com: Diabetes, Type 1, Diabetes in pregnancy, Prediabetes, Complications screening, Care programme and Laboratory pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: नागपुर में शुगर स्पेशलिस्ट कैसे चुनें'
+  text: 'अच्छे डायबिटीज डॉक्टर की पहचान है: सही डिग्री और रजिस्ट्रेशन, हर 3 महीने HbA1c, और हर साल आंख, किडनी, पैर और दिल की जांच। निरामय क्लिनिक्स, धंतोली में डॉ. अजय वी. कडुस्कर यह देखभाल लैब और ECG के साथ एक ही जगह देते हैं।'
+- lang: mr
+  heading: 'मराठीत: नागपूरमध्ये मधुमेह तज्ज्ञ कसे निवडावे'
+  text: योग्य पदवी व नोंदणी, नियमित HbA1c आणि दरवर्षी डोळे, मूत्रपिंड, पाय व हृदय तपासणी, हे पाहून मधुमेह तज्ज्ञ निवडा. निरामय क्लिनिक्स, धंतोली येथे डॉ. अजय वी. कडुस्कर ही काळजी घेतात.
 ---
 
 A diabetes specialist, or diabetologist, is a doctor with extra training in diabetes who sets your sugar targets, adjusts medicines over time and screens for damage to the eyes, kidneys, nerves, feet and heart. The right one for you is the doctor who does all of this regularly and explains it clearly.

@@ -48,6 +48,13 @@ sources:
 - Research Society for the Study of Diabetes in India (RSSDI). Clinical Practice Recommendations for the Management of Type 2 Diabetes Mellitus, latest edition.
 - Forum for Injection Technique India. Indian recommendations for best practice in insulin injection technique. Indian Journal of Endocrinology and Metabolism. 2015;19(3):317 to 331.
 - 'niramayclinics.com: Diabetes, Type 2 diabetes, Type 1 diabetes and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: दवा लेने के बाद भी शुगर कंट्रोल नहीं हो रही'
+  text: 'दवा का समय, छूटी हुई खुराक, खानपान, इंफेक्शन, स्टेरॉयड या इंसुलिन लगाने का गलत तरीका शुगर बढ़ा सकते हैं। डायबेटोलॉजिस्ट HbA1c, शुगर डायरी और सभी दवाएं देखकर प्लान बदलते हैं। खुद से दवा दोगुनी न करें। निरामय क्लिनिक्स, धंतोली: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: औषधे घेऊनही साखर नियंत्रणात नाही'
+  text: औषधांची वेळ, चुकलेले डोस, आहार, संसर्ग किंवा स्टेरॉईड यामुळे साखर वाढू शकते. मधुमेह तज्ज्ञ HbA1c आणि साखरेची नोंद पाहून उपचार बदलतात. स्वतःहून डोस वाढवू नका.
 ---
 
 When sugar stays high despite regular medicines, it usually means the plan needs a review, not that you have failed. The reason is often one or more fixable problems with dose, timing, food, other illnesses or the medicines themselves, and diabetes also changes over the years.

@@ -48,6 +48,13 @@ sources:
 - Look AHEAD Research Group. Benefits of modest weight loss in improving cardiovascular risk factors in overweight and obese individuals with type 2 diabetes. Diabetes Care. 2011;34(7):1481 to 1486.
 - World Health Organization. Obesity and overweight, fact sheet.
 - 'niramayclinics.com: Obesity, Weight management medicines, Body composition and Nutrition pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: नागपुर में मोटापे का इलाज'
+  text: 'भारतीयों में BMI 25 या ज़्यादा, या कमर पुरुषों में 90 और महिलाओं में 80 सेमी से ज़्यादा होना मोटापा माना जाता है। डॉक्टर की निगरानी में वज़न घटाने में जांच, डाइट प्लान, व्यायाम और ज़रूरत पड़ने पर दवा शामिल है। निरामय क्लिनिक्स, धंतोली: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: नागपूरमध्ये लठ्ठपणावर उपचार'
+  text: भारतीयांमध्ये BMI 25 किंवा अधिक असल्यास लठ्ठपणा मानला जातो. डॉक्टरांच्या देखरेखीखाली तपासणी, आहार योजना, व्यायाम आणि गरज असल्यास औषधे दिली जातात. निरामय क्लिनिक्स, धंतोली येथे डॉ. अजय वी. कडुस्कर हे उपचार करतात.
 ---
 
 Obesity is a long-term medical condition in which extra body fat, especially around the abdomen, harms health. It is not a lack of willpower. Medical treatment means a doctor-led plan that looks for causes and related conditions, sets realistic goals and supports you over months, not weeks.

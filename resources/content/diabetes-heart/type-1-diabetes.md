@@ -51,7 +51,7 @@ Yes. With planning around insulin, snacks and testing, children and teenagers wi
 If an insulin pump or a continuous glucose monitor (CGM) may suit you, Dr. Ajay explains the options and guides your care.
 
 **Will my child be able to marry and have a career?**
-Yes. People with well-managed type 1 diabetes study, work in almost every profession, marry and have healthy children. Women with type 1 diabetes should plan [pregnan](/diabetes/diabetes-in-pregnancy/)cy with their doctor in advance.
+Yes. People with well-managed type 1 diabetes study, work in almost every profession, marry and have healthy children. Women with type 1 diabetes should plan [pregnancy](/diabetes/diabetes-in-pregnancy/) with their doctor in advance.
 
 #### Sources and further reading
 - [Type 1 diabetes, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)

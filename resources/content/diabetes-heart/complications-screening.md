@@ -18,7 +18,7 @@ has_confirm_items: false
 ### Page 11. Diabetes Complications Screening
 
 - **URL:** `/[diabetes](/diabetes/)/complications-screening/`
-- **SEO title:** Diabetes Complications Screening in Nagpur | Eyes, [Kidney](/diabetes/)s, Feet, Heart
+- **SEO title:** Diabetes Complications Screening in Nagpur | Eyes, [Kidneys](/diabetes/), Feet, Heart
 - **Meta description:** Yearly diabetes complication checks under one roof in Nagpur: retinal photography, kidney tests, foot and nerve examination, [ECG](/heart-care/ecg/) and heart assessment.
 - **Schema:** MedicalWebPage, MedicalTest
 - **Images:** `NiramayClinics_slide_img2.jpg` (hero), `NirmayClinics_Diabetes_Complication_Screening1.jpg`, `NirmayClinics_Diabetes_Complication_Screening2.jpg`

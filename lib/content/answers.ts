@@ -36,6 +36,10 @@ export const answerFrontmatter = z.object({
   final_note: z.string().default(""),
   disclaimer: z.string().default(""),
   sources: z.array(z.string()).default([]),
+  /** doctor-approved Hindi and Marathi summaries (native script) */
+  local_blocks: z
+    .array(z.object({ lang: z.enum(["hi", "mr"]), heading: z.string(), text: z.string() }))
+    .default([]),
 });
 export type AnswerFrontmatter = z.infer<typeof answerFrontmatter>;
 

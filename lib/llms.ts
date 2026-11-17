@@ -113,6 +113,7 @@ export function llmsFullTxt(): string {
           a.meta.final_note,
           "",
           a.faq,
+          ...a.meta.local_blocks.flatMap((b) => ["", `${b.heading}`, b.text]),
         ].join(N)
       )
     ),

@@ -47,6 +47,13 @@ sources:
 - Anjana RM, et al. ICMR-INDIAB-17. Lancet Diabetes and Endocrinology. 2023;11(7):474 to 489.
 - 'World Health Organization and International Diabetes Federation. Definition and diagnosis of diabetes mellitus and intermediate hyperglycaemia. Geneva: WHO; 2006.'
 - 'niramayclinics.com: Prediabetes risk assessment, Laboratory and Nutrition pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: प्रीडायबिटीज (बॉर्डरलाइन शुगर) का इलाज'
+  text: 'HbA1c 5.7 से 6.4% या खाली पेट शुगर 100 से 125 हो तो इसे प्रीडायबिटीज कहते हैं। वज़न घटाने और रोज़ टहलने से कई लोगों की शुगर फिर सामान्य हो जाती है। निरामय क्लिनिक्स, धंतोली में जांच और डाइट प्लान: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: प्रीडायबिटीज (सीमारेषेवरची साखर)'
+  text: 'HbA1c 5.7 ते 6.4% असल्यास प्रीडायबिटीज मानली जाते. वजन कमी करणे आणि नियमित चालणे यामुळे मधुमेहाचा धोका कमी होतो. निरामय क्लिनिक्स, धंतोली: 84591 41584.'
 ---
 
 Prediabetes, often called borderline sugar, means blood sugar is higher than normal but not high enough to be diabetes. It is a warning sign and an opportunity: with weight loss and regular activity, many people bring their sugar back to the normal range and delay or prevent type 2 diabetes.

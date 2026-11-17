@@ -45,6 +45,13 @@ sources:
 - Misra A, et al. Revised definition of obesity in Asian Indians living in India. Lancet Diabetes and Endocrinology. 2025.
 - 'Kyle UG, Bosaeus I, De Lorenzo AD, et al. Bioelectrical impedance analysis, part II: utilization in clinical practice. Clinical Nutrition. 2004;23(6):1430 to 1453.'
 - 'niramayclinics.com: Body composition and sarcopenia, Obesity and Weight management medicines pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: नागपुर में बॉडी कंपोज़िशन जांच'
+  text: यह जांच बताती है कि आपके वज़न में कितनी चर्बी, पेट के अंदर की चर्बी, मांसपेशी और पानी है, जो BMI से पता नहीं चलता। निरामय क्लिनिक्स, धंतोली में यह जांच लगभग एक मिनट में होती है। पेसमेकर हो या गर्भावस्था हो तो यह जांच नहीं की जाती।
+- lang: mr
+  heading: 'मराठीत: नागपूरमध्ये शरीर रचना तपासणी'
+  text: या तपासणीत चरबी, पोटातील आतली चरबी, स्नायू आणि पाणी किती आहे ते कळते. निरामय क्लिनिक्स, धंतोली येथे ही तपासणी सुमारे एका मिनिटात होते.
 ---
 
 Body composition analysis is a quick test that shows what your body weight is made of: fat, muscle and water, including the visceral fat stored deep in the abdomen. It tells you far more about health risk than weight or BMI alone, especially for Indians.

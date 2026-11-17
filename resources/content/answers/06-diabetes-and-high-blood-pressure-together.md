@@ -45,6 +45,13 @@ sources:
 - 'Kidney Disease: Improving Global Outcomes (KDIGO) Diabetes Work Group. KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease. Kidney International. 2022;102(5S):S1 to S127.'
 - Anjana RM, et al. ICMR-INDIAB-17. Lancet Diabetes and Endocrinology. 2023;11(7):474 to 489.
 - 'niramayclinics.com: Hypertension clinic, Dr. Ajay V. Kaduskar profile, Complications screening and Laboratory pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: शुगर और बीपी का एक साथ इलाज'
+  text: डायबिटीज और हाई बीपी साथ हों तो किडनी और दिल पर असर ज़्यादा होता है। एक ही डॉक्टर दोनों के लक्ष्य और दवाएं साथ तय करे तो इलाज सुरक्षित रहता है। निरामय क्लिनिक्स, धंतोली में किडनी जांच, ECG और 2D Echo एक ही जगह होते हैं।
+- lang: mr
+  heading: 'मराठीत: साखर आणि बीपी दोन्हीसाठी डॉक्टर'
+  text: 'मधुमेह आणि उच्च रक्तदाब एकत्र असल्यास मूत्रपिंड व हृदयाला धोका वाढतो. दोन्हींचे उपचार एकाच डॉक्टरांनी केल्यास औषधे सुसंगत राहतात. निरामय क्लिनिक्स, धंतोली: 84591 41584.'
 ---
 
 Diabetes and high blood pressure often occur together, and each makes the other more harmful to the kidneys, heart, eyes and brain. Treating them together, with shared targets and medicines chosen to work well side by side, is safer than treating them separately.

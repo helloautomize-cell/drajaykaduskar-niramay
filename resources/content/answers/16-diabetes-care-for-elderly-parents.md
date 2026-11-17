@@ -43,6 +43,13 @@ sources:
 - 'LeRoith D, Biessels GJ, Braithwaite SS, et al. Treatment of diabetes in older adults: an Endocrine Society clinical practice guideline. Journal of Clinical Endocrinology and Metabolism. 2019;104(5):1520 to 1574.'
 - International Hypoglycaemia Study Group. Glucose concentrations of less than 3.0 mmol/L (54 mg/dL) should be reported in clinical trials. Diabetes Care. 2017;40(1):155 to 157.
 - 'niramayclinics.com: Diabetes, Laboratory, Home sample collection, Plan your visit and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: बुज़ुर्ग माता-पिता की शुगर ऊपर-नीचे होना'
+  text: बुज़ुर्गों में शुगर का बार-बार ऊपर-नीचे होना अक्सर दवा, खाने के समय, किडनी या किसी इंफेक्शन से होता है। लो शुगर में उलझन या नींद आना खतरनाक हो सकता है। निरामय क्लिनिक्स, धंतोली में डॉ. अजय वी. कडुस्कर दवाएं और लक्ष्य सुरक्षित तरीके से तय करते हैं।
+- lang: mr
+  heading: 'मराठीत: वृद्ध पालकांची साखर कमी-जास्त होत असेल तर'
+  text: 'वृद्धांमध्ये साखर कमी-जास्त होण्याची कारणे औषधे, जेवणाची वेळ, मूत्रपिंड किंवा संसर्ग असू शकतात. कमी साखर अधिक धोकादायक असते. निरामय क्लिनिक्स, धंतोली: 84591 41584.'
 ---
 
 When an elderly parent's sugar keeps swinging between high and low, the cause is usually something that can be found and changed: medicines, meals, kidney function or another illness. In older adults, the lows are often more dangerous than the highs, so the plan aims for steady, safe sugar rather than very tight numbers.

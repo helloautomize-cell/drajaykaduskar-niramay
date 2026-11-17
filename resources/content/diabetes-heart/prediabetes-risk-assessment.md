@@ -42,7 +42,7 @@ If you answered yes to two or more, a blood sugar test is worthwhile, even if yo
 - Fasting sugar, HbA1c, and a glucose tolerance test when needed
 - Waist measurement and body composition analysis (fat, muscle and visceral fat)
 - Blood pressure, cholesterol and liver tests if indicated
-- A practical prevention plan with our [nutrition](/nutrition-lifestyle-counselling/)ist
+- A practical prevention plan with our [nutritionist](/nutrition-lifestyle-counselling/)
 
 #### What helps
 - Losing 5% to 7% of body [weight](/obesity/), if overweight, lowers the risk of progressing to diabetes

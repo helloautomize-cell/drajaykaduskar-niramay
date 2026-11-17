@@ -48,6 +48,13 @@ sources:
 - 'Riddle MC, Cefalu WT, Evans PH, et al. Consensus report: definition and interpretation of remission in type 2 diabetes. Diabetes Care. 2021;44(10):2438 to 2444.'
 - Research Society for the Study of Diabetes in India (RSSDI). Clinical Practice Recommendations for the Management of Type 2 Diabetes Mellitus, latest edition.
 - 'niramayclinics.com: Diabetes, Type 2 diabetes, Complications screening, Laboratory and Nutrition pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: नई-नई डायबिटीज पता चली है तो क्या करें'
+  text: 'सबसे पहले लैब टेस्ट से डायबिटीज की पुष्टि करें, फिर डायबेटोलॉजिस्ट से किडनी, आंख, पैर और दिल की जांच कराएं। पहले महीने में टेस्ट, लिखित प्लान, थाली का तरीका और शुगर डायरी शुरू करें। निरामय क्लिनिक्स, धंतोली: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: नव्याने मधुमेहाचे निदान झाले असेल तर'
+  text: प्रयोगशाळा तपासणीने निदान पक्के करा आणि मधुमेह तज्ज्ञांकडून मूत्रपिंड, डोळे, पाय व हृदय तपासणी करा. निरामय क्लिनिक्स, धंतोली येथे या तपासण्या एकाच भेटीत होतात.
 ---
 
 A new diagnosis of type 2 diabetes is common and manageable. The first steps are to confirm the diagnosis, check for any early complications, and start a clear plan for food, activity and, if needed, medicines with a doctor who will follow you up.

@@ -47,6 +47,13 @@ sources:
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: facilitating positive health behaviours; pharmacologic approaches; chronic kidney disease. Diabetes Care. 2026;49(Suppl 1).'
 - Buffey AJ, Herring MP, Langley CK, et al. The acute effects of interrupting prolonged sitting time in adults with standing and light-intensity walking on biomarkers of cardiometabolic health. Sports Medicine. 2022;52(8):1765 to 1787.
 - 'niramayclinics.com: Diabetes, Type 2 diabetes and Nutrition pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: बिना दवा बढ़ाए डायबिटीज कंट्रोल'
+  text: 'वज़न घटाने, थाली में कम चावल-रोटी, खाने के बाद टहलने, व्यायाम और अच्छी नींद से कई लोगों की शुगर उन्हीं या कम दवाओं पर कंट्रोल रहती है। दवा खुद से बंद न करें; डॉक्टर HbA1c देखकर धीरे-धीरे कम करते हैं। निरामय क्लिनिक्स, धंतोली: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: औषधे न वाढवता मधुमेह नियंत्रण'
+  text: वजन कमी करणे, जेवणानंतर चालणे, व्यायाम आणि पुरेशी झोप यामुळे अनेकांची साखर त्याच किंवा कमी औषधांवर नियंत्रणात राहते. औषधे स्वतःहून बंद करू नका.
 ---
 
 Often, yes. Many people with type 2 diabetes keep their sugar under control on the same or even fewer medicines by losing weight, changing what and when they eat, staying active and sleeping well. Some reach remission. The key is to make these changes with your doctor, who reduces medicines step by step, rather than stopping them on your own.

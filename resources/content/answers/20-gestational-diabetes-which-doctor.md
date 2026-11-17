@@ -45,6 +45,13 @@ sources:
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: management of diabetes in pregnancy. Diabetes Care. 2026;49(Suppl 1).'
 - Federation of Obstetric and Gynaecological Societies of India (FOGSI). GDM guidance, latest edition.
 - 'niramayclinics.com: Diabetes in pregnancy, Laboratory and Nutrition pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: गर्भावस्था में शुगर (जेस्टेशनल डायबिटीज) का इलाज'
+  text: गर्भावस्था में शुगर बढ़े तो अपनी स्त्री रोग विशेषज्ञ के साथ डायबेटोलॉजिस्ट से भी मिलें। पहले डाइट, फिर ज़रूरत हो तो इंसुलिन; इंसुलिन बच्चे के लिए सुरक्षित है। निरामय क्लिनिक्स, धंतोली में डॉ. अजय वी. कडुस्कर आपकी डॉक्टर के साथ मिलकर शुगर संभालते हैं।
+- lang: mr
+  heading: 'मराठीत: गरोदरपणातील मधुमेहावर उपचार'
+  text: 'गरोदरपणात साखर वाढल्यास स्त्रीरोगतज्ज्ञांसोबत मधुमेह तज्ज्ञांचा सल्ला घ्या. आहार प्रथम, गरज असल्यास इन्सुलिन, जे बाळासाठी सुरक्षित आहे. निरामय क्लिनिक्स, धंतोली: 84591 41584.'
 ---
 
 Gestational diabetes is high blood sugar that is first found during pregnancy. It is common, it can be controlled, and with good care most mothers have healthy pregnancies. Treatment works well as a team: your obstetrician stays in charge of the pregnancy, and a diabetologist manages the sugar.

@@ -44,6 +44,13 @@ sources:
 - 'Kidney Disease: Improving Global Outcomes (KDIGO). KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease. Kidney International. 2022;102(5S):S1 to S127.'
 - Schaper NC, van Netten JJ, Apelqvist J, et al. Practical guidelines on the prevention and management of diabetes-related foot disease (IWGDF 2023 update). Diabetes/Metabolism Research and Reviews. 2024;40(3):e3657.
 - 'niramayclinics.com: Complications screening, Laboratory, Heart care and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: डायबिटीज की जटिलताओं की सालाना जांच'
+  text: हर साल आंख का रेटिना फोटो, किडनी की पेशाब और खून जांच, पैरों की जांच और ECG कराना ज़रूरी है, क्योंकि शुरुआती नुकसान में लक्षण नहीं होते। निरामय क्लिनिक्स, धंतोली में यह जांच ज़्यादातर एक ही दिन में हो जाती है।
+- lang: mr
+  heading: 'मराठीत: मधुमेहाच्या गुंतागुंतीची वार्षिक तपासणी'
+  text: डोळ्यांचे रेटिना छायाचित्र, मूत्रपिंड तपासणी, पायांची तपासणी आणि ECG दरवर्षी करावे. निरामय क्लिनिक्स, धंतोली येथे बहुतेक तपासण्या एकाच भेटीत होतात.
 ---
 
 Diabetes complications screening is a set of simple tests, usually once a year, that look for early damage to the eyes, kidneys, nerves, feet, heart and liver. Early damage usually causes no symptoms, and finding it early allows treatment that can slow or prevent serious problems.

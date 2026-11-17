@@ -40,6 +40,13 @@ sources:
 - Stratton IM, Adler AI, Neil HA, et al. Association of glycaemia with macrovascular and microvascular complications of type 2 diabetes (UKPDS 35). BMJ. 2000;321(7258):405 to 412.
 - 'Kidney Disease: Improving Global Outcomes (KDIGO). KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease. Kidney International. 2022;102(5S):S1 to S127.'
 - 'niramayclinics.com: Complications screening, Diabetes care programme, Laboratory and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: 10 साल से डायबिटीज है तो कौन सी जांच कराएं'
+  text: 'हर साल आंख, किडनी (पेशाब में प्रोटीन और eGFR), पैर, दिल (बीपी, कोलेस्ट्रॉल, ECG) और लिवर की जांच कराएं, और हर 3 से 6 महीने HbA1c। दांत, वैक्सीन और नींद भी न भूलें। निरामय क्लिनिक्स, धंतोली: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: 10 वर्षांपासून मधुमेह असल्यास तपासण्या'
+  text: दरवर्षी डोळे, मूत्रपिंड, पाय, हृदय आणि यकृत तपासणी करा आणि दर 3 ते 6 महिन्यांनी HbA1c. निरामय क्लिनिक्स, धंतोली येथे बहुतेक तपासण्या एकाच भेटीत होतात.
 ---
 
 After 10 years of diabetes, the chance of damage to the eyes, kidneys, nerves, feet and heart rises, even if you feel well. A clear yearly checklist, with HbA1c every few months, finds problems early, when treatment can still slow or prevent serious complications.

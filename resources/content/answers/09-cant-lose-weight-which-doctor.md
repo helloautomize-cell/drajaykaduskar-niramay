@@ -44,6 +44,13 @@ sources:
 - Misra A, et al. Revised definition of obesity in Asian Indians living in India. Lancet Diabetes and Endocrinology. 2025.
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: obesity and weight management. Diabetes Care. 2026;49(Suppl 1).'
 - 'niramayclinics.com: Obesity, Dr. Ajay V. Kaduskar profile, Laboratory and Body composition pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: डाइट और व्यायाम के बाद भी वज़न क्यों नहीं घटता'
+  text: 'थायरॉइड, इंसुलिन रेज़िस्टेंस, दवाएं, नींद की कमी या PCOS वज़न घटने से रोक सकते हैं। डॉक्टर की जांच, ब्लड टेस्ट और बॉडी कंपोज़िशन से कारण पता चलता है। निरामय क्लिनिक्स, धंतोली: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: आहार व व्यायाम करूनही वजन कमी होत नसेल तर'
+  text: थायरॉईड, इन्सुलिन प्रतिरोध, औषधे, अपुरी झोप किंवा PCOS यामुळे वजन कमी होणे थांबू शकते. डॉक्टरांची तपासणी आणि रक्तचाचण्यांनी कारण शोधता येते.
 ---
 
 If you have truly tried diet and exercise and the weight is not coming down, it is time to see a doctor who treats weight medically. Often the reason is a combination of how the body adapts to eating less, insulin resistance, medicines, sleep and sometimes a hormone problem, and most of these can be checked and addressed.

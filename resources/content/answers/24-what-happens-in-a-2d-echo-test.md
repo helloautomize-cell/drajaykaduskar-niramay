@@ -42,6 +42,13 @@ sources:
 - Nagueh SF, Smiseth OA, Appleton CP, et al. Recommendations for the evaluation of left ventricular diastolic function by echocardiography. Journal of the American Society of Echocardiography. 2016;29(4):277 to 314.
 - Bozkurt B, Coats AJS, Tsutsui H, et al. Universal definition and classification of heart failure. Journal of Cardiac Failure. 2021;27(4):387 to 413.
 - 'niramayclinics.com: 2D Echo, Heart care and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: 2डी इको टेस्ट, धंतोली, नागपुर'
+  text: '2D Echo दिल की अल्ट्रासाउंड जांच है, जिसमें 20 से 30 मिनट लगते हैं, खाली पेट रहने की ज़रूरत नहीं और कोई रेडिएशन नहीं। निरामय क्लिनिक्स, धंतोली में डॉ. अजय कडुस्कर खुद यह जांच करते हैं; रिपोर्ट आम तौर पर लगभग 30 मिनट में मिलती है। संपर्क: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: 2D इको चाचणी, धंतोली, नागपूर'
+  text: '2D Echo ही हृदयाची अल्ट्रासाउंड चाचणी आहे. उपाशी राहण्याची गरज नाही आणि रेडिएशन नाही. निरामय क्लिनिक्स, धंतोली येथे डॉ. अजय कडुस्कर ही चाचणी स्वतः करतात. संपर्क: 84591 41584।'
 ---
 
 You can get a 2D Echo at Niramay Clinics on Dr. N. B. Khare Marg, Dhantoli, Nagpur, Monday to Saturday. Dr. Ajay V. Kaduskar performs and reports the scan himself, usually the same day, with the report ready in about 30 minutes.

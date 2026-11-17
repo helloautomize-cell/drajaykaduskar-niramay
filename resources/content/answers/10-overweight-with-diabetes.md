@@ -47,6 +47,13 @@ sources:
 - Look AHEAD Research Group. Benefits of modest weight loss in improving cardiovascular risk factors in overweight and obese individuals with type 2 diabetes. Diabetes Care. 2011;34(7):1481 to 1486.
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: obesity and weight management; pharmacologic approaches to glycaemic treatment. Diabetes Care. 2026;49(Suppl 1).'
 - 'niramayclinics.com: Obesity, Dr. Ajay V. Kaduskar profile, Body composition and Nutrition pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: वज़न और शुगर का इलाज साथ में'
+  text: टाइप 2 डायबिटीज में पेट की चर्बी शुगर बढ़ाती है, इसलिए वज़न घटाना इलाज का हिस्सा है। 5 से 10% वज़न कम करने से शुगर, बीपी और कोलेस्ट्रॉल सुधरते हैं। निरामय क्लिनिक्स, धंतोली में डॉ. अजय वी. कडुस्कर दोनों का इलाज साथ करते हैं।
+- lang: mr
+  heading: 'मराठीत: वजन आणि साखर यांचे एकत्र उपचार'
+  text: 'टाइप 2 मधुमेहात पोटावरील चरबीमुळे साखर वाढते. 5 ते 10% वजन कमी केल्यास साखर नियंत्रणात सुधारणा होते. निरामय क्लिनिक्स, धंतोली: 84591 41584.'
 ---
 
 If you have type 2 diabetes and are overweight, treating your weight is part of treating your diabetes. You may not need two separate doctors: a diabetologist who also manages obesity can handle both in one plan.

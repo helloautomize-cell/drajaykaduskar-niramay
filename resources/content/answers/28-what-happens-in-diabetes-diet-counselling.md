@@ -44,6 +44,13 @@ sources:
 - 'Evert AB, Dennison M, Gardner CD, et al. Nutrition therapy for adults with diabetes or prediabetes: a consensus report. Diabetes Care. 2019;42(5):731 to 754.'
 - Anitha S, Kane-Potaka J, Tsusaka TW, et al. A systematic review and meta-analysis of the potential of millets for managing and reducing the risk of developing diabetes mellitus. Frontiers in Nutrition. 2021;8:687428.
 - 'niramayclinics.com: Nutrition and lifestyle counselling, Diabetes care and Blooming Buds pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: डायबिटीज के मरीजों के लिए डाइट काउंसलिंग, नागपुर'
+  text: 'आधी थाली सब्ज़ी और सलाद, एक चौथाई दाल या प्रोटीन, और एक चौथाई ज्वार की भाकरी या रोटी। संतरा खाएं, जूस नहीं; गुड़ भी शुगर बढ़ाता है। निरामय क्लिनिक्स, धंतोली की न्यूट्रिशन टीम आपके घर के खाने पर आधारित प्लान बनाती है। संपर्क: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: मधुमेहासाठी आहार सल्ला, नागपूर'
+  text: 'अर्धे ताट भाजी आणि कोशिंबीर, एक चतुर्थांश डाळ किंवा प्रथिने, आणि एक चतुर्थांश ज्वारीची भाकरी. संत्रे खा, रस नको. निरामय क्लिनिक्स, धंतोली येथे घरगुती जेवणावर आधारित आहार योजना मिळते. संपर्क: 84591 41584।'
 ---
 
 A diabetes diet does not mean giving up the food you grew up with. It means adjusting portions, timing and combinations so your sugar stays steady and you can keep eating that way for years.

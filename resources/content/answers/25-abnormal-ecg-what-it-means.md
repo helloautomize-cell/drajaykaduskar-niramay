@@ -43,6 +43,13 @@ sources:
 - 'Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram, part IV: the ST segment, T and U waves, and the QT interval. Circulation. 2009;119(10):e241 to e250.'
 - Van Gelder IC, Rienstra M, Bunting KV, et al. 2024 ESC Guidelines for the management of atrial fibrillation. European Heart Journal. 2024;45(36):3314 to 3414.
 - 'niramayclinics.com: ECG, 2D Echo, TMT and Heart care pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: ईसीजी असामान्य आया है, क्या करें?'
+  text: 'ज़्यादातर असामान्य ECG में मामूली बदलाव होते हैं, फिर भी डॉक्टर को दिखाना ज़रूरी है। सीने में दर्द, सांस फूलना या बेहोशी हो तो तुरंत 108 या 112 पर कॉल करें। निरामय क्लिनिक्स, धंतोली में डॉ. अजय कडुस्कर रिपोर्ट देखते हैं और ज़रूरत हो तो हृदय रोग विशेषज्ञ के पास भेजते हैं। संपर्क: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: ECG मध्ये बदल आले, कोणत्या डॉक्टरकडे जावे?'
+  text: 'बहुतेक वेळा ECG मधील बदल किरकोळ असतात, पण डॉक्टरांना दाखवणे आवश्यक आहे. छातीत दुखणे किंवा दम लागल्यास लगेच 108 किंवा 112 वर कॉल करा. संपर्क: 84591 41584।'
 ---
 
 An "abnormal ECG" on a check-up report is common and often reflects minor or non-specific changes. It still needs a doctor's review, alongside your symptoms and risk factors, to decide whether anything more is needed.

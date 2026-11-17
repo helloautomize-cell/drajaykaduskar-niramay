@@ -43,6 +43,13 @@ sources:
 - 'Indian Council of Medical Research. ICMR Guidelines for Management of Type 1 Diabetes. New Delhi: ICMR; 2022.'
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: diabetes technology; children and adolescents. Diabetes Care. 2026;49(Suppl 1).'
 - 'niramayclinics.com: Type 1 diabetes, Dr. Ajay V. Kaduskar and Dr. Prajakta A. Kaduskar profiles and Blooming Buds pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: नागपुर में टाइप 1 डायबिटीज का इलाज'
+  text: टाइप 1 डायबिटीज में शरीर इंसुलिन नहीं बनाता, इसलिए इंसुलिन जीवन भर ज़रूरी है। उल्टी, पेट दर्द, तेज़ सांस या फल जैसी गंध वाली सांस DKA के संकेत हैं, तुरंत 108 पर कॉल करें। निरामय क्लिनिक्स, धंतोली में डॉ. अजय और डॉ. प्राजक्ता कडुस्कर बच्चों और किशोरों की देखभाल साथ करते हैं।
+- lang: mr
+  heading: 'मराठीत: नागपूरमध्ये टाइप 1 मधुमेहावर उपचार'
+  text: 'टाइप 1 मधुमेहात शरीर इन्सुलिन तयार करत नाही, त्यामुळे आयुष्यभर इन्सुलिन लागते. आजारपणातही इन्सुलिन बंद करू नका. निरामय क्लिनिक्स, धंतोली: 84591 41584.'
 ---
 
 Type 1 diabetes is an autoimmune condition in which the immune system destroys the insulin-making cells of the pancreas, so the body needs insulin from outside for life. It usually begins in childhood, adolescence or early adulthood, but it can start at any age.

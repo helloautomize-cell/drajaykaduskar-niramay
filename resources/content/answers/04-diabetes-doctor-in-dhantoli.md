@@ -43,6 +43,13 @@ disclaimer: This page is general information about the clinic and test preparati
 sources:
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: diagnosis and classification of diabetes. Diabetes Care. 2026;49(Suppl 1).'
 - 'niramayclinics.com: Contact, Plan your visit, Laboratory, Home sample collection, Pharmacy and Diabetes pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: धंतोली में शुगर डॉक्टर'
+  text: निरामय क्लिनिक्स, डॉ. एन. बी. खरे मार्ग, दीनानाथ हाई स्कूल के सामने, धंतोली में डॉ. अजय वी. कडुस्कर डायबिटीज का इलाज करते हैं। लैब सुबह 7 बजे खुलती है, इसलिए खाली पेट और खाने के बाद की शुगर जांच एक ही सुबह हो सकती है।
+- lang: mr
+  heading: 'मराठीत: धंतोली मधुमेह डॉक्टर'
+  text: निरामय क्लिनिक्स, दिनानाथ हायस्कूलसमोर, धंतोली येथे डॉ. अजय वी. कडुस्कर मधुमेहावर उपचार करतात. प्रयोगशाळा सकाळी 7 वाजता उघडते, त्यामुळे उपाशी व जेवणानंतरची साखर तपासणी एकाच सकाळी होते.
 ---
 
 In Dhantoli, diabetes care is available at Niramay Clinics on Dr. N. B. Khare Marg, opposite Dinanath High School, with diabetologist Dr. Ajay V. Kaduskar. The laboratory opens at 7 am, so fasting tests, the doctor's review and an after-meal sugar test can fit into one morning.

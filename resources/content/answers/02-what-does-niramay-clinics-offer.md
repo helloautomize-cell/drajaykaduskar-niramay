@@ -42,6 +42,13 @@ disclaimer: This page describes the clinic and its services. It is not medical a
 sources:
 - National Medical Commission. Guidelines on ethical advertising and promotion by registered medical practitioners, 6 October 2026.
 - 'niramayclinics.com: Home, About, Contact, Plan your visit, Coming from outside Nagpur, Laboratory, Pharmacy and Heart care pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: धंतोली, नागपुर में डायबिटीज और हृदय क्लिनिक'
+  text: निरामय क्लिनिक्स, धंतोली में डायबिटीज, मोटापा, बीपी, थायरॉइड और दिल की जांच एक ही जगह होती है। लैब, फार्मेसी, ECG, 2D Echo और TMT क्लिनिक में ही उपलब्ध हैं। ओपीडी सोमवार से शनिवार, सुबह 8:30 से शाम 6 बजे तक।
+- lang: mr
+  heading: 'मराठीत: धंतोली नागपूर मधुमेह व हृदय क्लिनिक'
+  text: निरामय क्लिनिक्स, धंतोली येथे मधुमेह, वजन, रक्तदाब, थायरॉईड आणि हृदय तपासणी एकाच ठिकाणी होते. प्रयोगशाळा, औषधालय, ECG, 2D Echo आणि TMT क्लिनिकमध्येच आहेत. दिनानाथ हायस्कूलसमोर, डॉ. एन. बी. खरे मार्ग.
 ---
 
 Niramay Clinics is a specialist outpatient practice in Dhantoli, Nagpur, caring for patients since 2006. It brings diabetes, obesity, blood pressure, thyroid and heart-risk care together with its own laboratory, pharmacy and heart tests at one address.

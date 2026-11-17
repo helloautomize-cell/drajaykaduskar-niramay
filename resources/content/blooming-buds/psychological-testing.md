@@ -26,7 +26,7 @@ Psychological tests help answer specific questions. Why is a bright child strugg
 #### Assessments offered
 - **Intelligence (IQ) testing:** understanding thinking and learning abilities, strengths and weaker areas
 - **Emotional quotient (EQ):** how a young person recognises and manages emotions and relates to others
-- **Personality assessment:** temperament and working style, useful in [counsell](/blooming-buds/teen-mental-health/)ing and career planning
+- **Personality assessment:** temperament and working style, useful in [counselling](/blooming-buds/teen-mental-health/) and career planning
 - **Aptitude testing:** natural abilities relevant to subject and [career](/blooming-buds/career-counselling/) choice (see Career Counselling)
 - **Behavioural and attention screening**, with referral for a full evaluation where needed
 

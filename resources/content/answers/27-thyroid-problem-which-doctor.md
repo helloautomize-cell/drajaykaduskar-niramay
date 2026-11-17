@@ -43,6 +43,13 @@ sources:
 - Jonklaas J, Bianco AC, Bauer AJ, et al. Guidelines for the treatment of hypothyroidism. Thyroid. 2014;24(12):1670 to 1751.
 - Alexander EK, Pearce EN, Brent GA, et al. 2017 Guidelines of the American Thyroid Association for the diagnosis and management of thyroid disease during pregnancy and the postpartum. Thyroid. 2017;27(3):315 to 389.
 - 'niramayclinics.com: Thyroid clinic, Lab and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: नागपुर में थायरॉइड के इलाज के लिए डॉक्टर'
+  text: 'ज़्यादातर थायरॉइड की समस्या TSH और फ्री T4 टेस्ट से पता चलती है और रोज़ एक गोली व नियमित जांच से संभलती है। निरामय क्लिनिक्स, धंतोली में डॉ. अजय कडुस्कर थायरॉइड क्लिनिक चलाते हैं और जांच क्लिनिक की लैब में होती है, खाली पेट की ज़रूरत नहीं। संपर्क: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: थायरॉईड डॉक्टर, नागपूर'
+  text: 'बहुतेक थायरॉईड समस्या TSH आणि फ्री T4 चाचणीने कळतात आणि रोज एक गोळी व नियमित तपासणीने नियंत्रणात राहतात. निरामय क्लिनिक्स, धंतोली येथे थायरॉईड क्लिनिक आहे. संपर्क: 84591 41584।'
 ---
 
 Thyroid problems are common in India, especially in women. Most can be diagnosed with a simple blood test and managed with a daily tablet and regular checks. The right doctor is one who reads your report with your symptoms and other conditions, and refers you on when a specialist is needed.

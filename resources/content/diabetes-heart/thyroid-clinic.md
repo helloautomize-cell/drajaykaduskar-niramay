@@ -27,7 +27,7 @@ The thyroid is a small gland in the neck that controls how fast the body uses en
 - **Hypothyroidism (underactive thyroid):** tiredness, [weight](/obesity/) gain, feeling cold, constipation, dry skin, hair fall, slow thinking, heavy or irregular periods, low mood
 - **Hyperthyroidism (overactive thyroid):** weight loss despite good appetite, palpitations, tremor, sweating, anxiety, poor sleep, loose stools
 - **Subclinical thyroid disease:** abnormal TSH with normal thyroid hormone levels, which may or may not need treatment
-- **Thyroid in [pregnan](/diabetes/diabetes-in-pregnancy/)cy and planning pregnancy**, where targets are stricter
+- **Thyroid in [pregnancy](/diabetes/diabetes-in-pregnancy/) and planning pregnancy**, where targets are stricter
 - **Goitre and thyroid nodules**: initial evaluation and referral for scans or specialist surgery where needed
 
 #### Tests

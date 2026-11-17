@@ -23,7 +23,7 @@ has_confirm_items: false
 
 **H1:** Obesity and weight management
 
-Obesity is a long-term medical condition, not a lack of willpower. Genes, hormones, sleep, stress, medicines, work patterns and the food around us all play a part. Excess body fat, especially around the abdomen, raises the risk of type 2 diabetes, high blood pressure, fatty liver, [sleep apn](/thyroid-clinic/)oea, joint pain, PCOS, heart disease and some cancers.
+Obesity is a long-term medical condition, not a lack of willpower. Genes, hormones, sleep, stress, medicines, work patterns and the food around us all play a part. Excess body fat, especially around the abdomen, raises the risk of type 2 diabetes, high blood pressure, fatty liver, [sleep apnoea](/thyroid-clinic/), joint pain, PCOS, heart disease and some cancers.
 
 At Niramay Clinics, weight management is led by Dr. Ajay V. Kaduskar, who holds SCOPE certification in obesity management from the World Obesity Federation. The focus is on health, not a number on the scale: lowering harmful fat, protecting muscle, and improving sugar, blood pressure, liver health and energy.
 

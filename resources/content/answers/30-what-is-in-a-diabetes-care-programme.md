@@ -46,6 +46,13 @@ sources:
 - 'Chrvala CA, Sherr D, Lipman RD. Diabetes self-management education for adults with type 2 diabetes mellitus: a systematic review of the effect on glycemic control. Patient Education and Counseling. 2016;99(6):926 to 943.'
 - American Diabetes Association. Standards of Care in Diabetes 2026. Diabetes Care. 2026;49(Suppl 1).
 - 'niramayclinics.com: Diabetes care programme, Diabetes care, Plan your visit and Coming from outside Nagpur pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: मधुमेह देखभाल कार्यक्रम, नागपुर'
+  text: 'निरामय क्लिनिक्स, धंतोली का 12 महीने का कार्यक्रम: डॉ. अजय कडुस्कर के साथ 12 परामर्श, 4 HbA1c टेस्ट, आंख और पैर की जांच, 4 डाइट सेशन और एक निजी डायबिटीज रिकॉर्ड। दवाएं, इंसुलिन और स्ट्रिप्स अलग से। शुल्क बुकिंग पर बताया जाता है। संपर्क: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: संपूर्ण मधुमेह उपचार कार्यक्रम, नागपूर'
+  text: 'निरामय क्लिनिक्स, धंतोली येथे 12 महिन्यांचा कार्यक्रम: 12 सल्ला भेटी, 4 HbA1c चाचण्या, डोळे आणि पायांची तपासणी आणि 4 आहार सत्रे. संपर्क: 84591 41584।'
 ---
 
 Diabetes is managed over years, not in one visit. A structured programme gives you regular reviews, planned tests and diet support on a set schedule, so nothing important is missed.

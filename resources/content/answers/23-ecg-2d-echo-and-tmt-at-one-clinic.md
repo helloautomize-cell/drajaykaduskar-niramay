@@ -46,6 +46,13 @@ sources:
 - Douglas PS, Garcia MJ, Haines DE, et al. Appropriate use criteria for echocardiography. Journal of the American Society of Echocardiography. 2011;24(3):229 to 267.
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: cardiovascular disease and risk management. Diabetes Care. 2026;49(Suppl 1).'
 - 'niramayclinics.com: Heart care, ECG, 2D Echo, TMT, Plan your visit and Dr. Ajay V. Kaduskar profile pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: नागपुर में ECG, 2D Echo और TMT एक ही क्लिनिक में'
+  text: 'निरामय क्लिनिक्स, धंतोली में ECG, 2D Echo और TMT होते हैं, जब डॉक्टर इन्हें ज़रूरी मानें। डॉ. अजय कडुस्कर 2D Echo खुद करते हैं और रिपोर्ट देते हैं, और हर TMT की निगरानी करते हैं। गंभीर समस्या होने पर हृदय रोग विशेषज्ञ के पास भेजा जाता है। संपर्क: 84591 41584।'
+- lang: mr
+  heading: 'मराठीत: ECG, 2D Echo आणि TMT एकाच क्लिनिकमध्ये, नागपूर'
+  text: 'निरामय क्लिनिक्स, धंतोली येथे ECG, 2D Echo आणि TMT आवश्यकतेनुसार केल्या जातात. डॉ. अजय कडुस्कर 2D Echo स्वतः करतात आणि प्रत्येक TMT वर देखरेख ठेवतात. संपर्क: 84591 41584।'
 ---
 
 You can get an ECG, a 2D Echo and a TMT (treadmill stress test) at one clinic in Nagpur: Niramay Clinics, Dhantoli. Dr. Ajay V. Kaduskar performs and reports the 2D Echo and supervises every TMT, and the in-house lab handles related blood tests on the same visit.

@@ -16,7 +16,7 @@ has_confirm_items: false
 
 - **URL:** `/blooming-buds/well-baby-clinic/`
 - **SEO title:** Well Baby Clinic in Nagpur | Baby Growth and Development Check-ups
-- **Meta description:** Regular baby check-ups in Nagpur: weight and growth charts, milestones, feeding, sleep, and [vaccin](/vaccination/)ation reminders with Dr. Prajakta Kaduskar.
+- **Meta description:** Regular baby check-ups in Nagpur: weight and growth charts, milestones, feeding, sleep, and [vaccination](/vaccination/) reminders with Dr. Prajakta Kaduskar.
 - **Schema:** MedicalWebPage
 
 **H1:** Well baby clinic

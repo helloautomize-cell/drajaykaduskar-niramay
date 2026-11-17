@@ -29,7 +29,7 @@ The teenage years bring the fastest growth since infancy. Bodies change, appetit
 - **PCOS (polycystic ovary syndrome):** irregular periods, acne, excess hair, weight gain; evaluation and long-term support
 - **Nutrition and healthy eating**, including fussy eating, skipping breakfast and junk-food habits
 - **Weight concerns:** obesity, and also underweight or unhealthy dieting
-- **Fitness and lifestyle [counsell](/blooming-buds/teen-mental-health/)ing**
+- **Fitness and lifestyle [counselling](/blooming-buds/teen-mental-health/)**
 - **Anaemia**, which is very common in Indian adolescents, especially girls: screening and treatment
 - **Vitamin deficiencies**, such as vitamin D and B12
 - **Acne and skin health guidance**

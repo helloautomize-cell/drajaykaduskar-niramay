@@ -50,6 +50,13 @@ sources:
 - 'American Diabetes Association. Standards of Care in Diabetes 2026: obesity and weight management for the prevention and treatment of diabetes. Diabetes Care. 2026;49(Suppl 1).'
 - Business Today and Medical Dialogues reports on generic GLP-1 launches in India after patent expiry, March 2026.
 - 'niramayclinics.com: Weight management medicines, Obesity and Body composition pages, for all clinic facts.'
+local_blocks:
+- lang: hi
+  heading: 'हिंदी में: डॉक्टर की निगरानी में वज़न घटाने की दवाएं'
+  text: वज़न घटाने की दवाएं डॉक्टर के पर्चे पर ही मिलती हैं और जांच के बाद ही शुरू करनी चाहिए। ऑनलाइन बिना पर्चे के इंजेक्शन न खरीदें। निरामय क्लिनिक्स, धंतोली में डॉ. अजय वी. कडुस्कर जांच, बॉडी कंपोज़िशन और डाइट सलाह के साथ इलाज की निगरानी करते हैं।
+- lang: mr
+  heading: 'मराठीत: डॉक्टरांच्या देखरेखीखाली वजन कमी करण्याची औषधे'
+  text: 'वजन कमी करणारी औषधे फक्त डॉक्टरांच्या चिठ्ठीवरच घ्यावीत. तपासणीनंतरच सुरुवात करावी आणि नियमित पाठपुरावा करावा. निरामय क्लिनिक्स, धंतोली: 84591 41584.'
 ---
 
 Weight-loss medicines are prescription medicines that reduce appetite and help the body handle sugar, used alongside diet and activity for people with obesity or with weight-related illness. In India they must be prescribed by a registered doctor, and they are most effective and safest with regular monitoring.
