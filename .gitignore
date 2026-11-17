@@ -43,3 +43,9 @@ next-env.d.ts
 
 # local reports
 /seo-meta.csv
+/.audit-tmp/
+/audit/
+
+# agent rule files (removed from repo; `next dev` regenerates AGENTS.md locally)
+/AGENTS.md
+/CLAUDE.md
