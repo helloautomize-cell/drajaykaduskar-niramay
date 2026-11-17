@@ -138,6 +138,11 @@ em.acc {
   line-height: 1.4;
   font-weight: 600;
 }
+.t-h4 {
+  font-size: 19px;
+  line-height: 1.35;
+  font-weight: 700;
+}
 .t-lead {
   font-size: 19px;
   line-height: 1.6;

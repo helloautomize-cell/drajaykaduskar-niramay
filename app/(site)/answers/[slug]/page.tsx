@@ -99,7 +99,7 @@ export default async function AnswerRoute({ params }: { params: Promise<{ slug: 
   const m = answer.meta;
   const reviewer = doctors.ajay;
 
-  const doc = renderMarkdown(answer.body);
+  const doc = renderMarkdown(answer.body, { quoteCallouts: true });
   const faqDoc = renderMarkdown(answer.faq);
   const group = ANSWER_GROUPS.find((g) => g.key === m.group);
 

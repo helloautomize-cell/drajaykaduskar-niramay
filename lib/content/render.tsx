@@ -144,7 +144,7 @@ const FAQ_HEADING = /frequently asked questions/i;
 const STEPS_HEADING = /how we work|what the process includes|how counselling works|how it works|what happens at|what to expect|on the day/i;
 const PREPARE_HEADING = /how to prepare|before your test|preparing for/i;
 const EMERGENCY_HEADING = /emergency|urgently|warning signs|when to see a doctor|seek (urgent|immediate)/i;
-const EMERGENCY_TEXT = /call 108 or 112|call 108|call 112|medical emergency|seek emergency|go to the emergency/i;
+const EMERGENCY_TEXT = /call 108 or 112|call 108|call 112|on 108 or 112|medical emergency|seek emergency|seek urgent care|go to the emergency/i;
 const INFO_QUOTE = /^(important|note)\b/i;
 const WHEN_TO_SEE_DOCTOR = /when to see a doctor/i;
 const VIDEO_MARKER = /^\[?\s*video\s*:/i;
@@ -185,7 +185,7 @@ function looksLikeFaqRun(children: RootContent[], start: number, depth: number):
 }
 
 /** Split top-level mdast children into typed segments. */
-export function segment(mdast: Root): Segment[] {
+export function segment(mdast: Root, opts?: { quoteCallouts?: boolean }): Segment[] {
   const children = mdast.children;
   const out: Segment[] = [];
   let buf: RootContent[] = [];
@@ -268,7 +268,10 @@ export function segment(mdast: Root): Segment[] {
         const nodes: RootContent[] = [];
         let j = i + 1;
         while (j < children.length && !(children[j].type === "heading" && (children[j] as Heading).depth <= depth)) {
-          nodes.push(children[j]);
+          // a blockquote inside a callout section is just emphasis: unwrap it
+          const c = children[j];
+          if (c.type === "blockquote") nodes.push(...(c as Blockquote).children);
+          else nodes.push(c);
           j++;
         }
         i = j - 1;
@@ -309,6 +312,13 @@ export function segment(mdast: Root): Segment[] {
         flush();
         const inner = (node as Blockquote).children;
         out.push({ kind: "callout", variant: "info", title: undefined, nodes: inner });
+        continue;
+      }
+      // answer pages: a "> **Label** text" note becomes a warning callout
+      const firstPara = (node as Blockquote).children[0];
+      if (opts?.quoteCallouts && firstPara?.type === "paragraph" && (firstPara as Paragraph).children[0]?.type === "strong") {
+        flush();
+        out.push({ kind: "callout", variant: "warning", title: undefined, nodes: (node as Blockquote).children });
         continue;
       }
     }
@@ -499,12 +509,12 @@ function nodesToText(nodes: RootContent[]): string {
   return nodes.map(textOf).join(" ").replace(/\s+/g, " ").trim();
 }
 
-export function renderMarkdown(markdown: string, ctx?: { videoId?: string }): RenderedDoc {
+export function renderMarkdown(markdown: string, ctx?: { videoId?: string; quoteCallouts?: boolean }): RenderedDoc {
   const mdast = unified().use(remarkParse).use(remarkGfm).parse(markdown) as unknown as Root;
   // [CONFIRM] markers first, drop all-CONFIRM sections in prod, then segment
   injectConfirmMarkers(mdast as unknown as RootContent);
   dropEmptyConfirmSections(mdast);
-  const segments = segment(mdast);
+  const segments = segment(mdast, { quoteCallouts: ctx?.quoteCallouts });
 
   const toc: RenderedDoc["toc"] = [];
   const faq: FaqItem[] = [];
