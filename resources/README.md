@@ -117,8 +117,4 @@ All source material for the Niramay Clinics rebuild. Nothing here is served to t
 - `content/legal/patient-rights.md` : page content file (draft)
 - `content/legal/privacy-policy.md` : page content file (draft)
 - `content/legal/terms-of-use.md` : page content file (draft)
-- `docs/doctor-questionnaire.md` : Part 7 of the master: every question for the doctors
-- `docs/niramay-current-website-audit.md` : audit of the old WordPress site, source of truth (unchanged)
-- `docs/niramay-new-website-content.md` : master copy of all new website content (unchanged)
-- `docs/old-vs-new-summary.md` : Part 8 of the master: changes from the old website
-- `docs/site-plan.md` : Part 0 of the master: page list, URLs, nav, footer, writing rules, compliance, global elements
+- `content/answers/*.md` : patient answer pages (/answers/), reviewed by Dr. Ajay V. Kaduskar

@@ -1,5 +1,5 @@
-// Canonical clinic details — copied exactly from resources/docs/site-plan.md
-// and client-answers-2026-10-02.md. Unconfirmed values stay empty and are
+// Canonical clinic details (name, address, phones, hours) used across the site.
+// Values confirmed by the clinic. Unconfirmed values stay empty and are
 // hidden from output until supplied (e.g. Google Business Profile links).
 
 export const site = {

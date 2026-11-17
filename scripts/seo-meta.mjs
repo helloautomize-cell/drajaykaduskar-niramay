@@ -1,4 +1,4 @@
-// Writes resources/docs/seo-meta.csv (route,title,description) and fails if
+// Writes seo-meta.csv (route,title,description) and fails if
 // any title > 60 chars, description > 155, or either is duplicated.
 import { writeFileSync } from "node:fs";
 import { createJiti } from "jiti";
@@ -49,9 +49,9 @@ const csv =
   "route,title,title_len,description,desc_len\n" +
   rows.map((r) => [r.url, r.title, r.title.length, r.description, r.description.length].map(esc).join(",")).join("\n") +
   "\n";
-writeFileSync("resources/docs/seo-meta.csv", csv);
+writeFileSync("seo-meta.csv", csv);
 
-console.log(`wrote resources/docs/seo-meta.csv — ${rows.length} routes`);
+console.log(`wrote seo-meta.csv — ${rows.length} routes`);
 if (problems.length) {
   console.log(problems.join("\n"));
   process.exit(1);

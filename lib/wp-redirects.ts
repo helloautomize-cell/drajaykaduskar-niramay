@@ -1,5 +1,5 @@
 /**
- * 301 redirects from resources/docs/niramay-current-website-audit.md §5.
+ * 301 redirects from the old WordPress site to the new page structure.
  * Old WordPress URLs -> new IA. /offer/* items map to the matching service
  * page; lorem/demo leftovers go to /services/ or /.
  *
