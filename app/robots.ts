@@ -1,26 +1,43 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 
-const UTILITY = ["/styleguide", "/404-demo", "/thank-you/", "/api/"];
+const UTILITY = ["/404-demo", "/thank-you/", "/api/"];
 
-// Search engines and AI crawlers explicitly allowed at launch; only the
+// Search engines, AI assistants and link-preview crawlers are welcome; only the
 // utility routes are disallowed.
 const AGENTS = [
   "Googlebot",
+  "Googlebot-Image",
+  "Googlebot-Video",
+  "Google-Extended",
   "Bingbot",
+  "Applebot",
+  "Applebot-Extended",
+  "DuckDuckBot",
+  "DuckAssistBot",
+  "YandexBot",
   "GPTBot",
   "OAI-SearchBot",
   "ChatGPT-User",
   "ClaudeBot",
   "Claude-SearchBot",
   "Claude-User",
+  "anthropic-ai",
   "PerplexityBot",
   "Perplexity-User",
-  "Google-Extended",
-  "Applebot",
-  "Applebot-Extended",
-  "CCBot",
   "Meta-ExternalAgent",
+  "Meta-ExternalFetcher",
+  "Amazonbot",
+  "MistralAI-User",
+  "cohere-ai",
+  "YouBot",
+  "CCBot",
+  "DiffBot",
+  "Bytespider",
+  "facebookexternalhit",
+  "WhatsApp",
+  "LinkedInBot",
+  "Twitterbot",
 ];
 
 // Request-time generation: the SITE_INDEXABLE flag must be read when the file

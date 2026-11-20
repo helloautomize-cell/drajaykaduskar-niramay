@@ -1,6 +1,6 @@
 /**
  * Global navigation model (plan Appendix A.6). URLs come from
- * resources/content/_index.md frontmatter. `badge` values are slugs in
+ * the site content. `badge` values are slugs in
  * lib/service-badges.ts (ServiceBadge sm). Pages not built yet may 404.
  */
 

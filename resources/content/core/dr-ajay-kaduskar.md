@@ -37,9 +37,9 @@ has_confirm_items: false
 - **OPD:** Monday to Saturday, 8:30 am to 6 pm (Sundays closed)
 
 #### About Dr. Kaduskar
-Dr. Ajay V. Kaduskar is a diabetologist and metabolic diseases consultant in Nagpur and the director of the Niramay Diabetes and Heart Care Centre in Dhantoli. He has more than 20 years of experience caring for people with type 2 diabetes, type 1 diabetes, diabetes in pregnancy, obesity, high blood pressure, abnormal cholesterol (dyslipidaemia) and heart disease.
+I am Dr. Ajay V. Kaduskar, a diabetologist and metabolic diseases consultant in Nagpur and the director of the Niramay Diabetes and Heart Care Centre in Dhantoli. I have more than 20 years of experience caring for people with type 2 diabetes, type 1 diabetes, diabetes in pregnancy, obesity, high blood pressure, abnormal cholesterol (dyslipidaemia) and heart disease.
 
-His particular interests are **preventing the long-term complications of diabetes** (eye, kidney, nerve, foot and heart damage) and **preventive cardiology**, which means finding and treating heart risk before a heart attack or stroke happens. This is why the clinic has its own retinal camera, Echo, ECG and treadmill testing, and laboratory: so that screening is part of routine care, not an extra errand.
+My particular interests are **preventing the long-term complications of diabetes** (eye, kidney, nerve, foot and heart damage) and **preventive cardiology**, which means finding and treating heart risk before a heart attack or stroke happens. This is why the clinic has its own retinal camera, Echo, ECG and treadmill testing, and laboratory: so that screening is part of routine care, not an extra errand.
 
 #### Education
 - MBBS, Government Medical College, Nagpur
@@ -77,6 +77,6 @@ These are shown as grouped chips on the profile page (not clickable; not in the 
 *General medicine:* Fever · Respiratory infections · Abdominal pain · Skin allergies · Piles · Filariasis · Blood tests
 
 #### Articles by Dr. Kaduskar
-Links to his Health Library posts (starting with "10 Common Misconceptions About Diabetes").
+Links to my Health Library posts (starting with "10 Common Misconceptions About Diabetes").
 
 **CTA:** Book an appointment with Dr. Ajay Kaduskar

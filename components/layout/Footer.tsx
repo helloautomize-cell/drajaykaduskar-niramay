@@ -153,7 +153,7 @@ export function Footer() {
             does not replace a consultation.
           </p>
           <p className="mt-2 text-[13px] leading-relaxed text-ink-600">
-            Built &amp; Marketed by{" "}
+            Powered by{" "}
             <a
               href="https://www.automizemedialabs.com/"
               target="_blank"

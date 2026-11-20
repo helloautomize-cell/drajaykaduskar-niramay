@@ -42,7 +42,6 @@ for (const post of postBySlug().values()) {
     post.meta.excerpt || "", "post");
 }
 add("/thank-you/", "Thank you | Niramay Clinics, Nagpur", "", "utility");
-add("/styleguide/", "Design system | Niramay Clinics, Nagpur", "", "utility");
 
 const esc = (v) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
 const csv =

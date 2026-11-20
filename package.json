@@ -10,7 +10,6 @@
     "start": "next start",
     "lint": "eslint",
     "images": "node scripts/process-images.mjs",
-    "launch-check": "node scripts/check-confirm.mjs",
     "check-links": "node scripts/check-nested-links.mjs",
     "seo:meta": "jiti scripts/seo-meta.mjs",
     "indexnow": "node scripts/indexnow.mjs"

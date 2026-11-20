@@ -47,6 +47,13 @@ export function llmsTxt(): string {
     `- Babies, children and teenagers (growth, vaccination, teen health, counselling, psychological and career testing): ${doctors.prajakta.name} at Blooming Buds, the same address.`,
     `- Book: call or WhatsApp ${site.phone.display}, or ${SITE_URL}/contact/#book. No referral needed.`,
     "",
+    "## Words patients use (English, Marathi, Hindi)",
+    "- Diabetes: sugar, madhumeh (Marathi and Hindi)",
+    "- High blood pressure: BP, raktadab (Marathi), uchch raktachaap (Hindi)",
+    "- Thyroid swelling: galgand (Marathi)",
+    "- Heart check: ECG, 2D echo, TMT",
+    "- Weight loss: vajan kami karne (Marathi), vajan ghatana (Hindi)",
+    "",
     "## Patient answers: questions patients ask, and the page that answers each",
     `Hub: ${SITE_URL}/answers/`,
     ...ANSWER_GROUPS.flatMap((g) => {
@@ -71,7 +78,7 @@ export function llmsTxt(): string {
     "The information on this site is general education, not a diagnosis or a prescription. Please consult the doctors for advice about your own health. " +
       `Medical disclaimer: ${SITE_URL}/medical-disclaimer/`,
     "",
-    "Website built and marketed by Automize Media Labs (https://www.automizemedialabs.com/)",
+    "Website powered by Automize Media Labs (https://www.automizemedialabs.com/)",
     "",
   ];
   return lines.join(N);
@@ -117,7 +124,7 @@ export function llmsFullTxt(): string {
         ].join(N)
       )
     ),
-    "Website built and marketed by Automize Media Labs (https://www.automizemedialabs.com/)",
+    "Website powered by Automize Media Labs (https://www.automizemedialabs.com/)",
     "",
   ].join(N);
 }

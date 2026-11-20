@@ -131,7 +131,6 @@ export function allPages(): ContentPage[] {
 
 /**
  * Required copy corrections applied at render time (resources/ is not edited).
- * Sources: content/blog/_migration-notes.md and per-page editorial notes.
  */
 const BODY_PATCHES: Record<string, (body: string) => string> = {
   // Post bodies were replaced by the revised, corrected versions — no
