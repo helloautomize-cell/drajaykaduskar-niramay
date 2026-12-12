@@ -80,6 +80,20 @@ export const postBadgeMap: Record<string, string> = {
   "preparing-child-for-adolescence": "teen-counselling",
   "smart-love-parenting-teenagers": "well-baby",
   "self-esteem-teenagers-with-disabilities": "career-counselling",
+  // Type 1 Diabetes cluster
+  "type-1-diabetes-symptoms-insulin-treatment": "diabetes-care",
+  "early-signs-type-1-diabetes-children": "well-baby",
+  "diabetic-ketoacidosis-warning-signs": "diagnostic-lab",
+  "insulin-pump-vs-injections-type-1-diabetes": "pharmacy",
+  "managing-type-1-diabetes-at-school": "adolescent-health",
+  "low-sugar-hypoglycaemia-type-1-diabetes": "nutrition",
+  // Diabetes Complications cluster
+  "diabetes-complications-eyes-feet-nerves": "health-checkup",
+  "diabetic-retinopathy-yearly-retinal-screening": "eye-screening",
+  "diabetic-foot-care-daily-checks-footwear": "diabetes-care",
+  "diabetic-neuropathy-burning-feet-numbness": "diagnostic-lab",
+  "diabetes-erectile-dysfunction": "heart-care",
+  "frozen-shoulder-joint-stiffness-diabetes": "body-composition",
 };
 
 export function postBadgeFor(slug: string): string {

@@ -1,5 +1,5 @@
 /**
- * The 10 content clusters of the doctor-written Health Library series.
+ * The content clusters of the doctor-written Health Library series.
  * Each cluster has one pillar article and a set of support articles; the
  * blog index groups posts by cluster (pillar first) and post breadcrumbs
  * include the cluster as the middle crumb.
@@ -22,6 +22,8 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
   { n: 8, name: "Continuous Glucose Monitoring", pillar: "continuous-glucose-monitoring-cgm-guide" },
   { n: 9, name: "Gestational Diabetes", pillar: "gestational-diabetes-gdm-testing-blood-sugar-targets-diet-insulin-postpartum-care" },
   { n: 10, name: "Metabolic Syndrome and Cardiometabolic Health", pillar: "metabolic-syndrome-fatty-liver-diabetes-heart-kidney-connection" },
+  { n: 11, name: "Type 1 Diabetes", pillar: "type-1-diabetes-symptoms-insulin-treatment" },
+  { n: 12, name: "Diabetes Complications", pillar: "diabetes-complications-eyes-feet-nerves" },
 ];
 
 export const clusterFor = (n: number | string | undefined): BlogCluster | undefined =>
