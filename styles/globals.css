@@ -454,8 +454,7 @@ em.acc {
   }
 }
 
-/* Footer link columns: collapsed accordions on mobile, always-open
-   columns on md+ (native details/summary — no JS needed). */
+/* Footer mobile link accordions */
 .fcol > summary {
   list-style: none;
   cursor: pointer;
@@ -463,28 +462,11 @@ em.acc {
 .fcol > summary::-webkit-details-marker {
   display: none;
 }
-.fcol .fcol-body {
-  display: none;
-}
-.fcol[open] .fcol-body {
-  display: block;
-}
 .fcol .fcol-chev {
   transition: transform 0.2s ease;
 }
 .fcol[open] .fcol-chev {
   transform: rotate(180deg);
-}
-@media (min-width: 768px) {
-  .fcol > summary {
-    pointer-events: none;
-  }
-  .fcol .fcol-body {
-    display: block;
-  }
-  .fcol .fcol-chev {
-    display: none;
-  }
 }
 
 /* ---- site shell ---- */
