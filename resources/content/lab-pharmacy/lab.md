@@ -32,7 +32,7 @@ Niramay Laboratory is on the premises of Niramay Clinics, so most tests can be d
 **Home sample collection:** available with one day's prior booking
 
 #### Tests available
-- **[Diabetes](/diabetes/):** fasting and post-meal blood sugar, HbA1c, glucose tolerance test, urine albumin to creatinine ratio
+- **[Diabetes](/diabetes/):** fasting and post-meal blood sugar, HbA1c, glucose tolerance test, urine albumin to creatinine ratio, C-peptide testing and the Type 1 diabetes autoantibody panel. C-peptide testing and the Type 1 diabetes autoantibody panel are both available in-house at Niramay Diabetes and Heart Care Centre. C-peptide shows how much insulin your pancreas is still making, and the antibody panel helps confirm Type 1 diabetes.
 - **Heart and cholesterol:** lipid profile
 - **Kidney:** creatinine, urea, eGFR, electrolytes, uric acid, urine routine
 - **Liver:** liver function tests

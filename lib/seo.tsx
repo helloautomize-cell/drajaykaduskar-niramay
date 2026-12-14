@@ -70,6 +70,9 @@ const areaServed = [
   { "@type": "AdministrativeArea", name: "Nagpur district" },
   { "@type": "AdministrativeArea", name: "Bhandara district" },
   { "@type": "AdministrativeArea", name: "Wardha district" },
+  { "@type": "State", name: "Maharashtra" },
+  { "@type": "State", name: "Madhya Pradesh" },
+  { "@type": "AdministrativeArea", name: "Central India" },
   { "@type": "GeoCircle", geoMidpoint: clinicGeo, geoRadius: "100000" },
 ];
 

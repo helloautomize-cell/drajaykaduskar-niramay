@@ -41,6 +41,9 @@ export function slugify(text: string): string {
 
 function textOf(node: RootContent | PhrasingContent): string {
   if (node.type === "text") return node.value;
+  if (node.type === "list") {
+    return (node.children as RootContent[]).map(textOf).join("; ");
+  }
   if ("children" in node) return (node.children as PhrasingContent[]).map(textOf).join("");
   return "";
 }

@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-14"
 category: "Diabetes Complications"
 reading_time: "5 min read"
 excerpt: "Erectile dysfunction is a common diabetes complication that many men hesitate to discuss. Learn the causes, the heart connection and treatment options."
@@ -146,7 +146,7 @@ Seek urgent care for chest pain.
 
 - Avoid unverified pills and always talk to your doctor first.
 
-Many men suffer silently with ED for years. Raising it with your doctor opens the door to treatment and may uncover heart risks early. A frank, private conversation is part of complete diabetes care. For a confidential diabetes and heart risk review in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
+Many men suffer silently with ED for years. Raising it with your doctor opens the door to treatment and may uncover heart risks early. A frank, private conversation is part of complete diabetes care. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre.
 
 #### Sources and further reading
 
@@ -176,5 +176,7 @@ The arteries supplying the penis are small, so narrowing may cause ED before it 
 Men in Nagpur can discuss erectile dysfunction confidentially with their diabetes doctor, who can check sugar control, hormones and heart risk. Niramay Clinics in Dhantoli offers diabetes and heart care consultations, ECG and an in-house laboratory to assess related factors.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

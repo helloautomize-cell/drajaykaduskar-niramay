@@ -6,11 +6,11 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-14"
 category: "Type 1 Diabetes"
 reading_time: "6 min read"
 excerpt: "Early signs of type 1 diabetes in children are easy to mistake for a growth spurt or a stomach bug. Here is what parents should watch for and when to test."
-meta_description: "Learn the early signs of type 1 diabetes in children, from thirst and bedwetting to weight loss, and why a quick sugar test can prevent a hospital emergency."
+meta_description: "Early signs of type 1 diabetes in children: thirst, bedwetting, weight loss, autoantibody and C-peptide testing, and why prompt blood sugar checks matter."
 keywords: ["early signs of type 1 diabetes in children", "type 1 diabetes symptoms in kids", "bedwetting and diabetes", "4 Ts of diabetes"]
 sources:
   - name: "NIDDK: Type 1 diabetes"
@@ -86,7 +86,9 @@ Do not wait to see if it settles.
 
 #### How is Type 1 diabetes confirmed?
 
-A finger-prick blood glucose test gives a result in seconds. If the level is high, doctors usually check for ketones in urine or blood and may order HbA1c and antibody tests. In a child with symptoms, treatment is often started on the same day, without waiting for every report.
+A finger-prick blood glucose test gives a result in seconds. If the level is high, doctors usually check for ketones in urine or blood and order HbA1c, C-peptide and antibody tests. A Type 1 diabetes autoantibody panel is essential to confirm the diagnosis of Type 1 diabetes. A small number of patients test negative, so your doctor reads the result along with your symptoms, sugar levels and C-peptide. Insulin treatment should never be delayed while waiting for reports.
+
+C-peptide testing and the Type 1 diabetes autoantibody panel are both available in-house at Niramay Diabetes and Heart Care Centre. C-peptide shows how much insulin your pancreas is still making, and the antibody panel helps confirm Type 1 diabetes. Learn more on our [Type 1 diabetes care](/diabetes/type-1-diabetes/) page.
 
 Related reading: [Type 1 Diabetes: Causes, Symptoms, Insulin Treatment and Living Well From Childhood to Adulthood](/health-library/type-1-diabetes-symptoms-insulin-treatment/); [Diabetic Ketoacidosis (DKA): Warning Signs and When to Go to Hospital](/health-library/diabetic-ketoacidosis-warning-signs/)
 
@@ -148,5 +150,7 @@ Parents in Nagpur can get a quick blood sugar test at most clinics and laborator
 At present, there is no proven way to prevent type 1 diabetes. It is not linked to diet or lifestyle. Research into early screening and immune therapies continues. What parents can do is recognise symptoms early so treatment starts before a medical emergency develops.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

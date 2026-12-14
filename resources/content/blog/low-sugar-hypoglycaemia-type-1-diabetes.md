@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-06"
-updated: "2026-12-06"
+updated: "2026-12-14"
 category: "Type 1 Diabetes"
 reading_time: "6 min read"
 excerpt: "Hypoglycaemia, or low sugar, is the most common short-term risk in type 1 diabetes. Learn how to recognise it, treat it with the rule of 15 and prevent it."
@@ -152,7 +152,7 @@ Call 108 or 112 if someone is unconscious or having a seizure.
 
 - Frequent or night-time lows mean the insulin plan needs review.
 
-Most people on insulin have lows sometimes. What matters is spotting them early, treating them correctly and reviewing patterns so they become less frequent. Teach family, friends, teachers and colleagues what to do. If you are having frequent lows or want a review of your insulin plan in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
+Most people on insulin have lows sometimes. What matters is spotting them early, treating them correctly and reviewing patterns so they become less frequent. Teach family, friends, teachers and colleagues what to do. If you are having frequent lows or want a review of your [Type 1 diabetes care](/diabetes/type-1-diabetes/) and insulin plan in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
 
 #### Sources and further reading
 
@@ -182,5 +182,7 @@ Mild lows are easily treated and usually harmless. Severe lows can cause confusi
 People in Nagpur with frequent lows can see a diabetes specialist for an insulin review, CGM advice and education on carb counting and exercise. Niramay Clinics in Dhantoli provides diabetes consultations and in-house lab tests to help identify patterns and adjust treatment safely.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

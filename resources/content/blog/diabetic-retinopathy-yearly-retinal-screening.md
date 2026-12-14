@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-14"
 category: "Diabetes Complications"
 reading_time: "5 min read"
 excerpt: "Diabetic retinopathy often has no symptoms until it is advanced. Find out why yearly retinal screening matters, even when your vision seems perfectly normal."
@@ -134,7 +134,7 @@ Seek urgent care if you notice sudden vision loss, a shower of new floaters, fla
 
 - Controlling sugar, BP and cholesterol lowers risk.
 
-A few minutes in front of a retinal camera once a year can help protect your eyesight over the long term. Make it as routine as your HbA1c test. Niramay Clinics in Dhantoli, Nagpur, offers retinal screening alongside diabetes consultations and lab tests, so your yearly eye check can be done in the same visit.
+A few minutes in front of a retinal camera once a year can help protect your eyesight over the long term. Make it as routine as your HbA1c test. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre. Retinal photography is offered alongside diabetes consultations and lab tests so your yearly eye check can be done in the same visit.
 
 #### Sources and further reading
 
@@ -164,5 +164,7 @@ Early changes may stabilise or improve with better sugar, BP and cholesterol con
 People with diabetes in Nagpur can get retinal screening at eye hospitals or diabetes clinics with a retinal camera. Niramay Clinics in Dhantoli offers retinal screening along with diabetes consultations and in-house laboratory tests, making yearly complication checks easier to complete.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

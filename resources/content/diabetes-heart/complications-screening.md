@@ -3,7 +3,7 @@ page_number: 11
 title: "Diabetes complications screening"
 url: "/diabetes/complications-screening/"
 seo_title: "Diabetes Complications Screening in Nagpur | Niramay"
-meta_description: "Yearly diabetes complication checks under one roof in Nagpur: retinal photography, kidney tests, foot and nerve checks, ECG."
+meta_description: "In-house screening for all diabetes complications in Nagpur: retinal photography, kidney tests, foot and nerve checks, ECG and heart assessment in one visit."
 schema: "MedicalWebPage, MedicalTest"
 images:
   - "NiramayClinics_slide_img2.jpg"
@@ -27,7 +27,7 @@ has_confirm_items: false
 
 High blood sugar over years can quietly affect the small blood vessels of the eyes, kidneys and nerves, and the large blood vessels of the heart, brain and legs. Early damage usually causes no symptoms. Found early, much of it can be slowed or treated. Found late, it can lead to vision loss, kidney failure, foot ulcers or heart attack.
 
-Screening is a central part of diabetes care at Niramay Clinics, and most of it can be completed in one visit at the clinic.
+Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre. Most of it can be completed in one visit at the clinic.
 
 #### What we check, and why
 

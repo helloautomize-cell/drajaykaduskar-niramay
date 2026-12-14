@@ -3,7 +3,7 @@ page_number: 9
 title: "Type 1 diabetes care"
 url: "/diabetes/type-1-diabetes/"
 seo_title: "Type 1 Diabetes Care in Nagpur | Niramay Clinics"
-meta_description: "Type 1 diabetes care for teens and adults in Nagpur: insulin planning, monitoring, sick-day rules, diet and support for the whole family."
+meta_description: "Type 1 diabetes care in Nagpur: in-house autoantibody panel and C-peptide testing, insulin plans, monitoring, complication screening and family support."
 schema: "MedicalWebPage, MedicalCondition"
 images: []
 reviewed_by: "Dr. Ajay V. Kaduskar"
@@ -26,13 +26,13 @@ In type 1 diabetes, the body's immune system destroys the cells in the pancreas 
 Living well with type 1 diabetes is entirely possible. It takes a good insulin plan, regular monitoring, understanding of food, and a team the family can reach when questions come up.
 
 #### What type 1 care at Niramay includes
-- **Diagnosis and education** at the start, for the patient and family: what insulin does, how to inject, where to inject, how to store insulin
+- **Diagnosis and education** at the start, for the patient and family: what insulin does, how to inject, where to inject, how to store insulin. A Type 1 diabetes autoantibody panel is essential to confirm the diagnosis of Type 1 diabetes. A small number of patients test negative, so your doctor reads the result along with your symptoms, sugar levels and C-peptide. Insulin treatment should never be delayed while waiting for reports. C-peptide testing and the Type 1 diabetes autoantibody panel are both available in-house at Niramay Diabetes and Heart Care Centre. C-peptide shows how much insulin your pancreas is still making, and the antibody panel helps confirm Type 1 diabetes.
 - **Insulin plan** matched to meals, school or work, sports and sleep
 - **Monitoring**: glucometer technique and when to test; guidance on continuous glucose monitoring (CGM) sensors
 - **Carbohydrate awareness**: our nutritionist teaches how to estimate carbohydrates in Indian meals and match insulin to them
 - **Low sugar (hypoglycaemia) plan**: recognising and treating lows, and a written plan for school or the workplace
 - **Sick-day rules**: what to do with insulin and testing during fever, vomiting or diarrhoea, and when to come to hospital
-- **Screening** for thyroid problems and coeliac disease, which are more common with type 1 diabetes, and yearly complication checks as advised
+- **Screening** for thyroid problems and coeliac disease, which are more common with type 1 diabetes, and yearly complication checks as advised. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre.
 - **Emotional support**: diabetes burnout, fear of lows and teenage struggles with routine are common and treatable. Dr. Prajakta Kaduskar supports teenagers and families when needed.
 
 #### Warning signs of diabetic ketoacidosis (DKA)
@@ -50,8 +50,20 @@ Yes. With planning around insulin, snacks and testing, children and teenagers wi
 **Is an insulin pump or CGM available?**
 If an insulin pump or a continuous glucose monitor (CGM) may suit you, Dr. Ajay explains the options and guides your care.
 
-**Will my child be able to marry and have a career?**
-Yes. People with well-managed type 1 diabetes study, work in almost every profession, marry and have healthy children. Women with type 1 diabetes should plan [pregnancy](/diabetes/diabetes-in-pregnancy/) with their doctor in advance.
+**Can a person with Type 1 diabetes get married?**
+
+Yes. People with Type 1 diabetes can marry, work and raise healthy families. Regular insulin, glucose monitoring and follow-up make this possible. Talk openly with your partner about the condition before marriage. Women should plan [pregnancy](/diabetes/diabetes-in-pregnancy/) in advance, with good sugar control and a health check before conception.
+
+**If a parent has Type 1 diabetes, will the child get it?**
+
+Most children of a parent with Type 1 diabetes do not develop it. Published international estimates of the risk are:
+
+- Father has T1DM: about 1 in 17
+- Mother has T1DM, child born before she is 25: about 1 in 25
+- Mother has T1DM, child born after she is 25: about 1 in 100
+- Both parents have T1DM: between 1 in 10 and 1 in 4
+
+The risk is higher if the parent developed diabetes before age 11. Your doctor can explain what this means for your family.
 
 #### Sources and further reading
 - [Type 1 diabetes, WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/diabetes)

@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-10"
-updated: "2026-12-10"
+updated: "2026-12-14"
 category: "Diabetes Complications"
 reading_time: "5 min read"
 excerpt: "Diabetic neuropathy causes burning feet, tingling and numbness. Learn why it happens, how it is tested, what treatment helps and how to protect your feet."
@@ -162,7 +162,7 @@ See a doctor if you have tingling, burning or numbness in your feet or hands, ba
 
 - Daily foot care prevents ulcers in numb feet.
 
-Neuropathy can be frustrating, especially when pain disturbs sleep. Many people find real relief with better control, the right medicine and good foot habits. Do not ignore early tingling. A yearly nerve check is part of routine diabetes care. For a neuropathy assessment in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
+Neuropathy can be frustrating, especially when pain disturbs sleep. Many people find real relief with better control, the right medicine and good foot habits. Do not ignore early tingling. A yearly nerve check is part of routine diabetes care. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre.
 
 #### Sources and further reading
 
@@ -192,5 +192,7 @@ The 10 g monofilament test is commonly used to check protective sensation on the
 People with diabetes in Nagpur can have neuropathy screening at a diabetes clinic offering foot sensation tests and related blood work. Niramay Clinics in Dhantoli includes nerve and foot assessment in diabetes complication screening, along with an in-house lab for B12 and other tests.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

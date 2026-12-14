@@ -134,9 +134,9 @@ function siblingLinks(url: string): { label: string; href: string; badge?: strin
 const SERVICE_CLUSTERS: Record<string, number[]> = {
   "/diabetes/": [1, 3],
   "/diabetes/type-2-diabetes/": [1],
-  "/diabetes/type-1-diabetes/": [1],
+  "/diabetes/type-1-diabetes/": [11],
   "/diabetes/diabetes-in-pregnancy/": [9],
-  "/diabetes/complications-screening/": [10],
+  "/diabetes/complications-screening/": [12, 10],
   "/diabetes/diabetes-care-programme/": [1, 8],
   "/diabetes/prediabetes-risk-assessment/": [2],
   "/obesity/": [6],

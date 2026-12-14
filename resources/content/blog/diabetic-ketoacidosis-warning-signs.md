@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-03"
-updated: "2026-12-03"
+updated: "2026-12-14"
 category: "Type 1 Diabetes"
 reading_time: "6 min read"
 excerpt: "Diabetic ketoacidosis (DKA) happens when the body runs short of insulin and ketones build up. Know the warning signs, causes and when to go to hospital."
@@ -155,7 +155,7 @@ Go immediately (call 108 or 112 if needed) if a person with diabetes has:
 
 - Never stop basal insulin during illness.
 
-DKA can be frightening, but many cases are preventable with good education, sick-day planning and prompt action. Every family living with type 1 diabetes should know these warning signs and keep ketone strips at home. For help with an insulin plan, sick-day guidance or diabetes follow-up in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
+DKA can be frightening, but many cases are preventable with good education, sick-day planning and prompt action. Every family living with type 1 diabetes should know these warning signs and keep ketone strips at home. For help with an insulin plan, sick-day guidance or [Type 1 diabetes care](/diabetes/type-1-diabetes/) in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
 
 #### Sources and further reading
 
@@ -185,5 +185,7 @@ No. Established DKA needs hospital treatment with intravenous fluids, insulin an
 Regular follow-up with a diabetes specialist helps prevent DKA through correct insulin plans, sick-day training and ketone testing advice. In Nagpur, Niramay Clinics in Dhantoli offers diabetes consultations and in-house lab tests for ongoing type 1 and type 2 diabetes care.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).
