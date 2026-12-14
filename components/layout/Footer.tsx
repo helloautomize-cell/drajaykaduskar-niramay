@@ -11,6 +11,7 @@ import {
   type NavLink,
 } from "@/lib/nav";
 import { ObfuscatedEmail } from "@/components/ui/ObfuscatedEmail";
+import { FooterServiceArea } from "@/components/layout/FooterServiceArea";
 import { PhoneIcon, MailIcon, MapPinIcon, ClockIcon, ArrowIcon, ChevronIcon } from "@/components/icons";
 
 /**
@@ -143,9 +144,7 @@ export function Footer() {
               Coming from outside Nagpur?
             </Link>
           </div>
-          <p className="mt-4 max-w-[720px] text-[13px] leading-relaxed text-ink-600">
-            {site.serviceArea.line}
-          </p>
+          <FooterServiceArea />
           {/* No social media accounts (client-answers) — icons stay hidden. */}
           <p className="mt-5 text-[13px] leading-relaxed text-ink-600">
             Caring for Nagpur since {site.foundedYear}. © 2026 Niramay Clinics,

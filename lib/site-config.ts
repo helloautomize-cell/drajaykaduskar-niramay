@@ -102,7 +102,7 @@ export const site = {
       "Medical Square", "Sakkardara", "Nandanvan", "Wardhaman Nagar",
       "Hudkeshwar", "Besa", "Wadi", "Koradi road",
     ],
-    line: "Patients come to us from across Nagpur and from towns up to 100 km away, including Wardha, Bhandara, Umred, Katol, Saoner and Ramtek.",
+    line: "Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.",
   },
   whatsappPrefill:
     "Hello, I would like to book an appointment at Niramay Clinics.",

@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-12"
-updated: "2026-12-12"
+updated: "2026-12-14"
 category: "Diabetes Complications"
 reading_time: "5 min read"
 excerpt: "Frozen shoulder and joint stiffness are more common in people with diabetes. Learn why it happens, early signs, and how exercise and treatment can help."
@@ -127,7 +127,7 @@ Seek urgent care for shoulder or arm pain with chest discomfort or breathlessnes
 
 - Arm pain with chest discomfort needs emergency care.
 
-Joint stiffness can make simple daily tasks frustrating. The earlier it is treated, the better movement can be preserved. Recognising the diabetes connection also helps you and your doctor focus on sugar control as part of care. For a diabetes review covering joint symptoms in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
+Joint stiffness can make simple daily tasks frustrating. The earlier it is treated, the better movement can be preserved. Recognising the diabetes connection also helps you and your doctor focus on sugar control as part of care. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre.
 
 #### Frequently asked questions
 
@@ -152,5 +152,7 @@ The prayer sign is a simple test for diabetic hand stiffness. When pressing the 
 People in Nagpur with frozen shoulder or hand stiffness and diabetes can see their diabetes doctor to review sugar control and get referrals for physiotherapy or orthopaedic care. Niramay Clinics in Dhantoli offers diabetes consultations and lab tests to support overall management.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

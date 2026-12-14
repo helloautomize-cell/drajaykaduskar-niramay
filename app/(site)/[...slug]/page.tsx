@@ -134,9 +134,9 @@ function siblingLinks(url: string): { label: string; href: string; badge?: strin
 const SERVICE_CLUSTERS: Record<string, number[]> = {
   "/diabetes/": [1, 3],
   "/diabetes/type-2-diabetes/": [1],
-  "/diabetes/type-1-diabetes/": [1],
+  "/diabetes/type-1-diabetes/": [11],
   "/diabetes/diabetes-in-pregnancy/": [9],
-  "/diabetes/complications-screening/": [10],
+  "/diabetes/complications-screening/": [12, 10],
   "/diabetes/diabetes-care-programme/": [1, 8],
   "/diabetes/prediabetes-risk-assessment/": [2],
   "/obesity/": [6],
@@ -162,15 +162,15 @@ const SERVICE_FOR_CLUSTER: Record<number, string[]> = Object.entries(SERVICE_CLU
 );
 
 /** Articles for the "From our Health Library" block on a service page:
- *  posts that name this URL in `related` first, then same-cluster posts. */
+ *  same-cluster posts (in SERVICE_CLUSTERS order) first, then other posts naming this URL in `related`. */
 function relatedArticlesFor(url: string) {
-  const direct = allPosts().filter((p) => p.meta.related.includes(url));
   const clusters = SERVICE_CLUSTERS[url] ?? [];
-  const extra = clusters.length
-    ? allPosts().filter((p) => p.meta.cluster !== undefined && clusters.includes(Number(p.meta.cluster)))
-    : [];
+  const inCluster = clusters.flatMap((c) =>
+    allPosts().filter((p) => p.meta.cluster !== undefined && Number(p.meta.cluster) === c)
+  );
+  const direct = allPosts().filter((p) => p.meta.related.includes(url));
   const seen = new Set<string>();
-  return [...direct, ...extra]
+  return [...inCluster, ...direct]
     .filter((p) => !seen.has(p.slug) && seen.add(p.slug))
     .slice(0, 4)
     .map((p) => ({ title: p.meta.title, href: p.meta.url }));

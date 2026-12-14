@@ -6,11 +6,11 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-07"
-updated: "2026-12-07"
+updated: "2026-12-14"
 category: "Diabetes Complications"
 reading_time: "16 min read"
 excerpt: "Diabetes complications in the eyes, feet and nerves often start without symptoms. Learn the warning signs, yearly screening tests and how to protect yourself."
-meta_description: "How diabetes damages the eyes, feet and nerves, early warning signs, which screening tests you need each year, and how good control prevents serious harm."
+meta_description: "How diabetes affects eyes, feet and nerves, warning signs, yearly tests, and in-house screening for all diabetes complications at Niramay in Nagpur."
 keywords: ["diabetes complications", "diabetic eye disease", "diabetic neuropathy", "diabetic foot", "complication screening"]
 sources:
   - name: "WHO: Diabetes fact sheet"
@@ -322,7 +322,7 @@ Related reading: [Frozen Shoulder and Joint Stiffness in Diabetes: Why It Happen
 | Urine albumin and kidney function | Yearly | Kidney damage |
 | Vitamin B12 (on metformin) | Periodically as advised | B12 deficiency |
 
-In type 2 diabetes, screening starts at diagnosis. In type 1 diabetes, eye screening usually starts within five years of diagnosis, and kidney screening a few years after diagnosis or around puberty, as advised by your doctor.
+In type 2 diabetes, screening starts at diagnosis. In type 1 diabetes, eye screening usually starts within five years of diagnosis, and kidney screening a few years after diagnosis or around puberty, as advised by your doctor. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre.
 
 Related reading: [Type 1 Diabetes: Causes, Symptoms, Insulin Treatment and Living Well From Childhood to Adulthood](/health-library/type-1-diabetes-symptoms-insulin-treatment/)
 
@@ -489,5 +489,7 @@ People in Nagpur can get diabetes complications screening at a diabetes clinic t
 Not always. In type 2 diabetes, high sugar may go unnoticed for years, so some people already have early retinopathy, neuropathy or kidney changes at diagnosis. That is why eye, foot and kidney screening begins as soon as type 2 diabetes is diagnosed. In type 1 diabetes, complications usually appear later, after several years.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

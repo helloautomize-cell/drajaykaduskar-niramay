@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-09"
-updated: "2026-12-09"
+updated: "2026-12-14"
 category: "Diabetes Complications"
 reading_time: "6 min read"
 excerpt: "Diabetic foot care takes five minutes a day and can prevent ulcers and amputations. Learn daily checks, footwear tips and which wounds you should never ignore."
@@ -142,7 +142,7 @@ Related reading: [Diabetes Complications: How Diabetes Affects Your Eyes, Feet a
 
 - Get a professional foot exam at least yearly.
 
-Most diabetic foot ulcers start with something small: a blister, a crack or a nail cut too deep. Daily care catches these early. Involve family members, especially for elderly relatives who cannot see their soles. For a diabetic foot assessment as part of your yearly complications check in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
+Most diabetic foot ulcers start with something small: a blister, a crack or a nail cut too deep. Daily care catches these early. Involve family members, especially for elderly relatives who cannot see their soles. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre. Foot and nerve examination can be completed as part of your yearly check.
 
 #### Sources and further reading
 
@@ -172,5 +172,7 @@ Signs of infection include redness, warmth, swelling, increasing pain, pus, a ba
 People with diabetes in Nagpur can have a diabetic foot assessment at a diabetes clinic that checks sensation, circulation and skin. Niramay Clinics in Dhantoli includes foot and nerve examination as part of diabetes complication screening, alongside retinal checks and lab tests.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

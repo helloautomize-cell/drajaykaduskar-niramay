@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-14"
 category: "Type 1 Diabetes"
 reading_time: "6 min read"
 excerpt: "Managing type 1 diabetes at school needs teamwork. This guide helps parents and teachers plan insulin, meals, sports, exams and low sugar care for a child."
@@ -152,7 +152,7 @@ Related reading: [Type 1 Diabetes: Causes, Symptoms, Insulin Treatment and Livin
 
 - Children with diabetes can join sports, exams and trips safely.
 
-Good communication between parents, teachers and the diabetes team makes school a safe, normal place for a child with type 1 diabetes. A short meeting at the start of the year helps avoid many problems. For help preparing a school care plan or reviewing your child's insulin routine in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
+Good communication between parents, teachers and the diabetes team makes school a safe, normal place for a child with type 1 diabetes. A short meeting at the start of the year helps avoid many problems. For help preparing a school care plan or reviewing your child's [Type 1 diabetes care](/diabetes/type-1-diabetes/) and insulin routine in Nagpur, book a consultation at Niramay Clinics, Dhantoli.
 
 #### Sources and further reading
 
@@ -182,5 +182,7 @@ Some boards, including CBSE, allow students with type 1 diabetes to carry snacks
 Parents in Nagpur can ask their child's diabetes doctor to help create a school care plan covering insulin, snacks, low sugar treatment and emergencies. Niramay Clinics in Dhantoli offers diabetes and child health consultations and can guide families on practical school routines.
 
 ---
+
+Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

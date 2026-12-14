@@ -41,6 +41,9 @@ export function slugify(text: string): string {
 
 function textOf(node: RootContent | PhrasingContent): string {
   if (node.type === "text") return node.value;
+  if (node.type === "list") {
+    return (node.children as RootContent[]).map(textOf).join("; ");
+  }
   if ("children" in node) return (node.children as PhrasingContent[]).map(textOf).join("");
   return "";
 }
@@ -203,10 +206,14 @@ export function segment(mdast: Root, opts?: { quoteCallouts?: boolean }): Segmen
 
       if (FAQ_HEADING.test(text) || looksLikeFaqRun(children, i + 1, depth) >= 2) {
         flush();
-        // consume until next heading of depth <= this one
+        // consume until thematicBreak or next heading of depth <= this one
         const items: { q: string; a: RootContent[] }[] = [];
         let j = i + 1;
-        while (j < children.length && !(children[j].type === "heading" && (children[j] as Heading).depth <= depth)) {
+        while (
+          j < children.length &&
+          children[j].type !== "thematicBreak" &&
+          !(children[j].type === "heading" && (children[j] as Heading).depth <= depth)
+        ) {
           const c = children[j];
           if (c.type === "paragraph" && isFaqQuestionParagraph(c)) {
             const q = textOf(c.children[0] as PhrasingContent).trim();
@@ -217,6 +224,7 @@ export function segment(mdast: Root, opts?: { quoteCallouts?: boolean }): Segmen
             j++;
             while (
               j < children.length &&
+              children[j].type !== "thematicBreak" &&
               !(children[j].type === "heading" && (children[j] as Heading).depth <= depth) &&
               !(children[j].type === "paragraph" && isFaqQuestionParagraph(children[j] as Paragraph))
             ) {
