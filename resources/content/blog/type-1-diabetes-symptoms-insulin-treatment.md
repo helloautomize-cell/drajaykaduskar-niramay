@@ -6,11 +6,11 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-01"
-updated: "2026-12-14"
+updated: "2026-12-16"
 category: "Type 1 Diabetes"
-reading_time: "19 min read"
+reading_time: "20 min read"
 excerpt: "Type 1 diabetes is an autoimmune condition that needs lifelong insulin. Learn the causes, symptoms, tests, insulin options and how children and adults live well with it."
-meta_description: "Type 1 diabetes explained: causes, symptoms, autoantibody and C-peptide testing, insulin treatment, complication screening and daily life for families."
+meta_description: "Type 1 diabetes explained: causes, symptoms, autoantibody and C-peptide testing, insulin treatment, complication screening, marriage and family risk for families."
 keywords: ["type 1 diabetes", "type 1 diabetes symptoms", "type 1 diabetes treatment", "insulin for type 1 diabetes", "type 1 diabetes in children", "LADA"]
 sources:
   - name: "WHO: Diabetes fact sheet"
@@ -279,7 +279,7 @@ Puberty hormones raise insulin needs and can make sugar harder to control. Teens
 
 ##### Marriage and pregnancy
 
-People with type 1 diabetes can marry and have healthy children. Women planning pregnancy should aim for good sugar control before conception because high sugar in early pregnancy raises the risk of complications for mother and baby. Pre-pregnancy counselling, folic acid and closer monitoring are important. The risk of a child developing type 1 diabetes is higher than average but still low in most cases. For detailed answers on marriage and inheritance risk estimates, see our [Type 1 diabetes care](/diabetes/type-1-diabetes/) page.
+People with type 1 diabetes can marry and have healthy children. Women planning pregnancy should aim for good sugar control before conception because high sugar in early pregnancy raises the risk of complications for mother and baby. Pre-pregnancy counselling, folic acid and closer monitoring are important. The risk of a child developing type 1 diabetes is higher than average but still low in most cases. The FAQs at the end of this guide cover marriage and the chance of passing type 1 diabetes to a child in more detail.
 
 #### What are the long-term complications of Type 1 diabetes?
 
@@ -314,7 +314,7 @@ High sugar over many years can damage small and large blood vessels. Good contro
 | Lipid profile | As advised |
 | Thyroid function | Every 1 to 2 years |
 
-Your doctor will decide exactly when each screening should start. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre.
+Your doctor will decide exactly when each screening should start. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre, which very few centres in Nagpur have.
 
 Related reading: [Diabetes Complications: How Diabetes Affects Your Eyes, Feet and Nerves and How Screening Prevents Damage](/health-library/diabetes-complications-eyes-feet-nerves/)
 
@@ -372,7 +372,7 @@ People already diagnosed should see their diabetes team regularly, and also cont
 
 A type 1 diabetes diagnosis changes daily routines, and the first few weeks can feel overwhelming. Most families find that, with good teaching and steady follow-up, the daily tasks become familiar and life settles into a new normal. The aim is safe, steady control and a child or adult who feels confident living their life, rather than perfect numbers every day.
 
-If you are worried about symptoms in your child or yourself, or want structured support with insulin, monitoring and complication screening, book a consultation at Niramay Clinics in Dhantoli, Nagpur.
+Niramay Diabetes and Heart Care Centre in Dhantoli, Nagpur, cares for families from Nagpur, Maharashtra, Madhya Pradesh and across Central India. Many patients with roots in Nagpur who work in other parts of India also choose to continue their diabetes care here. C-peptide, the Type 1 diabetes autoantibody panel and screening for all diabetes complications are all available in-house. If you are worried about symptoms in your child or yourself, or want structured support with insulin, monitoring and complication screening, book a consultation with us.
 
 #### Sources and further reading
 
@@ -393,20 +393,30 @@ Type 1 diabetes is most often diagnosed in children, teenagers and young adults,
 
 No. Tablets used for type 2 diabetes work mainly by helping the body use its own insulin better or by increasing insulin release. In type 1 diabetes, the body makes little or no insulin, so these medicines cannot replace injections or pump therapy. Insulin is the only treatment that keeps blood sugar safe and prevents diabetic ketoacidosis.
 
+**Which tests confirm type 1 diabetes?**
+
+Blood sugar and HbA1c show that diabetes is present, but a Type 1 diabetes autoantibody panel (GAD, IA-2 and ZnT8 antibodies) is needed to confirm that it is type 1. C-peptide shows how much insulin the pancreas is still making, which helps tell type 1 diabetes from type 2 diabetes and LADA. Both tests are available in-house at Niramay Diabetes and Heart Care Centre. Insulin should never be delayed while reports are awaited.
+
 **What is the honeymoon phase in type 1 diabetes?**
 
 The honeymoon phase is a period shortly after diagnosis when some remaining beta cells start working a little better once insulin treatment begins. Insulin needs may drop and sugar may become easier to control. It can last weeks to months, sometimes longer. It does not mean diabetes has gone away, and insulin should never be stopped without medical advice.
 
 **Is type 1 diabetes hereditary?**
 
-Genes play a role, but most children diagnosed with type 1 diabetes have no family member with the condition. Having a parent or sibling with type 1 diabetes raises the risk compared with the general population, though the actual chance remains fairly low for most families. Environmental triggers are also thought to be involved, which is why it cannot be predicted reliably. For published parent-to-child risk estimates, see the FAQs on our [Type 1 diabetes care](/diabetes/type-1-diabetes/) page.
+Genes play a role, but most children diagnosed with type 1 diabetes have no family member with the condition. Having a parent or sibling with type 1 diabetes raises the risk compared with the general population, though the actual chance remains fairly low for most families. Environmental triggers are also thought to be involved, which is why it cannot be predicted reliably.
+
+**What is the chance of my child developing type 1 diabetes if I have it?**
+
+Most children of a parent with type 1 diabetes never develop it. Published estimates vary between studies, but the risk is roughly 1 in 17 (about 6%) when the father has type 1 diabetes. It is lower when the mother has it: about 1 in 25 if she was under 25 when the child was born, and about 1 in 100 if she was 25 or older. The risk is higher when both parents have type 1 diabetes. For comparison, a person with no family history has a risk of under 1%. These are population figures, not a prediction for any one child. If a child develops excessive thirst, frequent urination, weight loss or new bedwetting, a quick finger-prick sugar test is advised.
+
+**Can a person with type 1 diabetes get married and have a family?**
+
+Yes. Type 1 diabetes does not stand in the way of marriage, a happy married life or having children. It helps to talk openly with your partner and both families before marriage, so that your partner knows how to recognise and treat low sugar and how to use glucagon if it has been prescribed. For pregnancy, plan ahead with your diabetes doctor: aim for good sugar control before conception, start folic acid, and have your eyes, kidneys and thyroid checked. With this planning, many women with type 1 diabetes have healthy pregnancies. Men with type 1 diabetes can become fathers too, and erection problems, if they occur, can usually be treated. See [Diabetes and Erectile Dysfunction: A Common but Treatable Complication](/health-library/diabetes-erectile-dysfunction/).
 
 **Where can I get type 1 diabetes care in Nagpur?**
 
-Families in Nagpur and the wider Vidarbha region can seek type 1 diabetes care at a specialist diabetes clinic offering insulin teaching, glucose monitoring guidance, HbA1c testing and regular complication screening. Niramay Clinics in Dhantoli, Nagpur, provides diabetes consultations along with in-house laboratory testing and retinal screening, so many check-ups can be done in one visit.
+Families in Nagpur, across Maharashtra and Madhya Pradesh, and from other parts of Central India seek type 1 diabetes care at Niramay Diabetes and Heart Care Centre in Dhantoli, Nagpur. Patients with roots in Nagpur who now work elsewhere in India also continue their care here. The centre offers insulin teaching, glucose monitoring guidance, HbA1c testing, in-house C-peptide and autoantibody testing, and screening for all diabetes complications in-house, which very few centres in Nagpur have.
 
 ---
-
-Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).

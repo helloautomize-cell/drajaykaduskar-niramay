@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-07"
-updated: "2026-12-14"
+updated: "2026-12-16"
 category: "Diabetes Complications"
 reading_time: "16 min read"
 excerpt: "Diabetes complications in the eyes, feet and nerves often start without symptoms. Learn the warning signs, yearly screening tests and how to protect yourself."
@@ -322,7 +322,7 @@ Related reading: [Frozen Shoulder and Joint Stiffness in Diabetes: Why It Happen
 | Urine albumin and kidney function | Yearly | Kidney damage |
 | Vitamin B12 (on metformin) | Periodically as advised | B12 deficiency |
 
-In type 2 diabetes, screening starts at diagnosis. In type 1 diabetes, eye screening usually starts within five years of diagnosis, and kidney screening a few years after diagnosis or around puberty, as advised by your doctor. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre.
+In type 2 diabetes, screening starts at diagnosis. In type 1 diabetes, eye screening usually starts within five years of diagnosis, and kidney screening a few years after diagnosis or around puberty, as advised by your doctor. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre, which very few centres in Nagpur have.
 
 Related reading: [Type 1 Diabetes: Causes, Symptoms, Insulin Treatment and Living Well From Childhood to Adulthood](/health-library/type-1-diabetes-symptoms-insulin-treatment/)
 
@@ -452,7 +452,7 @@ Seek urgent care for sudden vision loss, a foot that is red, hot, swollen or sme
 
 Complications are not inevitable. Many people live with diabetes for decades without serious eye, nerve or foot damage because they keep up with check-ups and act early on small changes. A short annual screening visit can help protect your sight, your feet and your independence.
 
-If you are due for a diabetes complications check, Niramay Clinics in Dhantoli, Nagpur, offers diabetes consultations with retinal screening and in-house laboratory tests at one address. Book a consultation to stay ahead of complications.
+If you are due for a diabetes complications check, Niramay Diabetes and Heart Care Centre in Dhantoli, Nagpur, offers screening for all diabetes complications in-house, along with diabetes consultations and laboratory tests, which very few centres in Nagpur have. We see patients from Nagpur, Maharashtra, Madhya Pradesh and across Central India, and many patients with roots in Nagpur who work in other parts of India choose to return here for their yearly check. Book a consultation to stay ahead of complications.
 
 #### Sources and further reading
 
@@ -482,14 +482,12 @@ Foot ulcers develop because nerve damage reduces pain sensation, so injuries go 
 
 **Where can I get a diabetes complications screening in Nagpur?**
 
-People in Nagpur can get diabetes complications screening at a diabetes clinic that offers retinal screening, foot and nerve examination and kidney blood and urine tests. Niramay Clinics in Dhantoli provides diabetes consultations along with retinal screening and an in-house laboratory, so most yearly checks can be completed in a single visit.
+Niramay Diabetes and Heart Care Centre in Dhantoli, Nagpur, offers screening for all diabetes complications in-house, including retinal screening, foot and nerve examination and kidney blood and urine tests, which very few centres in Nagpur have. Most yearly checks can be completed in a single visit, and patients also come from across Maharashtra, Madhya Pradesh and Central India.
 
 **Do complications start only after many years of diabetes?**
 
 Not always. In type 2 diabetes, high sugar may go unnoticed for years, so some people already have early retinopathy, neuropathy or kidney changes at diagnosis. That is why eye, foot and kidney screening begins as soon as type 2 diabetes is diagnosed. In type 1 diabetes, complications usually appear later, after several years.
 
 ---
-
-Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).
