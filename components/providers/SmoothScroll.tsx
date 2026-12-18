@@ -21,7 +21,7 @@ export function SmoothScroll() {
     const start = () => {
       import("lenis").then(({ default: Lenis }) => {
         if (cancelled) return;
-        lenis = new Lenis({ lerp: 0.1 });
+        lenis = new Lenis({ lerp: 0.1, stopInertiaOnNavigate: true });
         raf = requestAnimationFrame(loop);
       });
     };
