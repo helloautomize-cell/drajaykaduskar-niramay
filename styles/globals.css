@@ -691,3 +691,13 @@ html.font-lg {
 .dqa{--dqa-book:var(--plum)}
 
 @media print{.dqa{display:none!important}}
+
+/* Premium CTA: plum velvet rise + arrow launch */
+body .nb-book .nb-label{overflow:hidden}
+body .nb-book .nb-label::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#6b5aa8,#453e6d);transform:translateY(101%);border-radius:40% 40% 0 0;transition:transform .5s cubic-bezier(.2,.8,.2,1),border-radius .5s}
+body .nb-book:hover .nb-label::before{transform:translateY(0);border-radius:0}
+body .nb-chip{display:grid;place-items:center;width:32px;height:32px;border-radius:999px;background:rgba(255,255,255,.95);color:#453e6d;overflow:hidden;transform:rotate(-45deg);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+body .nb-book:hover .nb-chip{transform:rotate(0)}
+body .nb-book:hover .nb-chip svg{animation:nbLaunch .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes nbLaunch{0%{transform:translateX(0)}45%{transform:translateX(22px);opacity:0}46%{transform:translateX(-22px);opacity:0}100%{transform:translateX(0);opacity:1}}
+@media (prefers-reduced-motion:reduce){body .nb-book .nb-label::before,body .nb-chip{transition:none}body .nb-book:hover .nb-chip svg{animation:none}}

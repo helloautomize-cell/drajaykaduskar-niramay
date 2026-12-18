@@ -22,7 +22,9 @@ export function StepTracker({
   steps,
   onStepChange,
   className,
+  id,
 }: {
+  id?: string;
   label: string;
   steps: Step[];
   /** fires when the active step changes (scroll-spy or click) */
@@ -67,7 +69,7 @@ export function StepTracker({
   const fillPct = n > 1 ? (current / (n - 1)) * 100 : 0;
 
   return (
-    <div className={cn("relative grid gap-10 min-[900px]:grid-cols-[300px_1fr] min-[900px]:gap-16", className)}>
+    <div id={id} className={cn("relative scroll-mt-28 grid gap-10 min-[900px]:grid-cols-[300px_1fr] min-[900px]:gap-16", className)}>
       {/* Sticky rail */}
       <div className="min-[900px]:sticky min-[900px]:top-28 min-[900px]:self-start">
         <div className="eyebrow">{label}</div>

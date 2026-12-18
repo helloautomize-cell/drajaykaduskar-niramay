@@ -565,7 +565,7 @@ export function renderMarkdown(markdown: string, ctx?: { videoId?: string; quote
         break;
       }
       case "steps":
-        out.push(<StepTracker key={`steps-${i}`} label={seg.label} steps={seg.steps} className="mt-10" />);
+        out.push(<StepTracker key={`steps-${i}`} id={slugify(seg.label)} label={seg.label} steps={seg.steps} className="mt-10" />);
         toc.push({ id: slugify(seg.label), text: seg.label, depth: 4 });
         break;
       case "callout":
