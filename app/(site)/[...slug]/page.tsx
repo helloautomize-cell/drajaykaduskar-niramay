@@ -146,10 +146,10 @@ const SERVICE_CLUSTERS: Record<string, number[]> = {
   "/heart-care/2d-echo/": [10],
   "/heart-care/ecg/": [10],
   "/heart-care/tmt-stress-test/": [10],
-  "/thyroid-clinic/": [10],
-  "/hypertension-clinic/": [10],
-  "/nutrition-lifestyle-counselling/": [3],
-  "/preventive-health-check-ups/": [2, 10],
+  "/thyroid-clinic/": [13, 10],
+  "/hypertension-clinic/": [14, 10],
+  "/nutrition-lifestyle-counselling/": [3, 14],
+  "/preventive-health-check-ups/": [2, 10, 14],
 };
 
 /** Fallback service URLs per Health Library cluster (posts without `related`). */

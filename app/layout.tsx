@@ -58,6 +58,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en-IN"
+      data-scroll-behavior="smooth"
       className={`${figtree.variable} ${instrumentSerif.variable} ${notoDevanagari.variable}`}
     >
       <body>

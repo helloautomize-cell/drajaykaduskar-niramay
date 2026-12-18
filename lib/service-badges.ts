@@ -94,6 +94,18 @@ export const postBadgeMap: Record<string, string> = {
   "diabetic-neuropathy-burning-feet-numbness": "diagnostic-lab",
   "diabetes-erectile-dysfunction": "heart-care",
   "frozen-shoulder-joint-stiffness-diabetes": "body-composition",
+  "thyroid-disorders-hypothyroidism-hyperthyroidism": "thyroid",
+  "tsh-t3-t4-thyroid-test-results": "diagnostic-lab",
+  "hypothyroidism-weight-gain": "obesity-care",
+  "how-to-take-thyroid-tablets-correctly": "pharmacy",
+  "thyroid-problems-in-pregnancy": "diabetes-in-pregnancy",
+  "thyroid-nodules-goitre-neck-lump": "thyroid",
+  "high-blood-pressure-normal-range-causes-control": "hypertension",
+  "how-to-measure-blood-pressure-at-home": "hypertension",
+  "white-coat-hypertension": "doctor-male",
+  "salt-blood-pressure-indian-diet": "nutrition",
+  "stop-bp-medicines-when-normal": "pharmacy",
+  "high-blood-pressure-young-adults": "heart-care",
 };
 
 export function postBadgeFor(slug: string): string {

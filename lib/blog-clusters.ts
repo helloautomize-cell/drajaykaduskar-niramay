@@ -24,6 +24,8 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
   { n: 10, name: "Metabolic Syndrome and Cardiometabolic Health", pillar: "metabolic-syndrome-fatty-liver-diabetes-heart-kidney-connection" },
   { n: 11, name: "Type 1 Diabetes", pillar: "type-1-diabetes-symptoms-insulin-treatment" },
   { n: 12, name: "Diabetes Complications", pillar: "diabetes-complications-eyes-feet-nerves" },
+  { n: 13, name: "Thyroid Disorders", pillar: "thyroid-disorders-hypothyroidism-hyperthyroidism" },
+  { n: 14, name: "High Blood Pressure", pillar: "high-blood-pressure-normal-range-causes-control" },
 ];
 
 export const clusterFor = (n: number | string | undefined): BlogCluster | undefined =>
