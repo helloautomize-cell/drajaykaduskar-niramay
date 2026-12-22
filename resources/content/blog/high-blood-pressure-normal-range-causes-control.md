@@ -353,7 +353,7 @@ Seek emergency care for BP above 180/120 mmHg with chest pain, breathlessness, s
 
 High blood pressure is one of the most common long-term conditions, and one of the most rewarding to treat well. Even modest reductions in BP lower the risk of heart attack and stroke. Small daily choices around salt, movement and medicines add up over years.
 
-If you want a full BP assessment, home monitoring guidance or help controlling BP alongside diabetes, book a consultation at the [hypertension clinic](/hypertension-clinic/) at Niramay Clinics (Niramay Diabetes & Heart Care Centre) in Dhantoli, Nagpur. Screening for the effects of high BP on the heart, kidneys and eyes, including ECG, 2D Echo, TMT, retinal screening and laboratory tests, is done in-house under one roof, which only a handful of centres in Nagpur can offer. Patients visit from Nagpur and across Maharashtra, Madhya Pradesh and Central India, and many who grew up in Nagpur but now work elsewhere in India prefer to come back here for their care.
+If you want a full BP assessment, home monitoring guidance or help controlling BP alongside diabetes, book a consultation at the [hypertension clinic](/hypertension-clinic/) at Niramay Clinics (Niramay Diabetes & Heart Care Centre) in Dhantoli, Nagpur. Screening for the effects of high BP on the heart, kidneys and eyes, including ECG, 2D Echo, TMT, retinal screening and laboratory tests, is done in-house under one roof. Patients visit from Nagpur and across Maharashtra, Madhya Pradesh and Central India, and people who grew up in Nagpur but now work elsewhere in India are also welcome.
 
 #### Sources and further reading
 
@@ -386,3 +386,5 @@ Very high blood pressure may cause severe headache, chest pain, breathlessness, 
 **Where can I get a complete BP check-up in Nagpur?**
 
 Niramay Clinics in Dhantoli, Nagpur, runs a hypertension clinic that can confirm the diagnosis and check for effects on the heart, kidneys and eyes. ECG, 2D Echo, TMT, retinal screening and laboratory tests are available in-house. It serves patients from Nagpur, Maharashtra, Madhya Pradesh and the wider Central India region.
+
+successfully downloaded text file (SHA: 53550b051765247a0c53547abb995dc36421d8cb)
