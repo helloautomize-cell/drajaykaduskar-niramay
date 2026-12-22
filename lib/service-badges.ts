@@ -106,6 +106,20 @@ export const postBadgeMap: Record<string, string> = {
   "salt-blood-pressure-indian-diet": "nutrition",
   "stop-bp-medicines-when-normal": "pharmacy",
   "high-blood-pressure-young-adults": "heart-care",
+  // Cholesterol and Heart Disease Prevention cluster
+  "cholesterol-heart-disease-lipid-profile-prevention": "heart-care",
+  "ldl-vs-hdl-cholesterol-lipid-profile": "diagnostic-lab",
+  "statins-benefits-side-effects-myths": "pharmacy",
+  "heart-attack-symptoms-women-diabetes": "diabetes-care",
+  "chest-pain-heart-or-something-else": "doctor-male",
+  "why-indians-get-heart-disease-younger": "health-checkup",
+  // Childhood Vaccinations cluster
+  "child-vaccination-schedule-india": "vaccination",
+  "missed-vaccine-dose-catch-up-vaccination": "health-checkup",
+  "fever-pain-after-vaccination-baby": "well-baby",
+  "optional-vaccines-children-flu-typhoid-chickenpox": "pharmacy",
+  "hpv-vaccine-girls-boys-right-age": "adolescent-health",
+  "painless-vs-regular-vaccines": "doctor-female",
 };
 
 export function postBadgeFor(slug: string): string {
@@ -127,3 +141,5 @@ export function postBadgeFor(slug: string): string {
    - teen-counselling:   teen-mental-health, psychological-testing (separated)
    - career-counselling: career-counselling, workshops       (separated)
 */
+
+successfully downloaded text file (SHA: 9a199e61f299302861261ab892d85b33f02b56da)

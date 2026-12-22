@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-22"
 category: "Women's Health & Pregnancy"
 reading_time: "6 min read"
 excerpt: "Thyroid problems in pregnancy need close attention because thyroid hormone supports a baby's brain growth. Learn about testing, treatment and follow-up care."
@@ -32,7 +32,7 @@ Thyroid problems in pregnancy include an underactive thyroid (hypothyroidism), a
 
 With testing, treatment and regular monitoring, most women with thyroid problems have healthy pregnancies.
 
-**Quick answer.** Women with known thyroid disease should inform their doctor as soon as they plan or confirm pregnancy, because levothyroxine doses often need to increase early. TSH is checked regularly during pregnancy, and pregnancy-specific ranges are used. Untreated thyroid problems can raise the risk of miscarriage, preterm birth, high blood pressure and effects on the baby's development.
+**Quick answer.** Women with hyperthyroidism or hypothyroidism should always consult their doctor before planning pregnancy, and inform their doctor again as soon as pregnancy is confirmed, because levothyroxine doses often need to increase early. TSH is checked regularly during pregnancy, and pregnancy-specific ranges are used. Untreated thyroid problems can raise the risk of miscarriage, preterm birth, high blood pressure and effects on the baby's development.
 
 #### How Does Pregnancy Affect the Thyroid?
 
@@ -78,7 +78,7 @@ An overactive thyroid may be due to Graves' disease or a temporary condition lin
 
 ##### Treatment
 
-Mild temporary cases may only need monitoring. Graves' disease may require antithyroid medicines. The choice of medicine depends on the stage of pregnancy, and doses are kept as low as possible. Radioactive iodine is not used during pregnancy.
+Mild temporary cases may only need monitoring. Graves' disease may require antithyroid medicines. The choice of medicine for hyperthyroidism is different in pregnant and non-pregnant women, and it may also change between early and later pregnancy, so never switch or stop your medicine on your own. Doses are kept as low as possible. Radioactive iodine is not used during pregnancy.
 
 #### What Is Postpartum Thyroiditis?
 
@@ -90,7 +90,7 @@ Pregnant and breastfeeding women need more iodine. Using iodised salt in cooking
 
 #### Step by Step: If You Have Thyroid Disease and Plan Pregnancy
 
-1. Check TSH before trying to conceive.
+1. Consult your doctor before planning pregnancy, and check TSH before trying to conceive.
 2. Aim for good control before conception, as advised by your doctor.
 3. Inform your doctor as soon as pregnancy is confirmed.
 4. Follow dose changes exactly.
@@ -156,3 +156,5 @@ Postpartum thyroiditis is inflammation of the thyroid in the year after delivery
 **Where can pregnant women get thyroid care in Nagpur?**
 
 Pregnant women can get thyroid testing and treatment through their obstetrician together with a doctor experienced in thyroid care. Niramay Clinics in Dhantoli, Nagpur, offers a thyroid clinic, [in-house laboratory](/lab/) and [home sample collection](/lab/home-sample-collection/) to support regular TSH monitoring, for women from Nagpur, Maharashtra, Madhya Pradesh and Central India.
+
+successfully downloaded text file (SHA: 8b9b5b13e1f83cddeb2d25520290796949cce216)

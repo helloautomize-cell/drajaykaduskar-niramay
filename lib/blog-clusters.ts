@@ -26,7 +26,11 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
   { n: 12, name: "Diabetes Complications", pillar: "diabetes-complications-eyes-feet-nerves" },
   { n: 13, name: "Thyroid Disorders", pillar: "thyroid-disorders-hypothyroidism-hyperthyroidism" },
   { n: 14, name: "High Blood Pressure", pillar: "high-blood-pressure-normal-range-causes-control" },
+  { n: 15, name: "Cholesterol and Heart Disease Prevention", pillar: "cholesterol-heart-disease-lipid-profile-prevention" },
+  { n: 16, name: "Childhood Vaccinations", pillar: "child-vaccination-schedule-india" },
 ];
 
 export const clusterFor = (n: number | string | undefined): BlogCluster | undefined =>
   BLOG_CLUSTERS.find((c) => c.n === Number(n));
+
+successfully downloaded text file (SHA: 36dc4f631a8731120305987cb5269e06833a72e8)

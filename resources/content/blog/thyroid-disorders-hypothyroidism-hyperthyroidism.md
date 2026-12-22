@@ -207,7 +207,7 @@ This is explained further in [the thyroid tablet timing guide](/health-library/h
 
 ##### Antithyroid medicines
 
-Medicines such as carbimazole, methimazole or propylthiouracil reduce hormone production. They are often used for 12 to 18 months in Graves' disease, after which some people go into remission. Blood counts and liver function may be monitored because rare side effects can affect white cells or the liver. A sore throat with fever while on these medicines needs urgent medical review.
+Medicines such as carbimazole, methimazole or propylthiouracil reduce hormone production. They are often used for 12 to 18 months in Graves' disease, after which some people go into remission. Blood counts and liver function may be monitored because rare side effects can affect white cells or the liver. A sore throat with fever while on these medicines needs urgent medical review. The choice of medicine for hyperthyroidism is different in pregnant and non-pregnant women, so women with hyperthyroidism should consult their doctor before planning pregnancy.
 
 ##### Beta blockers
 
@@ -256,7 +256,7 @@ For the practical side of this, see [the main high blood pressure guide](/health
 
 #### What About Thyroid Problems in Pregnancy and Women's Health?
 
-Thyroid hormone is important for a baby's brain development, particularly in the first trimester. Both underactive and overactive thyroid in pregnancy need careful management. Women already on levothyroxine often need a dose increase early in pregnancy, as guided by their doctor.
+Thyroid hormone is important for a baby's brain development, particularly in the first trimester. Both underactive and overactive thyroid in pregnancy need careful management. Women with hyperthyroidism or hypothyroidism should always consult their doctor before planning pregnancy. Women already on levothyroxine often need a dose increase early in pregnancy, as guided by their doctor.
 
 Thyroid problems can also cause irregular periods, difficulty conceiving and changes after delivery. Postpartum thyroiditis may cause a phase of overactivity followed by underactivity in the months after birth.
 
@@ -381,3 +381,5 @@ Yes. Thyroid disease is more common in people with diabetes, especially type 1 d
 **Where can I get thyroid testing and treatment in Nagpur and Central India?**
 
 Niramay Clinics in Dhantoli, Nagpur, runs a thyroid clinic with an in-house laboratory and home sample collection, so TSH, free T4 and antibody tests and the consultation can be arranged together. It serves patients from Nagpur, Maharashtra, Madhya Pradesh and the wider Central India region, and people from Nagpur who now live elsewhere often plan their thyroid review around a visit home.
+
+successfully downloaded text file (SHA: f1e6a9f6e57303155bf90ebaa6373b19fa227ef6)

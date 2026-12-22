@@ -84,7 +84,7 @@ Different brands of levothyroxine may have small differences in how they are abs
 
 #### What About Pregnancy?
 
-Women on levothyroxine who become pregnant usually need a dose increase early in pregnancy. Inform your doctor as soon as pregnancy is confirmed. Do not change the dose yourself.
+Women on levothyroxine who become pregnant usually need a dose increase early in pregnancy. Women with hypothyroidism should always consult their doctor before planning pregnancy, and inform their doctor as soon as pregnancy is confirmed. Do not change the dose yourself.
 
 This is explained further in [the main thyroid disorders guide](/health-library/thyroid-disorders-hypothyroidism-hyperthyroidism/), [the guide to TSH, T3 and T4 results](/health-library/tsh-t3-t4-thyroid-test-results/) and [thyroid care in pregnancy](/health-library/thyroid-problems-in-pregnancy/).
 
@@ -133,3 +133,5 @@ Switching brands can cause small changes in thyroid levels because absorption ma
 **Where can I get my thyroid dose reviewed in Nagpur?**
 
 Niramay Clinics in Dhantoli, Nagpur, runs a thyroid clinic with an in-house laboratory and [home sample collection](/lab/home-sample-collection/), which makes regular TSH monitoring and dose review straightforward. Patients from Nagpur, Maharashtra, Madhya Pradesh and Central India are welcome, as are people who grew up in Nagpur and now live elsewhere, who can time follow-up visits with their tests.
+
+successfully downloaded text file (SHA: 99a34e40c389fec6435b210e173cb99d455d6329)
