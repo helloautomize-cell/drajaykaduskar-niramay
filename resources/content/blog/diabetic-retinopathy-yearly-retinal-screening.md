@@ -134,7 +134,7 @@ Seek urgent care if you notice sudden vision loss, a shower of new floaters, fla
 
 - Controlling sugar, BP and cholesterol lowers risk.
 
-A few minutes in front of a retinal camera once a year can help protect your eyesight over the long term. Make it as routine as your HbA1c test. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre, which very few centres in Nagpur have. Retinal photography is offered alongside diabetes consultations and lab tests so your yearly eye check can be done in the same visit.
+A few minutes in front of a retinal camera once a year can help protect your eyesight over the long term. Make it as routine as your HbA1c test. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre. Retinal photography is offered alongside diabetes consultations and lab tests so your yearly eye check can be done in the same visit.
 
 #### Sources and further reading
 
@@ -168,3 +168,5 @@ People with diabetes in Nagpur can get retinal screening at eye hospitals or dia
 Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, Maharashtra, Madhya Pradesh and Central India, including those with roots in Nagpur who now work elsewhere in India.
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).
+
+successfully downloaded text file (SHA: e8721ac5e42893533a5297deaef8cb40dcf7aee5)

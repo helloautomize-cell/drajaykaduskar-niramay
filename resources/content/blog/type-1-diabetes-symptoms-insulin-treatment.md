@@ -314,7 +314,7 @@ High sugar over many years can damage small and large blood vessels. Good contro
 | Lipid profile | As advised |
 | Thyroid function | Every 1 to 2 years |
 
-Your doctor will decide exactly when each screening should start. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre, which very few centres in Nagpur have.
+Your doctor will decide exactly when each screening should start. Screening for all diabetes complications is available in-house at Niramay Diabetes and Heart Care Centre.
 
 Related reading: [Diabetes Complications: How Diabetes Affects Your Eyes, Feet and Nerves and How Screening Prevents Damage](/health-library/diabetes-complications-eyes-feet-nerves/)
 
@@ -372,7 +372,7 @@ People already diagnosed should see their diabetes team regularly, and also cont
 
 A type 1 diabetes diagnosis changes daily routines, and the first few weeks can feel overwhelming. Most families find that, with good teaching and steady follow-up, the daily tasks become familiar and life settles into a new normal. The aim is safe, steady control and a child or adult who feels confident living their life, rather than perfect numbers every day.
 
-Niramay Diabetes and Heart Care Centre in Dhantoli, Nagpur, cares for families from Nagpur, Maharashtra, Madhya Pradesh and across Central India. Many patients with roots in Nagpur who work in other parts of India also choose to continue their diabetes care here. C-peptide, the Type 1 diabetes autoantibody panel and screening for all diabetes complications are all available in-house. If you are worried about symptoms in your child or yourself, or want structured support with insulin, monitoring and complication screening, book a consultation with us.
+Niramay Diabetes and Heart Care Centre in Dhantoli, Nagpur, cares for families from Nagpur, Maharashtra, Madhya Pradesh and across Central India. Patients with roots in Nagpur who now work elsewhere in India are also welcome to continue their diabetes care here. C-peptide, the Type 1 diabetes autoantibody panel and screening for all diabetes complications are all available in-house. If you are worried about symptoms in your child or yourself, or want structured support with insulin, monitoring and complication screening, book a consultation with us.
 
 #### Sources and further reading
 
@@ -415,8 +415,10 @@ Yes. Type 1 diabetes does not stand in the way of marriage, a happy married life
 
 **Where can I get type 1 diabetes care in Nagpur?**
 
-Families in Nagpur, across Maharashtra and Madhya Pradesh, and from other parts of Central India seek type 1 diabetes care at Niramay Diabetes and Heart Care Centre in Dhantoli, Nagpur. Patients with roots in Nagpur who now work elsewhere in India also continue their care here. The centre offers insulin teaching, glucose monitoring guidance, HbA1c testing, in-house C-peptide and autoantibody testing, and screening for all diabetes complications in-house, which very few centres in Nagpur have.
+Families in Nagpur, across Maharashtra and Madhya Pradesh, and from other parts of Central India seek type 1 diabetes care at Niramay Diabetes and Heart Care Centre in Dhantoli, Nagpur. Patients with roots in Nagpur who now work elsewhere in India are also welcome to continue their care here. The centre offers insulin teaching, glucose monitoring guidance, HbA1c testing, in-house C-peptide and autoantibody testing, and screening for all diabetes complications in-house.
 
 ---
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).
+
+successfully downloaded text file (SHA: 7aa3efcf024b705fc98232ea537b447cdaa0f564)
