@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-01"
-updated: "2026-12-01"
+updated: "2026-12-22"
 category: "Cholesterol & Metabolism"
 reading_time: "15 min read"
 excerpt: "Thyroid disorders are common in India, especially in women. Learn the symptoms of hypothyroidism and hyperthyroidism, key tests, treatment and daily care."
@@ -160,7 +160,7 @@ Graves' disease can affect the eyes, causing grittiness, redness, puffiness, bul
 | Anti-TPO antibodies | Suggest autoimmune thyroiditis (Hashimoto's) |
 | TSH receptor antibodies (TRAb) | Help confirm Graves' disease |
 
-Normal ranges vary by laboratory. For many adult labs, TSH falls roughly between 0.4 and 4.0 mIU/L, but pregnancy, age and lab methods change the reference range. Always read results against the range on your report and discuss them with your doctor.
+Normal ranges vary by laboratory. In most labs, TSH falls roughly between 0.3 and 5.0 mIU/L, but pregnancy, age and lab methods change the reference range. Always read results against the range on your report and discuss them with your doctor.
 
 [The guide to TSH, T3 and T4 results](/health-library/tsh-t3-t4-thyroid-test-results/) explains what each value means and how pregnancy and medicines can affect them.
 
@@ -196,7 +196,6 @@ Symptoms may take a few weeks to improve. Never change or stop the dose without 
 
 - Calcium and iron tablets
 - Antacids
-- Some cholesterol medicines
 - Tea, coffee, milk and soy taken too close to the dose
 - High-fibre meals right after the tablet
 
@@ -365,7 +364,7 @@ Hypothyroidism is the most common thyroid disorder in India, and Hashimoto's thy
 
 **What is a normal TSH level?**
 
-Many laboratories use a TSH reference range of roughly 0.4 to 4.0 mIU/L for adults, but ranges differ between labs and change during pregnancy and in older age. Always compare your result with the range printed on your report. Your doctor will interpret TSH along with free T4, symptoms and other health factors.
+Most laboratories use a TSH reference range of roughly 0.3 to 5.0 mIU/L for adults, but ranges differ between labs and change during pregnancy and in older age. Always compare your result with the range printed on your report. Your doctor will interpret TSH along with free T4, symptoms and other health factors.
 
 **Is thyroid medicine needed for life?**
 

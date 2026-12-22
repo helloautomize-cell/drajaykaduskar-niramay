@@ -6,7 +6,7 @@ author: "Dr. Ajay V. Kaduskar"
 author_credentials: "MD (Medicine), PGDHSc (Diabetology), FEACD (The Netherlands)"
 reviewed_by: "Dr. Ajay V. Kaduskar"
 published: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-22"
 category: "Tests & Check-ups"
 reading_time: "5 min read"
 excerpt: "TSH, T3 and T4 tests show how well your thyroid is working. Learn what each value means, common result patterns and when your doctor may repeat the test."
@@ -54,7 +54,7 @@ Show whether the immune system is attacking the thyroid. A positive result sugge
 
 | Test | Typical adult range (varies by lab) |
 |---|---|
-| TSH | About 0.4 to 4.0 mIU/L |
+| TSH | About 0.3 to 5.0 mIU/L |
 | Free T4 | About 0.8 to 1.8 ng/dL |
 | Free T3 | About 2.3 to 4.2 pg/mL |
 
