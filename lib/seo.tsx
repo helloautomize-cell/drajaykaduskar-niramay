@@ -11,6 +11,7 @@
  *   https://www.niramayclinics.com/health-library/#topic-<key> - article topics
  */
 import type { Metadata } from "next";
+import { allServicePlaces } from "@/lib/service-area";
 import { site } from "@/lib/site-config";
 import type { Doctor } from "@/lib/doctors";
 import type { PageFrontmatter } from "@/lib/content/schema";
@@ -76,6 +77,14 @@ const areaServed = [
   { "@type": "State", name: "Madhya Pradesh" },
   { "@type": "AdministrativeArea", name: "Central India" },
   { "@type": "GeoCircle", geoMidpoint: clinicGeo, geoRadius: "100000" },
+  // the 56 places Dr. Ajay approved (lib/service-area.ts), Nagpur listed above
+  ...allServicePlaces
+    .filter((p) => p.name !== "Nagpur")
+    .map((p) => ({
+      "@type": "City",
+      name: p.name,
+      containedInPlace: { "@type": "State", name: p.state },
+    })),
 ];
 
 const MON_SAT = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];

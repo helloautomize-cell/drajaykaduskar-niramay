@@ -3,6 +3,7 @@ import { allAnswers, ANSWER_GROUPS } from "@/lib/content/answers";
 import { site } from "@/lib/site-config";
 import { doctors } from "@/lib/doctors";
 import { SITE_URL } from "@/lib/seo";
+import { serviceRegions, joinNames } from "@/lib/service-area";
 
 /**
  * llms.txt / llms-full.txt content, generated at build time from the same
@@ -35,6 +36,14 @@ export function llmsTxt(): string {
     "## In-house complication screening and patients served",
     `- Screening for all diabetes complications is done in-house at ${site.centres.adult}: eyes (retinal photography), kidneys (urine albumin to creatinine ratio and eGFR), feet (nerve and circulation checks), heart (ECG, 2D Echo and TMT) and liver (liver tests and fatty liver assessment), mostly in one visit. ${SITE_URL}/diabetes/complications-screening/`,
     `- ${site.serviceArea.line} ${SITE_URL}/plan-your-visit/coming-from-outside-nagpur/`,
+    "",
+    "## Areas served: where patients travel from",
+    `${site.centres.adult} in Dhantoli, Nagpur sees patients from across Maharashtra and Madhya Pradesh. Patients travelling from outside Nagpur can usually finish consultation, tests and medicines in one day: ${SITE_URL}/plan-your-visit/coming-from-outside-nagpur/`,
+    ...serviceRegions.map(
+      (r) =>
+        `- ${r.label.charAt(0).toUpperCase() + r.label.slice(1)}${r.label.includes(r.state) ? "" : ` (${r.state})`}: ${joinNames(r.places.map((p) => p.name))}`
+    ),
+    `- Towns near Nagpur (within about 100 km): ${joinNames([...site.serviceArea.towns])}`,
     "",
     "## Doctors",
     `- ${doctors.ajay.name}, ${doctors.ajay.qualifications}. ${doctors.ajay.role}. ${SITE_URL}${doctors.ajay.profileHref}`,

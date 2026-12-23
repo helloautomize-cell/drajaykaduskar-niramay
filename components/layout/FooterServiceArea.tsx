@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import Link from "next/link";
 import { site } from "@/lib/site-config";
 
 const ARTICLES_WITH_CLOSING_LINE = new Set([
@@ -24,7 +25,13 @@ export function FooterServiceArea() {
   if (ARTICLES_WITH_CLOSING_LINE.has(normalized)) return null;
   return (
     <p className="mt-4 max-w-[720px] text-[13px] leading-relaxed text-ink-600">
-      {site.serviceArea.line}
+      {site.serviceArea.line}{" "}
+      <Link
+        href="/plan-your-visit/coming-from-outside-nagpur/"
+        className="font-medium text-plum underline decoration-plum/30 underline-offset-4 hover:decoration-plum"
+      >
+        Plan a visit from outside Nagpur
+      </Link>
     </p>
   );
 }
