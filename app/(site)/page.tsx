@@ -33,6 +33,7 @@ import { Chip } from "@/components/ui/Chip";
 import { Reveal } from "@/components/ui/Reveal";
 import { DeferredSwipe } from "@/components/ui/DeferredSwipe";
 import { ConcernLinks } from "@/components/home/ConcernLinks";
+import { ScreeningBand } from "@/components/home/ScreeningBand";
 import { HeroFan, type FanCard } from "@/components/sections/HeroFan";
 import { DoctorCard, type Doctor } from "@/components/sections/DoctorCard";
 import { ConditionsMarquee, type ConditionPill } from "@/components/home/ConditionsMarquee";
@@ -644,7 +645,13 @@ export default function Home() {
         </div>
       </section>
 
-      {/* find care by concern: one row of text pills, straight after the hero */}
+      {/* USP band: in-house complication screening + region served, straight
+          after the hero so it is seen without scrolling far */}
+      <div className={`${CONT} mt-2 lg:mt-0`}>
+        <ScreeningBand />
+      </div>
+
+      {/* find care by concern: one row of text pills */}
       <div className={`${CONT} mt-7 lg:mt-9`}>
         <ConcernLinks />
       </div>

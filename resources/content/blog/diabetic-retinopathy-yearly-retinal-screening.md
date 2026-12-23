@@ -169,4 +169,3 @@ Niramay Diabetes and Heart Care Centre, Nagpur, cares for patients from Nagpur, 
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).
 
-successfully downloaded text file (SHA: e8721ac5e42893533a5297deaef8cb40dcf7aee5)

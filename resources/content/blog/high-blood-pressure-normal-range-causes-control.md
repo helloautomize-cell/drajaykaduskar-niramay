@@ -387,4 +387,3 @@ Very high blood pressure may cause severe headache, chest pain, breathlessness, 
 
 Niramay Clinics in Dhantoli, Nagpur, runs a hypertension clinic that can confirm the diagnosis and check for effects on the heart, kidneys and eyes. ECG, 2D Echo, TMT, retinal screening and laboratory tests are available in-house. It serves patients from Nagpur, Maharashtra, Madhya Pradesh and the wider Central India region.
 
-successfully downloaded text file (SHA: 53550b051765247a0c53547abb995dc36421d8cb)

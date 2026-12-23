@@ -33,4 +33,3 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
 export const clusterFor = (n: number | string | undefined): BlogCluster | undefined =>
   BLOG_CLUSTERS.find((c) => c.n === Number(n));
 
-successfully downloaded text file (SHA: 36dc4f631a8731120305987cb5269e06833a72e8)

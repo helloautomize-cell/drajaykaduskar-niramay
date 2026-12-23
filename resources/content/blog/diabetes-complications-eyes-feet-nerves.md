@@ -492,4 +492,3 @@ Not always. In type 2 diabetes, high sugar may go unnoticed for years, so some p
 
 If you would like advice suited to your own reports and medicines, you can [book an appointment](/contact/#book) or [visit Niramay Clinics in Dhantoli, Nagpur](/contact/).
 
-successfully downloaded text file (SHA: d310cdfdacf5a282f0d1148764287c1ac53b70d7)

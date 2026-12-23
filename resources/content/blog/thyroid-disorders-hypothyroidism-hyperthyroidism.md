@@ -382,4 +382,3 @@ Yes. Thyroid disease is more common in people with diabetes, especially type 1 d
 
 Niramay Clinics in Dhantoli, Nagpur, runs a thyroid clinic with an in-house laboratory and home sample collection, so TSH, free T4 and antibody tests and the consultation can be arranged together. It serves patients from Nagpur, Maharashtra, Madhya Pradesh and the wider Central India region, and people from Nagpur who now live elsewhere often plan their thyroid review around a visit home.
 
-successfully downloaded text file (SHA: f1e6a9f6e57303155bf90ebaa6373b19fa227ef6)

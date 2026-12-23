@@ -62,14 +62,16 @@ const postalAddress = {
   addressCountry: "IN",
 };
 
-// Catchment per client-answers item 12: Nagpur city + district, Bhandara and
-// Wardha districts, and a 100 km GeoCircle around the clinic.
+// Catchment per client-answers item 12 (Nagpur city + district, Bhandara and
+// Wardha districts, 100 km GeoCircle), widened per the doctor's brief of
+// 22 Dec 2026: Vidarbha, Maharashtra, Madhya Pradesh and Central India.
 const clinicGeo = { "@type": "GeoCoordinates", latitude: 21.1348, longitude: 79.0838 };
 const areaServed = [
   { "@type": "City", name: "Nagpur" },
   { "@type": "AdministrativeArea", name: "Nagpur district" },
   { "@type": "AdministrativeArea", name: "Bhandara district" },
   { "@type": "AdministrativeArea", name: "Wardha district" },
+  { "@type": "AdministrativeArea", name: "Vidarbha" },
   { "@type": "State", name: "Maharashtra" },
   { "@type": "State", name: "Madhya Pradesh" },
   { "@type": "AdministrativeArea", name: "Central India" },
@@ -190,6 +192,14 @@ export function clinicNode() {
     availableService: [
       { "@type": "MedicalTest", name: "Laboratory services" },
       { "@type": "MedicalTest", name: "2D Echo, ECG and treadmill stress test" },
+      {
+        "@type": "MedicalTest",
+        "@id": `${SITE_URL}/diabetes/complications-screening/#test`,
+        name: "Diabetes complications screening",
+        url: `${SITE_URL}/diabetes/complications-screening/`,
+        description:
+          "In-house screening for all diabetes complications: retinal photography, urine albumin (UACR) and eGFR, foot nerve and circulation checks, ECG, 2D Echo and TMT, and liver tests.",
+      },
     ],
     areaServed,
     ...(clinicMap ? { hasMap: clinicMap } : {}),
@@ -225,6 +235,7 @@ const physicianExtras: Record<string, Record<string, unknown>> = {
       { "@type": "MedicalTest", name: "Treadmill stress test" },
       { "@type": "MedicalTest", name: "Continuous glucose monitoring" },
       { "@type": "MedicalTest", name: "Retinal photography for diabetic eye screening" },
+      { "@id": `${SITE_URL}/diabetes/complications-screening/#test` },
       { "@type": "MedicalTherapy", name: "Insulin treatment" },
       { "@type": "MedicalTherapy", name: "Medical weight management" },
       { "@type": "MedicalProcedure", name: "Body composition analysis" },

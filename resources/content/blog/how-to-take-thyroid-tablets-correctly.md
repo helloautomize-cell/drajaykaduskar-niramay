@@ -134,4 +134,3 @@ Switching brands can cause small changes in thyroid levels because absorption ma
 
 Niramay Clinics in Dhantoli, Nagpur, runs a thyroid clinic with an in-house laboratory and [home sample collection](/lab/home-sample-collection/), which makes regular TSH monitoring and dose review straightforward. Patients from Nagpur, Maharashtra, Madhya Pradesh and Central India are welcome, as are people who grew up in Nagpur and now live elsewhere, who can time follow-up visits with their tests.
 
-successfully downloaded text file (SHA: 99a34e40c389fec6435b210e173cb99d455d6329)

@@ -142,4 +142,3 @@ export function postBadgeFor(slug: string): string {
    - career-counselling: career-counselling, workshops       (separated)
 */
 
-successfully downloaded text file (SHA: 9a199e61f299302861261ab892d85b33f02b56da)

@@ -157,4 +157,3 @@ Postpartum thyroiditis is inflammation of the thyroid in the year after delivery
 
 Pregnant women can get thyroid testing and treatment through their obstetrician together with a doctor experienced in thyroid care. Niramay Clinics in Dhantoli, Nagpur, offers a thyroid clinic, [in-house laboratory](/lab/) and [home sample collection](/lab/home-sample-collection/) to support regular TSH monitoring, for women from Nagpur, Maharashtra, Madhya Pradesh and Central India.
 
-successfully downloaded text file (SHA: 8b9b5b13e1f83cddeb2d25520290796949cce216)
