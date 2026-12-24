@@ -120,6 +120,20 @@ export const postBadgeMap: Record<string, string> = {
   "optional-vaccines-children-flu-typhoid-chickenpox": "pharmacy",
   "hpv-vaccine-girls-boys-right-age": "adolescent-health",
   "painless-vs-regular-vaccines": "doctor-female",
+  // Newborn and Baby Growth cluster
+  "baby-first-year-growth-milestones-feeding": "well-baby",
+  "baby-development-milestones-month-by-month": "health-checkup",
+  "starting-solid-foods-weaning-indian-baby": "nutrition",
+  "newborn-jaundice-normal-treatment": "diagnostic-lab",
+  "baby-weight-gain-growth-charts": "body-composition",
+  "baby-colic-reflux-constipation": "doctor-female",
+  // Teenage Health cluster
+  "teenage-health-puberty-growth-nutrition": "adolescent-health",
+  "early-delayed-puberty-signs": "doctor-male",
+  "childhood-teen-obesity-causes-family-help": "obesity-care",
+  "pcos-teenage-girls-signs-management": "teen-counselling",
+  "anaemia-teenagers-india": "home-sample-collection",
+  "acne-teenagers-causes-treatment": "pharmacy",
 };
 
 export function postBadgeFor(slug: string): string {
@@ -142,3 +156,5 @@ export function postBadgeFor(slug: string): string {
    - career-counselling: career-counselling, workshops       (separated)
 */
 
+
+successfully downloaded text file (SHA: d41a6a65fcf2934d0e5bd7fbd66b0e4d319ceaed)

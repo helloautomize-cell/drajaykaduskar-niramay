@@ -28,8 +28,12 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
   { n: 14, name: "High Blood Pressure", pillar: "high-blood-pressure-normal-range-causes-control" },
   { n: 15, name: "Cholesterol and Heart Disease Prevention", pillar: "cholesterol-heart-disease-lipid-profile-prevention" },
   { n: 16, name: "Childhood Vaccinations", pillar: "child-vaccination-schedule-india" },
+  { n: 17, name: "Newborn and Baby Growth", pillar: "baby-first-year-growth-milestones-feeding" },
+  { n: 18, name: "Teenage Health", pillar: "teenage-health-puberty-growth-nutrition" },
 ];
 
 export const clusterFor = (n: number | string | undefined): BlogCluster | undefined =>
   BLOG_CLUSTERS.find((c) => c.n === Number(n));
 
+
+successfully downloaded text file (SHA: c9b9d5c9ea75e53bd7dc73cfdb0d8132ae731564)
