@@ -171,5 +171,3 @@ export function postBadgeFor(slug: string): string {
 */
 
 
-successfully downloaded text file (SHA: d41a6a65fcf2934d0e5bd7fbd66b0e4d319ceaed)
-successfully downloaded text file (SHA: 7a8b969983b14292f0c8e2424b48295b7685b020)
