@@ -30,6 +30,8 @@ export const BLOG_CLUSTERS: BlogCluster[] = [
   { n: 16, name: "Childhood Vaccinations", pillar: "child-vaccination-schedule-india" },
   { n: 17, name: "Newborn and Baby Growth", pillar: "baby-first-year-growth-milestones-feeding" },
   { n: 18, name: "Teenage Health", pillar: "teenage-health-puberty-growth-nutrition" },
+  { n: 19, name: "Teen Mental Health and Career Guidance", pillar: "child-teen-mental-health-counselling-testing" },
+  { n: 20, name: "Preventive Health Check-ups and Lab Tests", pillar: "preventive-health-checkup-tests-by-age" },
 ];
 
 export const clusterFor = (n: number | string | undefined): BlogCluster | undefined =>
@@ -37,3 +39,4 @@ export const clusterFor = (n: number | string | undefined): BlogCluster | undefi
 
 
 successfully downloaded text file (SHA: c9b9d5c9ea75e53bd7dc73cfdb0d8132ae731564)
+successfully downloaded text file (SHA: 79f3376cde3ac2125d5989e02028e46ad9f0964b)

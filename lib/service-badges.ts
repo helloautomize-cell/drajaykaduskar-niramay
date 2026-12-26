@@ -134,6 +134,20 @@ export const postBadgeMap: Record<string, string> = {
   "pcos-teenage-girls-signs-management": "teen-counselling",
   "anaemia-teenagers-india": "home-sample-collection",
   "acne-teenagers-causes-treatment": "pharmacy",
+  // Teen Mental Health and Career Guidance cluster
+  "child-teen-mental-health-counselling-testing": "teen-counselling",
+  "anxiety-depression-teenagers-signs": "adolescent-health",
+  "learning-disabilities-dyslexia-psychological-testing": "doctor-female",
+  "adhd-children-symptoms-diagnosis-support": "doctor-male",
+  "aptitude-test-career-counselling-after-class-10": "career-counselling",
+  "exam-stress-students-coping-tips": "teen-counselling",
+  // Preventive Health Check-ups and Lab Tests cluster
+  "preventive-health-checkup-tests-by-age": "health-checkup",
+  "fasting-before-blood-test-rules": "diagnostic-lab",
+  "vitamin-d-b12-deficiency-symptoms-testing": "nutrition",
+  "complete-blood-count-cbc-report-explained": "diagnostic-lab",
+  "liver-kidney-function-tests-lft-kft": "home-sample-collection",
+  "health-checkup-after-40-essential-tests": "heart-care",
 };
 
 export function postBadgeFor(slug: string): string {
@@ -158,3 +172,4 @@ export function postBadgeFor(slug: string): string {
 
 
 successfully downloaded text file (SHA: d41a6a65fcf2934d0e5bd7fbd66b0e4d319ceaed)
+successfully downloaded text file (SHA: 7a8b969983b14292f0c8e2424b48295b7685b020)
