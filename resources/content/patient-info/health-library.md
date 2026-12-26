@@ -25,7 +25,6 @@ Clear, reliable information written or reviewed by our doctors. Each article sho
 
 **Categories:** Diabetes · Weight and metabolism · Heart health · Child health · Adolescent health · Parenting · Mental wellbeing
 
-**Listing card fields:** featured image, category, title, 2-line summary, author photo and name, reading time, last reviewed date.
 
 #### 5.1 Migration notes for the 5 existing posts
 Full original text is in the audit file, Appendix A. **Each post needs a copy-edit (spelling, grammar, formatting) and the corrections below before republishing.** Every post gets an author box, "last reviewed" date and the medical disclaimer.
